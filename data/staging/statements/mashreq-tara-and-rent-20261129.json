@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "account": "Mashreq - Tara and Rent",
+  "currency": "AED",
+  "period": "balance reading 29 Nov 26",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5687"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "totalAvailableBalance": 77069.83,
+   "currentBalance": 77069.83,
+   "lifetimeEarnings": 69.83,
+   "indicativeEarningsNov26": 359.77,
+   "currentInterestRate": "6.25%"
+  },
+  "flags": [
+   "Balance unchanged since 8 Nov",
+   "Indicative Nov earnings 272.93 -> 359.77: +86.84 in 7 days, third identical week"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "accountType": "Mashreq Neo savings pot",
+  "redacted": "account numbers, customer id",
+  "rowCount": 1
+ },
+ "transactions": [
+  {
+   "date": "2026-11-04",
+   "description": "Acct to Acct transfer - FUND TRANSFER - [acct redacted] - CALUM LACHLAN MACLEOD TOC-MAE-[id redacted]-261104112042 FUND TRANSFER-MOBILE",
+   "amount": 56125.0,
+   "reference": "033AACT263086236",
+   "alreadyStaged": "mashreq-tara-and-rent-20261031-20261104.json",
+   "image": "IMG_5687",
+   "position": 1
+  }
+ ]
+}
