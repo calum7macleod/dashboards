@@ -536,3 +536,4 @@
 {"date": "2026-11-29", "agent": "Finance", "did": "29 Nov Sunday close (h0170): ledger rebuilt, large new-payee payment and overdraft flagged, payday allocation drafted, limit cuts and late payment recorded", "wrote": ["data/state/finance.md", "data/finance/ledger/", "data/handoffs.json"]}
 {"date": "2026-11-29", "agent": "Finance", "did": "Large payment reclassified as a loan out (receivable); payday plan and runway reset on that basis", "wrote": ["data/state/finance.md", "data/finance/ledger/"]}
 {"date": "2026-11-29", "agent": "Finance", "did": "Recorded decision to close the January gap through a cheaper UK trip; November budget vs actual drafted, rules scored", "wrote": ["data/state/finance.md"]}
+{"date":"2026-11-29","agent":"Content","did":"Idea banked: Ilios by Nammos history (Hudayriyat); third carousel (Why I Bought) slides and caption written 27 Nov","wrote":["data/tasks.json"]}
