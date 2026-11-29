@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "account": "Aqua",
+  "currency": "GBP",
+  "period": "22 Nov 26 (card *4498)",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5673"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "balance": 0.0,
+   "available": 5250.0,
+   "creditLimit": 5250.0,
+   "inboxMessages": 6
+  },
+  "flags": [
+   "0.06 payment = BoS AQUA -0.06 (BoS dated 23 Nov). The 0.06 charge it cleared is not shown"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "rowCount": 1
+ },
+ "transactions": [
+  {
+   "date": "2026-11-22",
+   "description": "Payment Received - Thank You",
+   "amount": -0.06,
+   "image": "IMG_5673",
+   "position": 1
+  }
+ ]
+}
