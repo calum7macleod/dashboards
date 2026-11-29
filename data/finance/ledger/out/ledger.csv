@@ -97,7 +97,7 @@ L00095,2026-01-09,Jan 26,Fri,ADIB CC,AED,-158.9,-158.9,spend,Deliveries,Food del
 L00096,2026-01-09,Jan 26,Fri,ADIB CC,AED,-34.0,-34.0,spend,Deliveries,Eating out / coffee,"CARIBOU COFFEE , DUBAI",caribou coffee dubai,,,adib-cc-stmt-2026,08b2cb3fc97a
 L00097,2026-01-09,Jan 26,Fri,ADIB CC,AED,551.36,573.84,refund,Entertainment,Travel,"AIRBNB * HMPHXRSY9F , 203-318-1111",airbnb hmphxrsy9f 203 318 1111,,,adib-cc-stmt-2026,296605e01750
 L00098,2026-01-09,Jan 26,Fri,BoS,GBP,300.0,1484.7,transfer,Other,,CALUM MACLEOD,calum macleod,P0011,person_leg_confirm,bos-csv-2026,7e838acde9ab
-L00099,2026-01-09,Jan 26,Fri,BoS,GBP,6000.0,29694.0,spend,Other,"POD FACTORY 15,000 (26 Nov) - UNKNOWN, ask Calum",POD FACTORY LTD,pod factory ltd,,unexplained_credit;large_unmatched_check,bos-csv-2026,494cf43aecc8
+L00099,2026-01-09,Jan 26,Fri,BoS,GBP,6000.0,29694.0,transfer,Other,"Loan to Pod Factory GBP15,000 (26 Nov) - due back ~30 Nov-2 Dec",POD FACTORY LTD,pod factory ltd,,unexplained_credit;one_legged,bos-csv-2026,494cf43aecc8
 L00100,2026-01-09,Jan 26,Fri,Property Account,GBP,-300.0,-1484.7,transfer,Other,,CALUM MACLEOD MONEY,calum macleod money,P0011,person_leg_confirm,property-screens-2026,e4bf7f9650e2
 L00101,2026-01-10,Jan 26,Sat,ADIB CC,AED,-116.74,-116.74,spend,Life,Car / fuel / tolls / taxis,"ADNOC REEMRAM 2 534 , DUBAI",adnoc reemram 2 534 dubai,,,adib-cc-stmt-2026,0a05a97553cb
 L00102,2026-01-10,Jan 26,Sat,ADIB CC,AED,-10.0,-10.0,spend,Life,Car / fuel / tolls / taxis,"Careem Tip , Abu Dhabi",careem tip abu dhabi,,,adib-cc-stmt-2026,164ee634cd7f
@@ -4041,7 +4041,7 @@ L04039,2026-11-26,Nov 26,Thu,ADIB CC,AED,-137.34,-137.34,spend,Base Food,Groceri
 L04040,2026-11-26,Nov 26,Thu,ADIB CC,AED,-19.85,-19.85,spend,Base Food,Groceries / meal prep,InstaShop,instashop,,,adib-cc-app-29nov,6ad0d8d71f57
 L04041,2026-11-26,Nov 26,Thu,Barclaycard Plat,GBP,-22.01,-108.29,debt_cost,Fees,Card interest,CASH INTEREST CHARGE,cash interest charge,,,barclaycard-29nov,672bcdbe4015
 L04042,2026-11-26,Nov 26,Thu,BoS,GBP,-0.87,-4.28,spend,Fees,Interest & bank fees,DAILY OD INT,daily od int,,,bos-app-29nov,2609465c0feb
-L04043,2026-11-26,Nov 26,Thu,BoS,GBP,-15000.0,-73800.0,spend,Other,"POD FACTORY 15,000 (26 Nov) - UNKNOWN, ask Calum",POD FACTORY,pod factory,,large_unmatched_check,bos-app-29nov,bfedd63fcc2f
+L04043,2026-11-26,Nov 26,Thu,BoS,GBP,-15000.0,-73800.0,transfer,Other,"Loan to Pod Factory GBP15,000 (26 Nov) - due back ~30 Nov-2 Dec",POD FACTORY,pod factory,,one_legged,bos-app-29nov,bfedd63fcc2f
 L04044,2026-11-26,Nov 26,Thu,Santander Everyday,GBP,-205.51,-1011.11,debt_cost,Fees,Card interest,TRANSFER BALANCE INT CHARGE,transfer balance int charge,,,santander-29nov,45894d76ed42
 L04045,2026-11-27,Nov 26,Fri,ADIB CC,AED,-1288.1,-1288.1,spend,Deliveries,Eating out,MP ILIOS BY NAMMOS,mp ilios by nammos,,,adib-cc-app-29nov,3c096943b225
 L04046,2026-11-27,Nov 26,Fri,ADIB CC,AED,-111.95,-111.95,spend,Deliveries,Food delivery,DELIVEROO,deliveroo,,,adib-cc-app-29nov,15d853d187c2
