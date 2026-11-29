@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "account": "Santander Everyday",
+  "currency": "GBP",
+  "period": "20-26 Nov 26 (card *1486; 26 Nov statement)",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5666"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "balance": 11489.64,
+   "available": 660.36,
+   "limit": 12150.0,
+   "pending": 0.0,
+   "lastStatementBalance": 11489.64,
+   "minPayment": 318.35,
+   "dueDate": "2026-12-22",
+   "directDebit": "Yes"
+  },
+  "flags": [
+   "11,284.13 + 205.51 = 11,489.64 printed",
+   "BT interest 205.51 (221.01 last month)"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "rowCount": 2
+ },
+ "transactions": [
+  {
+   "date": "2026-11-26",
+   "description": "TRANSFER BALANCE INT CHARGE",
+   "amount": 205.51,
+   "image": "IMG_5666",
+   "position": 1
+  },
+  {
+   "date": "2026-11-20",
+   "description": "DD PAYMENT RECEIVED D/DEBIT",
+   "amount": -334.99,
+   "alreadyStaged": "santander-everyday-20261122.json",
+   "image": "IMG_5666",
+   "position": 2
+  }
+ ]
+}
