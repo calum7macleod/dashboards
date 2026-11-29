@@ -8,6 +8,11 @@
 
 ## ADIB TEST - RESULT (31 Oct statement lines, seen 1 Nov)
 Monthly Murabaha 2,408.70 charged; 'Profit earned and bonus' 1,207.33 credited. PARTIAL refund -> net cost 1,201.37. 30 Sep present balance 67,102.85 was paid 4,602.85 short by the 26 Oct due date. Finance's reading confirmed: full waiver requires the statement total paid by the due date; short = proportional refund on unused limit. RULE (now settled): pay the statement total by the due date every month - in practice, card to zero on payday before the statement date.
+## 29 NOV RESET (Calum): POD FACTORY 15,000 = a LOAN OUT, due back Mon 30 Nov or a couple of days after. Plan as if in the account (BoS effective ~GBP14,047). RECEIVABLE - check at every upload until it lands; until then BoS runs on overdraft.
+PAYDAY 30 NOV (expected ~172,500 + Mashreq 11,113 = ~183,600): 1) pot 77,000 -> 154,069 2) Tal 15,600 3) Lewis 5,000 4) ADIB statement in full on 1 Dec ~30,650 -> leaves ~55,350.
+Then: 1 Jan Tal + Lewis 28,600 | by 25 Jan December card ~21,000 | UK top-up ~GBP2,600 (~12,900) | rigs Dec + Jan ~7,000 | visa deposit back +5,000 -> END JAN ~D9,000 SHORT (about -2,000 if rigs are paid from mined BTC).
+UK to 31 Jan: have ~14,047; need Tesco 251 + Dec 12,030 (trip 7,655) + Jan 4,375 = 16,656 -> ~GBP2,600 short late Jan.
+DECEMBER BUDGET: same lines - food 9,000, whatever 5,000, misc 2,000, baby 1,000, phone 315, car wash 200; Tal 15,600 (8,000 prepaid); pot fully funded so no pot line.
 ## 29 NOV (h0170) - SUNDAY CLOSE, day before payday. Data to 29 Nov.
 !! BoS OVERDRAWN -953.36: POD FACTORY -15,000.00 on 26 Nov (new payee) - UNKNOWN, asked Calum. That was the UK money for December (12,030 incl trip 7,655) and January (4,375). Upcoming: Tesco 251 (30 Nov), MBNA 270.74 + Pet 28.25 (2 Dec) -> OD ~1,503 of 3,000. Also BoS Tal -200 (23 Nov).
 Balances: BoS -953.36 | Mashreq 11,112.90 (Ronnie 4,000 in 24 Nov - float test PASSED) | Pot 77,069.83 (indicative 359.77 -> Nov ~372) | Wise GBP356 total (USD 430.59 + GBP 27.80) | Santander 11,489.64 (interest 205.51; min 318.35 due 22 Dec) | Barclaycard 9,232.96 (cash interest 22.01; min 114.11 due 21 Dec) | Virgin 8,553.99 | M&S 7,195.76 (interest 35.32 + late fee 12 derived; min 179.89 due 22 Dec; LIMIT CUT 8,000 -> 7,700) | Tesco 5,457.81 (DD 253 pending; implied LIMIT CUT 6,325 -> 5,750) | Aqua 0.
