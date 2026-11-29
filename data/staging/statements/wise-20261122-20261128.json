@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "account": "Wise",
+  "currency": "multi (GBP/USD/AED)",
+  "period": "22-28 Nov 26",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5691",
+   "IMG_5690"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "Wise prints outgoing unsigned: amount signed by direction (spent negative) as in earlier Wise files; asPrinted kept",
+  "printed": {
+   "totalBalanceGBP": 356.53,
+   "balances": {
+    "USD": 430.59,
+    "GBP": 27.8,
+    "AED": 0.0,
+    "CAD": 0.0
+   },
+   "currencies": 6
+  },
+  "flags": [
+   "FIRST Wise balance read: total 356.53 GBP, of which 430.59 USD and 27.80 GBP (2 of 6 currencies not shown)",
+   "Apple 11.99 GBP again 28 Nov (also 4 and 14 Nov on Wise, 12 Nov on BA Amex)",
+   "Canva 48 AED on 24 Nov after Canva 70 AED on 15 Nov - two Canva charges in 10 days",
+   "Deepstash 27.13 now posted (was pending 22 Nov)",
+   "'15 Nov' header cut at bottom"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "dates": "'Yesterday' = Sat 28 Nov",
+  "redacted": "profile photo ignored",
+  "rowCount": 5
+ },
+ "images": [
+  {
+   "image": "IMG_5691",
+   "rows": []
+  },
+  {
+   "image": "IMG_5690",
+   "rows": [
+    {
+     "date": "2026-11-28",
+     "description": "Apple",
+     "amount": -11.99,
+     "currency": "GBP",
+     "asPrinted": "11.99 GBP",
+     "dayLabel": "Yesterday",
+     "image": "IMG_5690",
+     "position": 1
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Fmd Analytics",
+     "amount": -11.39,
+     "currency": "USD",
+     "asPrinted": "11.39 USD",
+     "image": "IMG_5690",
+     "position": 2
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Canva",
+     "amount": -48.0,
+     "currency": "AED",
+     "asPrinted": "48 AED / 13.11 USD",
+     "paidFromAmount": -13.11,
+     "paidFromCurrency": "USD",
+     "image": "IMG_5690",
+     "position": 3
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Apple",
+     "amount": -8.99,
+     "currency": "GBP",
+     "asPrinted": "8.99 GBP",
+     "image": "IMG_5690",
+     "position": 4
+    },
+    {
+     "date": "2026-11-22",
+     "description": "Deepstash",
+     "amount": -27.13,
+     "currency": "GBP",
+     "asPrinted": "27.13 GBP",
+     "alreadyStaged": "wise-20261113-20261122.json",
+     "image": "IMG_5690",
+     "position": 5
+    }
+   ]
+  }
+ ]
+}
