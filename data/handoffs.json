@@ -1350,5 +1350,13 @@
   "date": "2026-11-26",
   "status": "open",
   "item": "URGENT stamp: the '288,000 people last year' figure is 2024, not 2025 (SCAD release 30 Jun 2025: 3,847,585 -> 4,135,985, +288,400, +7.5%). No 2025 population figure found published as of 26 Nov 2026 - please find or confirm none exists. Also the '18 residents per off-plan home sold' ratio pairs 2024 population with ~15,900 off-plan sales, which matches 2025 in the ADREC file (primary off-plan 2024 = 8,578; 2025 = 15,059) - mismatched years. Same-year 2024 = roughly 30-34 per home. Affects scripts: Who Will Live (posted + reposted), Supply Crisis c86, Overbuilding c131, monthly report page 2, YouTube c135."
+ },
+ {
+  "id": "h0170",
+  "date": "2026-11-29",
+  "from": "Uploader",
+  "to": "Finance",
+  "item": "29 Nov 06:37-06:44 screenshots (28 images) staged raw per image, alreadyStaged flagged, account numbers redacted. 11 files in data/staging/statements/: tesco-clubcard-20261129, virgin-money-20261129, santander-everyday-20261129 (26 Nov stmt), ms-20261129 (27 Nov stmt), aqua-20261129, barclaycard-plat-20261129 (26 Nov stmt), adib-cc-app-20261121-20261129 (AED, 51 rows over 7 images, 32 new 22-29 Nov = 8,388.93, no balance shown), bos-20261120-20261130 (chain ties to -953.36), mashreq-20261109-20261124 (ties to 11,112.90), mashreq-tara-and-rent-20261129 (unchanged), wise-20261122-20261128 (FIRST Wise balance: 356.53 GBP total). Unchanged, no file: MBNA 1, MBNA 2, HSBC, Amex Gold, BA Amex, Nationwide. CHECK URGENT: BoS OVERDRAWN 953.36 after POD FACTORY -15,000.00 on 26 Nov (new payee). h0165 closed out: Virgin 352.46 and Barclaycard 118.02 DDs taken 23 Nov; M&S 183.29 paid 25 Nov (4 days late) - M&S bridge leaves 12.00 unexplained (likely late fee, row not seen) and M&S limit cut 8,000 -> 7,700. Tesco available down 575.00 with balance unchanged (implied limit 5,750, was 6,325). SKYE VIP LIMOUSINE 721 AED on ADIB (26 Nov) AND pending on M&S (28 Nov, 150 GBP) - possible double charge. ADIB annual fee 1,500 + 75 VAT (24 Nov). Mashreq +4,000 from RONNIE WEBB 24 Nov (new payer). BoS TALLIA FLAHER -200 on 23 Nov. 6 ccBalances rows appended (Tesco, Virgin, Santander, M&S, Barclaycard, BoS OD).",
+  "status": "open"
  }
 ]
