@@ -1,0 +1,501 @@
+{
+ "meta": {
+  "account": "ADIB CC",
+  "currency": "AED",
+  "period": "21-29 Nov 26 ('All transactions')",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5680",
+   "IMG_5679",
+   "IMG_5678",
+   "IMG_5677",
+   "IMG_5676",
+   "IMG_5675",
+   "IMG_5674"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "balances": "none shown"
+  },
+  "flags": [
+   "24 Nov Annual Fee -1,500.00 + AnnualFee VAT -75.00",
+   "26 Nov SKYE VIP LIMOUSINE -721.00 posted here AND pending on M&S card 28 Nov (150.00 GBP / 721.00 AED) - possible double charge",
+   "28 Nov www.instashop.com -87.20 pending: same amount as 21 Nov InstaShop -87.20 (posted) - possible repeat or re-shown hold",
+   "23 Nov intl fee 21.31 = 2.75% of Anthropic 775.01; VAT 1.07 = 5% of fee",
+   "Top row AMAZONUFR DI -82.30 pending: day header cut, taken as Today 29 Nov (sits above 'Yesterday')",
+   "25 Nov Humntra -831.20 (was 462.00 on 9 Nov); 27 Nov MP ILIOS BY NAMMOS -1,288.10 pending",
+   "'20 Nov 2026' header at bottom of IMG_5674, rows not captured"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "dates": "day labels resolved from screenshot date Sun 29 Nov 26; 22/21 Nov dates printed",
+  "rowCount": 51
+ },
+ "images": [
+  {
+   "image": "IMG_5680",
+   "rows": [
+    {
+     "date": "2026-11-29",
+     "description": "AMAZONUFR DI",
+     "amount": -82.3,
+     "dayLabel": "(top of list - header cut)",
+     "status": "Pending",
+     "image": "IMG_5680",
+     "position": 1
+    },
+    {
+     "date": "2026-11-28",
+     "description": "www.instashop.com",
+     "amount": -87.2,
+     "dayLabel": "Yesterday",
+     "status": "Pending",
+     "image": "IMG_5680",
+     "position": 2
+    },
+    {
+     "date": "2026-11-28",
+     "description": "LETO",
+     "amount": -106.05,
+     "dayLabel": "Yesterday",
+     "status": "Pending",
+     "image": "IMG_5680",
+     "position": 3
+    },
+    {
+     "date": "2026-11-28",
+     "description": "LETO",
+     "amount": -446.25,
+     "dayLabel": "Yesterday",
+     "status": "Pending",
+     "image": "IMG_5680",
+     "position": 4
+    },
+    {
+     "date": "2026-11-28",
+     "description": "Qlub*Delizie Caffe Gou",
+     "amount": -323.87,
+     "dayLabel": "Yesterday",
+     "status": "Pending",
+     "image": "IMG_5680",
+     "position": 5
+    },
+    {
+     "date": "2026-11-28",
+     "description": "MALL MART LLC",
+     "amount": -63.0,
+     "dayLabel": "Yesterday",
+     "status": "Pending",
+     "image": "IMG_5680",
+     "position": 6
+    },
+    {
+     "date": "2026-11-27",
+     "description": "MP ILIOS BY NAMMOS",
+     "amount": -1288.1,
+     "dayLabel": "Friday",
+     "status": "Pending",
+     "image": "IMG_5680",
+     "position": 7
+    }
+   ]
+  },
+  {
+   "image": "IMG_5679",
+   "rows": [
+    {
+     "date": "2026-11-28",
+     "description": "(cut at top)",
+     "amount": null,
+     "dayLabel": "Yesterday",
+     "note": "only 'Pending' visible",
+     "status": "Pending",
+     "image": "IMG_5679",
+     "position": 1
+    },
+    {
+     "date": "2026-11-28",
+     "description": "MALL MART LLC",
+     "amount": -63.0,
+     "dayLabel": "Yesterday",
+     "status": "Pending",
+     "image": "IMG_5679",
+     "position": 2
+    },
+    {
+     "date": "2026-11-27",
+     "description": "MP ILIOS BY NAMMOS",
+     "amount": -1288.1,
+     "dayLabel": "Friday",
+     "status": "Pending",
+     "image": "IMG_5679",
+     "position": 3
+    },
+    {
+     "date": "2026-11-27",
+     "description": "DELIVEROO",
+     "amount": -111.95,
+     "dayLabel": "Friday",
+     "image": "IMG_5679",
+     "position": 4
+    },
+    {
+     "date": "2026-11-27",
+     "description": "Virgin Mobile UAE (EITC)",
+     "amount": -52.5,
+     "dayLabel": "Friday",
+     "image": "IMG_5679",
+     "position": 5
+    },
+    {
+     "date": "2026-11-27",
+     "description": "Virgin Mobile UAE (EITC)",
+     "amount": -210.0,
+     "dayLabel": "Friday",
+     "image": "IMG_5679",
+     "position": 6
+    },
+    {
+     "date": "2026-11-26",
+     "description": "SKYE VIP LIMOUSINE",
+     "amount": -721.0,
+     "dayLabel": "Thursday",
+     "image": "IMG_5679",
+     "position": 7
+    },
+    {
+     "date": "2026-11-26",
+     "description": "Marks & Spencer",
+     "amount": -208.7,
+     "dayLabel": "Thursday",
+     "image": "IMG_5679",
+     "position": 8
+    }
+   ]
+  },
+  {
+   "image": "IMG_5678",
+   "rows": [
+    {
+     "date": "2026-11-26",
+     "description": "SKYE VIP LIMOUSINE",
+     "amount": -721.0,
+     "dayLabel": "Thursday",
+     "image": "IMG_5678",
+     "position": 1
+    },
+    {
+     "date": "2026-11-26",
+     "description": "Marks & Spencer",
+     "amount": -208.7,
+     "dayLabel": "Thursday",
+     "image": "IMG_5678",
+     "position": 2
+    },
+    {
+     "date": "2026-11-26",
+     "description": "Deliveroo",
+     "amount": -91.2,
+     "dayLabel": "Thursday",
+     "image": "IMG_5678",
+     "position": 3
+    },
+    {
+     "date": "2026-11-26",
+     "description": "BOXICA",
+     "amount": -18.0,
+     "dayLabel": "Thursday",
+     "image": "IMG_5678",
+     "position": 4
+    },
+    {
+     "date": "2026-11-26",
+     "description": "InstaShop",
+     "amount": -117.21,
+     "dayLabel": "Thursday",
+     "image": "IMG_5678",
+     "position": 5
+    },
+    {
+     "date": "2026-11-26",
+     "description": "InstaShop",
+     "amount": -137.34,
+     "dayLabel": "Thursday",
+     "image": "IMG_5678",
+     "position": 6
+    },
+    {
+     "date": "2026-11-26",
+     "description": "InstaShop",
+     "amount": -19.85,
+     "dayLabel": "Thursday",
+     "image": "IMG_5678",
+     "position": 7
+    }
+   ]
+  },
+  {
+   "image": "IMG_5677",
+   "rows": [
+    {
+     "date": "2026-11-26",
+     "description": "InstaShop (cut at top)",
+     "amount": null,
+     "dayLabel": "Thursday",
+     "note": "same as IMG_5678 pos 7",
+     "image": "IMG_5677",
+     "position": 1
+    },
+    {
+     "date": "2026-11-25",
+     "description": "Humntra",
+     "amount": -831.2,
+     "dayLabel": "Wednesday",
+     "image": "IMG_5677",
+     "position": 2
+    },
+    {
+     "date": "2026-11-25",
+     "description": "InstaShop",
+     "amount": -50.4,
+     "dayLabel": "Wednesday",
+     "image": "IMG_5677",
+     "position": 3
+    },
+    {
+     "date": "2026-11-25",
+     "description": "Amazon",
+     "amount": -32.26,
+     "dayLabel": "Wednesday",
+     "image": "IMG_5677",
+     "position": 4
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Amazon",
+     "amount": -75.04,
+     "dayLabel": "Tuesday",
+     "image": "IMG_5677",
+     "position": 5
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Meat Marhaba Butchery",
+     "amount": -111.46,
+     "dayLabel": "Tuesday",
+     "image": "IMG_5677",
+     "position": 6
+    },
+    {
+     "date": "2026-11-24",
+     "description": "NEXT",
+     "amount": -463.0,
+     "dayLabel": "Tuesday",
+     "image": "IMG_5677",
+     "position": 7
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Annual Fee",
+     "amount": -1500.0,
+     "dayLabel": "Tuesday",
+     "image": "IMG_5677",
+     "position": 8
+    }
+   ]
+  },
+  {
+   "image": "IMG_5676",
+   "rows": [
+    {
+     "date": "2026-11-24",
+     "description": "NEXT",
+     "amount": -463.0,
+     "dayLabel": "Tuesday",
+     "image": "IMG_5676",
+     "position": 1
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Annual Fee",
+     "amount": -1500.0,
+     "dayLabel": "Tuesday",
+     "image": "IMG_5676",
+     "position": 2
+    },
+    {
+     "date": "2026-11-24",
+     "description": "AnnualFee VAT Charges",
+     "amount": -75.0,
+     "dayLabel": "Tuesday",
+     "image": "IMG_5676",
+     "position": 3
+    },
+    {
+     "date": "2026-11-23",
+     "description": "ADNOC",
+     "amount": -200.01,
+     "dayLabel": "Monday",
+     "image": "IMG_5676",
+     "position": 4
+    },
+    {
+     "date": "2026-11-23",
+     "description": "Al Maya Supermarket",
+     "amount": -78.0,
+     "dayLabel": "Monday",
+     "image": "IMG_5676",
+     "position": 5
+    },
+    {
+     "date": "2026-11-23",
+     "description": "International Transaction Fee",
+     "amount": -21.31,
+     "dayLabel": "Monday",
+     "image": "IMG_5676",
+     "position": 6
+    },
+    {
+     "date": "2026-11-23",
+     "description": "International Trxn Fee VAT Charges",
+     "amount": -1.07,
+     "dayLabel": "Monday",
+     "image": "IMG_5676",
+     "position": 7
+    }
+   ]
+  },
+  {
+   "image": "IMG_5675",
+   "rows": [
+    {
+     "date": "2026-11-23",
+     "description": "International Transaction Fee",
+     "amount": -21.31,
+     "dayLabel": "Monday",
+     "image": "IMG_5675",
+     "position": 1
+    },
+    {
+     "date": "2026-11-23",
+     "description": "International Trxn Fee VAT Charges",
+     "amount": -1.07,
+     "dayLabel": "Monday",
+     "image": "IMG_5675",
+     "position": 2
+    },
+    {
+     "date": "2026-11-22",
+     "description": "Myprotein",
+     "amount": -97.0,
+     "dayLabel": "22 Nov 2026",
+     "image": "IMG_5675",
+     "position": 3
+    },
+    {
+     "date": "2026-11-22",
+     "description": "Myprotein",
+     "amount": -127.0,
+     "dayLabel": "22 Nov 2026",
+     "image": "IMG_5675",
+     "position": 4
+    },
+    {
+     "date": "2026-11-22",
+     "description": "InstaShop",
+     "amount": -159.49,
+     "dayLabel": "22 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5675",
+     "position": 5
+    },
+    {
+     "date": "2026-11-22",
+     "description": "Jumeirah Beach Hotel",
+     "amount": -641.66,
+     "dayLabel": "22 Nov 2026",
+     "image": "IMG_5675",
+     "position": 6
+    },
+    {
+     "date": "2026-11-21",
+     "description": "SUNBERRY VEGETABLE",
+     "amount": -168.45,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5675",
+     "position": 7
+    }
+   ]
+  },
+  {
+   "image": "IMG_5674",
+   "rows": [
+    {
+     "date": "2026-11-21",
+     "description": "SUNBERRY VEGETABLE",
+     "amount": -168.45,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5674",
+     "position": 1
+    },
+    {
+     "date": "2026-11-21",
+     "description": "Deliveroo",
+     "amount": -40.25,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5674",
+     "position": 2
+    },
+    {
+     "date": "2026-11-21",
+     "description": "Deliveroo",
+     "amount": -96.6,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5674",
+     "position": 3
+    },
+    {
+     "date": "2026-11-21",
+     "description": "InstaShop",
+     "amount": -87.2,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5674",
+     "position": 4
+    },
+    {
+     "date": "2026-11-21",
+     "description": "InstaShop",
+     "amount": -180.19,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5674",
+     "position": 5
+    },
+    {
+     "date": "2026-11-21",
+     "description": "Anthropic",
+     "amount": -775.01,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5674",
+     "position": 6
+    },
+    {
+     "date": "2026-11-21",
+     "description": "Spinneys",
+     "amount": -123.47,
+     "dayLabel": "21 Nov 2026",
+     "alreadyStaged": "adib-cc-app-20261117-20261122.json",
+     "image": "IMG_5674",
+     "position": 7
+    }
+   ]
+  }
+ ]
+}
