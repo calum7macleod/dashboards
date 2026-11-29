@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "account": "Mashreq",
+  "currency": "AED",
+  "period": "9-24 Nov 26",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5688"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "totalAvailableBalance": 11112.9,
+   "currentBalance": 11112.9
+  },
+  "flags": [
+   "7,112.90 + 4,000.00 = 11,112.90 printed",
+   "24 Nov +4,000.00 from RONNIE WEBB (MP_2_P) - new payer, Finance to classify"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "accountType": "Neo current",
+  "redacted": "IBAN",
+  "rowCount": 2
+ },
+ "transactions": [
+  {
+   "date": "2026-11-24",
+   "description": "IPP TRANSFER - RONNIE WEBB - MP_2_P - 202611240006B98111031959242",
+   "amount": 4000.0,
+   "reference": "033IPPC263280B04",
+   "counterpartyIban": "[IBAN redacted]",
+   "image": "IMG_5688",
+   "position": 1
+  },
+  {
+   "date": "2026-11-09",
+   "description": "IPP TRANSFER (cut at bottom)",
+   "amount": 130.0,
+   "reference": "033IPPC263130TYD",
+   "alreadyStaged": "mashreq-20261104-20261109.json",
+   "image": "IMG_5688",
+   "position": 2
+  }
+ ]
+}
