@@ -2,13 +2,18 @@
  "note": "first match wins. type override optional. Grows with every statement.",
  "merchants": [
   {
+   "rx": "ilios by nammos",
+   "category": "Life",
+   "sub": "Misc - client trip to Abu Dhabi: lunch (Calum 29 Nov)"
+  },
+  {
    "rx": "pod factory",
    "category": "Other",
    "sub": "Loan to Pod Factory GBP15,000 (26 Nov) - due back ~30 Nov-2 Dec",
    "type": "transfer"
   },
   {
-   "rx": "ilios by nammos|^leto|delizie|jumeirah beach hotel",
+   "rx": "^leto|delizie|jumeirah beach hotel",
    "category": "Deliveries",
    "sub": "Eating out"
   },
@@ -20,7 +25,7 @@
   {
    "rx": "skye vip limousine",
    "category": "Life",
-   "sub": "Limousine 721 (26 Nov) - also pending GBP150 on M&S: double charge?"
+   "sub": "Misc - client trip to Abu Dhabi: car, payment 1 of 2 (2nd = GBP150 on M&S card 28 Nov)"
   },
   {
    "rx": "^annual ?fee",
