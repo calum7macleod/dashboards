@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "account": "Virgin Money",
+  "currency": "GBP",
+  "period": "23 Nov 26 (card *2995)",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5665"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "amountOwedInclPending": 8553.99,
+   "availableToSpend": 1446.01,
+   "creditLimit": 10000.0
+  },
+  "flags": [
+   "8,906.45 - 352.46 = 8,553.99 printed. DD taken 23 Nov = BoS VIRGIN MONEY -352.46"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "rowCount": 1
+ },
+ "transactions": [
+  {
+   "date": "2026-11-23",
+   "description": "PAYMENT DD - THANK YOU",
+   "amount": -352.46,
+   "image": "IMG_5665",
+   "position": 1
+  }
+ ]
+}
