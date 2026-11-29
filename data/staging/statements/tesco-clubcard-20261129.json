@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "account": "Tesco Clubcard",
+  "currency": "GBP",
+  "period": "2 Oct - 29 Nov 26 (card *8916)",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5664"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "balance": 5457.81,
+   "availableCredit": 292.19,
+   "lastStatementDate": "2026-11-04"
+  },
+  "flags": [
+   "Available credit fell 867.19 -> 292.19 (-575.00) with the balance unchanged at 5,457.81: implied limit 5,750 vs 6,325 before - possible credit limit cut, not printed",
+   "DD 253.00 dated 'Today' (29 Nov) is listed but NOT yet in the balance (would be 5,204.81). BoS shows TESCO BANK 251.00 leaving 30 Nov ('Previously')",
+   "Oct interest row 3 cut off at bottom"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "dates": "'Today' = Sun 29 Nov",
+  "rowCount": 7
+ },
+ "transactions": [
+  {
+   "date": "2026-11-29",
+   "description": "DIRECT DEBIT PAYMENT - THANK...",
+   "amount": -253.0,
+   "section": "Since last statement",
+   "dayLabel": "Today",
+   "image": "IMG_5664",
+   "position": 1
+  },
+  {
+   "date": "2026-11-04",
+   "description": "INTEREST - SEE SUMMARY",
+   "amount": 21.43,
+   "alreadyStaged": "tesco-clubcard-20261108.json",
+   "image": "IMG_5664",
+   "position": 2
+  },
+  {
+   "date": "2026-11-04",
+   "description": "INTEREST - SEE SUMMARY",
+   "amount": 31.59,
+   "alreadyStaged": "tesco-clubcard-20261108.json",
+   "image": "IMG_5664",
+   "position": 3
+  },
+  {
+   "date": "2026-11-04",
+   "description": "INTEREST - SEE SUMMARY",
+   "amount": 71.25,
+   "alreadyStaged": "tesco-clubcard-20261108.json",
+   "image": "IMG_5664",
+   "position": 4
+  },
+  {
+   "date": "2026-10-29",
+   "description": "DIRECT DEBIT PAYMENT - THANK Y...",
+   "amount": -251.0,
+   "alreadyStaged": "tesco-clubcard-20261108.json",
+   "image": "IMG_5664",
+   "position": 5
+  },
+  {
+   "date": "2026-10-02",
+   "description": "INTEREST - SEE SUMMARY",
+   "amount": 20.76,
+   "alreadyStaged": "tesco-clubcard-20261108.json",
+   "image": "IMG_5664",
+   "position": 6
+  },
+  {
+   "date": "2026-10-02",
+   "description": "INTEREST - SEE SUMMARY",
+   "amount": 30.6,
+   "alreadyStaged": "tesco-clubcard-20261108.json",
+   "image": "IMG_5664",
+   "position": 7
+  }
+ ]
+}
