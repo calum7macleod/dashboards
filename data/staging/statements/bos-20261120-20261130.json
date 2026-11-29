@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "account": "BoS",
+  "currency": "GBP",
+  "period": "20-30 Nov 26",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5684",
+   "IMG_5685",
+   "IMG_5686"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "balance": -953.36,
+   "overdrawn": 953.36,
+   "available": 2046.64,
+   "overdraftLimit": 3000.0,
+   "closingBalancePrinted": -953.36,
+   "upcoming": [
+    {
+     "description": "TESCO BANK",
+     "amount": -251.0,
+     "when": "Tomorrow",
+     "date": "2026-11-30",
+     "note": "Previously - Tesco app shows DD 253.00"
+    },
+    {
+     "description": "MBNA LIMITED",
+     "amount": -270.74,
+     "when": "In 3 days",
+     "date": "2026-12-02",
+     "note": "Previously - MBNA 1 min is 268.22 due 3 Dec"
+    },
+    {
+     "description": "PET HEALTH CLUB",
+     "amount": -28.25,
+     "when": "In 3 days",
+     "date": "2026-12-02",
+     "note": "Previously"
+    }
+   ]
+  },
+  "flags": [
+   "OVERDRAWN: 26 Nov POD FACTORY -15,000.00 took the balance from 14,049.25 to -950.75 - new payee, Finance to classify",
+   "Chain ties 15,053.02 (23 Nov) through every row to -953.36 printed",
+   "Daily overdraft interest 0.87 on 26, 27 and 28 Nov (28/11 forward-dated 30 Nov)",
+   "25 Nov M&S MASTERCARD -183.29 - paid 4 days after the 21 Nov due date",
+   "23 Nov VIRGIN MONEY -352.46 and B/CARD PLAT VISA -118.02 DDs taken - closes the h0165 query; 23 Nov TALLIA FLAHER -200.00",
+   "After the 3 listed upcoming payments (about 550) the overdraft would be about 1,503 of 3,000 - derived"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "accountType": "Classic current account",
+  "dates": "'Tomorrow' = Mon 30 Nov; 'In 3 days' = Wed 2 Dec",
+  "rowCount": 12
+ },
+ "images": [
+  {
+   "image": "IMG_5684",
+   "rows": [
+    {
+     "date": "2026-11-30",
+     "description": "DAILY OD INT 28/11",
+     "amount": -0.87,
+     "balance": -953.36,
+     "image": "IMG_5684",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "image": "IMG_5685",
+   "rows": [
+    {
+     "date": "2026-11-30",
+     "description": "DAILY OD INT 28/11",
+     "amount": -0.87,
+     "balance": -953.36,
+     "image": "IMG_5685",
+     "position": 1
+    },
+    {
+     "date": "2026-11-27",
+     "description": "DAILY OD INT",
+     "amount": -0.87,
+     "balance": -952.49,
+     "image": "IMG_5685",
+     "position": 2
+    },
+    {
+     "date": "2026-11-26",
+     "description": "DAILY OD INT",
+     "amount": -0.87,
+     "balance": -951.62,
+     "image": "IMG_5685",
+     "position": 3
+    },
+    {
+     "date": "2026-11-26",
+     "description": "POD FACTORY",
+     "amount": -15000.0,
+     "balance": -950.75,
+     "image": "IMG_5685",
+     "position": 4
+    },
+    {
+     "date": "2026-11-25",
+     "description": "M&S MASTERCARD",
+     "amount": -183.29,
+     "balance": 14049.25,
+     "image": "IMG_5685",
+     "position": 5
+    }
+   ]
+  },
+  {
+   "image": "IMG_5686",
+   "rows": [
+    {
+     "date": "2026-11-24",
+     "description": "CORRINA FLAHER",
+     "amount": -150.0,
+     "balance": 14232.54,
+     "image": "IMG_5686",
+     "position": 1
+    },
+    {
+     "date": "2026-11-23",
+     "description": "VIRGIN MONEY",
+     "amount": -352.46,
+     "balance": 14382.54,
+     "image": "IMG_5686",
+     "position": 2
+    },
+    {
+     "date": "2026-11-23",
+     "description": "B/CARD PLAT VISA",
+     "amount": -118.02,
+     "balance": 14735.0,
+     "image": "IMG_5686",
+     "position": 3
+    },
+    {
+     "date": "2026-11-23",
+     "description": "TALLIA FLAHER",
+     "amount": -200.0,
+     "balance": 14853.02,
+     "image": "IMG_5686",
+     "position": 4
+    },
+    {
+     "date": "2026-11-23",
+     "description": "AQUA",
+     "amount": -0.06,
+     "balance": 15053.02,
+     "alreadyStaged": "bos-20261109-20261123.json",
+     "image": "IMG_5686",
+     "position": 5
+    },
+    {
+     "date": "2026-11-20",
+     "description": "SANTANDERCARDS LTD",
+     "amount": -334.99,
+     "balance": 15053.08,
+     "alreadyStaged": "bos-20261109-20261123.json",
+     "image": "IMG_5686",
+     "position": 6
+    }
+   ]
+  }
+ ]
+}
