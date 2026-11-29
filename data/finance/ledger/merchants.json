@@ -2,6 +2,49 @@
  "note": "first match wins. type override optional. Grows with every statement.",
  "merchants": [
   {
+   "rx": "pod factory",
+   "category": "Other",
+   "sub": "POD FACTORY 15,000 (26 Nov) - UNKNOWN, ask Calum",
+   "type": "spend"
+  },
+  {
+   "rx": "ilios by nammos|^leto|delizie|jumeirah beach hotel",
+   "category": "Deliveries",
+   "sub": "Eating out"
+  },
+  {
+   "rx": "al maya|mall mart",
+   "category": "Base Food",
+   "sub": "Groceries"
+  },
+  {
+   "rx": "skye vip limousine",
+   "category": "Life",
+   "sub": "Limousine 721 (26 Nov) - also pending GBP150 on M&S: double charge?"
+  },
+  {
+   "rx": "^annual ?fee",
+   "category": "Other",
+   "sub": "ADIB card annual fee 1,500 + 75 VAT - ask ADIB to waive",
+   "type": "debt_cost"
+  },
+  {
+   "rx": "myprotein",
+   "category": "Life",
+   "sub": "Misc - supplements"
+  },
+  {
+   "rx": "^next$",
+   "category": "Life",
+   "sub": "Misc - clothes (NEXT)"
+  },
+  {
+   "rx": "ronnie webb",
+   "category": "Income",
+   "sub": "Parking - Ronnie Webb",
+   "type": "income"
+  },
+  {
    "rx": "barkat quality",
    "category": "Base Food",
    "sub": "Groceries"
