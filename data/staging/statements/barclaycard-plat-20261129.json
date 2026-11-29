@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "account": "Barclaycard Plat",
+  "currency": "GBP",
+  "period": "23-26 Nov 26 (VISA 3001; 26 Nov statement)",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5672"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "usedPct": 92,
+   "creditLimit": 10000.0,
+   "lastStatementBalance": 9232.96,
+   "minimumPayment": 114.11,
+   "dueDate": "2026-12-21"
+  },
+  "flags": [
+   "9,328.97 - 118.02 + 22.01 = 9,232.96 printed",
+   "DD taken 23 Nov (BoS B/CARD PLAT VISA -118.02), not 20 Nov as BoS had listed",
+   "Older INTEREST CHARGE 0.00 row cut off at bottom"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "rowCount": 3
+ },
+ "transactions": [
+  {
+   "date": "2026-11-26",
+   "description": "INTEREST CHARGE",
+   "amount": 0.0,
+   "image": "IMG_5672",
+   "position": 1
+  },
+  {
+   "date": "2026-11-26",
+   "description": "CASH INTEREST CHARGE",
+   "amount": 22.01,
+   "image": "IMG_5672",
+   "position": 2
+  },
+  {
+   "date": "2026-11-23",
+   "description": "PAYMENT BY DIRECT DEBIT",
+   "amount": -118.02,
+   "image": "IMG_5672",
+   "position": 3
+  }
+ ]
+}
