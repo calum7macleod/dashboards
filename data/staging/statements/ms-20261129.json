@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "account": "M&S",
+  "currency": "GBP",
+  "period": "25-28 Nov 26 (card *0816; 27 Nov statement)",
+  "source": "app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
+  "images": [
+   "IMG_5670",
+   "IMG_5669"
+  ],
+  "method": "per Finance h0018/h0045: per image, on-screen order, overlaps left in",
+  "sign": "as printed",
+  "printed": {
+   "currentBalanceExclPending": -7195.76,
+   "availableCredit": 354.24,
+   "pending": -150.0,
+   "creditLimit": 7700.0,
+   "lastStatementBalance": 7195.76,
+   "minimumDue": 179.89,
+   "dueDate": "2026-12-22"
+  },
+  "flags": [
+   "CREDIT LIMIT printed 7,700.00 - was 8,000.00 on 1 Nov (cut by 300)",
+   "25 Nov rows cut off. Balance bridge: 7,331.73 - 183.29 (BoS M&S MASTERCARD 25 Nov, 4 days after the 21 Nov due date) + 7.30 + 28.02 = 7,183.76 vs printed 7,195.76 -> 12.00 unexplained, consistent with a late payment fee - DERIVED, row not seen",
+   "Pending SKYE VIP LIMOUSINE 28 Nov -150.00 GBP / -721.00 AED: ADIB CC also shows SKYE VIP LIMOUSINE -721.00 AED posted 26 Nov - possible double charge across two cards",
+   "7,700 - 7,195.76 - 150.00 = 354.24 printed"
+  ],
+  "enteredBy": "Uploader",
+  "enteredOn": "2026-11-29",
+  "rowCount": 3
+ },
+ "images": [
+  {
+   "image": "IMG_5670",
+   "rows": []
+  },
+  {
+   "image": "IMG_5669",
+   "rows": [
+    {
+     "date": "2026-11-28",
+     "description": "SKYE VIP LIMOUSINE",
+     "amount": -150.0,
+     "status": "Pending",
+     "foreignAmount": -721.0,
+     "foreignCurrency": "AED",
+     "image": "IMG_5669",
+     "position": 1
+    },
+    {
+     "date": "2026-11-27",
+     "description": "INTEREST",
+     "amount": -7.3,
+     "image": "IMG_5669",
+     "position": 2
+    },
+    {
+     "date": "2026-11-27",
+     "description": "INTEREST",
+     "amount": -28.02,
+     "image": "IMG_5669",
+     "position": 3
+    }
+   ]
+  }
+ ]
+}
