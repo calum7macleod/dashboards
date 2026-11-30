@@ -295,3 +295,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Not placed: Is Yas Island Overhyped, YouTube Abu Dhabi Islands, AI Minister.
 - Editor deadlines: 55 Years back by 1 Dec, Is Abu Dhabi Overbuilding by 2 Dec, Gov Spending by 4 Dec, Casino by 5 Dec.
 - Planner page: artifact 'Posting Planner' (saves on his device; he sends the order with Copy my order). Never use an in-chat widget for planning - it loses state.
+
+## Metricool read - 30 Nov 2026 (16-29 Nov)
+- Followers 3,549 (16 Nov) -> 3,745 (23 Nov) -> 3,863 (28 Nov). +134 on 23 Nov alone (Raphael Homes announcement).
+- Reels: Who Will Live repost 8,565 views / 156 shares / 89 saves / skip 43% (beat the original: 8,093 / 123 / 84). Why I Quit 6,412 at ~19h, 30.6s avg watch (best watch time yet), skip 45%. Yas 3,492 / 28 shares (posted 26 Nov). Bvlgari 2,878. Apollo 1,620. Third Hill Bad Investment 1,101 / 1 share / skip 66% (worst).
+- Skip rate decides it: under 47% = 6,000+; over 57% = under 3,500.
+- Carousels: Leave Dubai 9,710 views / 16 follows. Every one since: 1,300-2,500 views, 5 shares or fewer (Rail, EMAAR, UK tax, Who Will Live, Why I Bought). Told Calum: carousels only for personal-decision pieces; stop the daily ones.
