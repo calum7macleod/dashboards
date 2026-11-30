@@ -540,3 +540,4 @@
 {"date": "2026-11-29", "agent": "Uploader", "did": "Staged 1 private MyFitnessPal file (2 weeks, 6 screenshots); handoff to Life Coach", "wrote": ["private:data/staging/2026-11-29-myfitnesspal-weeks.json", "data/handoffs.json"]}
 {"date": "2026-11-29", "agent": "Uploader", "did": "Staged 1 private WHOOP file (week + month + Healthspan, 18 screenshots); handoff to Life Coach", "wrote": ["private:data/staging/2026-11-29-whoop-trends.json", "data/handoffs.json"]}
 {"date": "2026-11-29", "agent": "Fitness", "did": "Sunday review 23-29 Nov: Whoop + MFP (2 weeks) + Strava reconciled; state updated", "wrote": ["private:personal/fitness/whoop.json", "private:personal/fitness/nutrition.json", "private:personal/fitness/training.json", "private:personal/state/fitness.md"]}
+{"date":"2026-11-30","agent":"Content","did":"Hook amendments c18, c140 (Calum); c126 reword pending; idea banked: apartment vs villa prices not linked","wrote":["data/content.json","data/tasks.json"]}
