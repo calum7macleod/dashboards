@@ -51,7 +51,7 @@ Today also: freeze every credit card; confirm Meta paused; payslip to Finance; M
 | Tal - all bills incl. DEWA and the Selfdrive car | 15,100 | 15,100 | 15,100 | 15,100 |
 | Tal - her monthly budget | 10,000 | 10,000 | 10,000 | 10,000 |
 | Tara Park (Modon) - 5% instalment due 31 Jan: Calum's 4.66% = 116,500, Lewis's 0.33% (~8,250) passes through | 29,125 | 29,125 | 29,125 | 29,125 |
-| Rent - 37,500 due by end Jan, spread | 9,375 | 9,375 | 9,375 | 9,375 |
+| Rent - 37,500 QUARTERLY, next due 1 Mar 2027 (corrected 1 Dec; was 'by end Jan'), spread | 9,375 | 9,375 | 9,375 | 9,375 |
 | Lewis (loan repayment) | 6,000 | 5,000 | 5,000 | 5,000 |
 | Segments Cloud - crypto mining rigs back online, USD1,334 one-off (investment line; earns BTC monthly, hosting after TBC) | 4,900 | - | - | - |
 | **UAE** | **120,189** | **85,500** | **85,500** | **85,500** |
