@@ -555,3 +555,4 @@
 {"date":"2026-12-01","agent":"Content","did":"Paraguay and AI Minister dropped (Calum); Supply Crisis kept; scripting plan recorded","wrote":["data/content.json","data/state/content.md"]}
 {"date":"2026-12-01","agent":"Content","did":"Final scripting list recorded (19 scripts + Supply Crisis); remaining hooks held for later","wrote":["data/state/content.md"]}
 {"date": "2026-12-01", "agent": "Finance", "did": "November payslip reconciled line by line; paid flags set on four deals; shortfall vs the book explained; plan impact recorded", "wrote": ["data/deals.json", "data/state/finance.md"]}
+{"date": "2026-12-01", "agent": "Finance", "did": "Rent schedule corrected to quarterly with payments now and in March; pot plan and shortfall updated", "wrote": ["data/state/finance.md", "data/finance/cash-plan.md"]}
