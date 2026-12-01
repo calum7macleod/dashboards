@@ -309,3 +309,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - He asked for no commentary while planning - answer only what is asked, questions only if needed.
 
 - 1 Dec: four fixed-date pieces to build into the run to 10 Jan (Calum): 6 years in the UAE (date TBC), Christmas 25 Dec, New Year's Eve 31 Dec, New Year's Day 1 Jan. Options in contentIdeas; awaiting his picks. Hook scoring sheet live (artifact 'Hook Scoring', 31 hooks, he scores /5 on Viral, Spicy, Info, Timely, Leads) - read it via Claude Docs when he says done.
+
+- 1 Dec scripting plan (Calum's calendar, two days, 17 scripts): Modon Launching, Bubble, ADGM 1 (spice), ADGM 2, ADGM 3 (hooks not yet given), Holiday To Dubai, Christmas, NYE, NYD, Rent Drop x2, Half Of Hudayriyat, Modon Bankrupt, Abu Dhabi Bankrupt, Hudayriyat Fail, Convincing My Partner, Why Book AD. Plus Supply Crisis (already scripted, keeping) = 18. Needs ONE more for 19. Dropped: Paraguay, AI Minister. Not scripting: Crash Like Dubai, Next Property Crisis, Hype, 11.9bn, 9 Times.
