@@ -301,3 +301,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Reels: Who Will Live repost 8,565 views / 156 shares / 89 saves / skip 43% (beat the original: 8,093 / 123 / 84). Why I Quit 6,412 at ~19h, 30.6s avg watch (best watch time yet), skip 45%. Yas 3,492 / 28 shares (posted 26 Nov). Bvlgari 2,878. Apollo 1,620. Third Hill Bad Investment 1,101 / 1 share / skip 66% (worst).
 - Skip rate decides it: under 47% = 6,000+; over 57% = under 3,500.
 - Carousels: Leave Dubai 9,710 views / 16 follows. Every one since: 1,300-2,500 views, 5 shares or fewer (Rail, EMAAR, UK tax, Who Will Live, Why I Bought). Told Calum: carousels only for personal-decision pieces; stop the daily ones.
+
+## PLAN TO 10 JAN (Calum, 1 Dec 2026)
+- Goal: everything recorded to cover posting until at least Sun 10 Jan 2027. One reel a day. Natural reels are extra - they double up or push the run further.
+- Covered: 1-16 Dec dated on the board (his order, 27 Nov). 17-22 Dec suggested from the 7 scripted-not-recorded (not confirmed, not on the board).
+- Gap: 23 Dec to 10 Jan = 19 reels to script and record, from the 33 hooks.
+- He asked for no commentary while planning - answer only what is asked, questions only if needed.
