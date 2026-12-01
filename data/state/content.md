@@ -307,3 +307,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Covered: 1-16 Dec dated on the board (his order, 27 Nov). 17-22 Dec suggested from the 7 scripted-not-recorded (not confirmed, not on the board).
 - Gap: 23 Dec to 10 Jan = 19 reels to script and record, from the 33 hooks.
 - He asked for no commentary while planning - answer only what is asked, questions only if needed.
+
+- 1 Dec: four fixed-date pieces to build into the run to 10 Jan (Calum): 6 years in the UAE (date TBC), Christmas 25 Dec, New Year's Eve 31 Dec, New Year's Day 1 Jan. Options in contentIdeas; awaiting his picks. Hook scoring sheet live (artifact 'Hook Scoring', 31 hooks, he scores /5 on Viral, Spicy, Info, Timely, Leads) - read it via Claude Docs when he says done.
