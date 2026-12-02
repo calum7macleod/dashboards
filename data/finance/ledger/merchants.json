@@ -2,15 +2,31 @@
  "note": "first match wins. type override optional. Grows with every statement.",
  "merchants": [
   {
-   "rx": "ilios by nammos",
+   "rx": "dr joy dental",
    "category": "Life",
-   "sub": "Misc - client trip to Abu Dhabi: lunch (Calum 29 Nov)"
+   "sub": "Dental - Dr Joy (29 Nov, 980 + 840) - who/what? ask"
+  },
+  {
+   "rx": "the mum club",
+   "category": "Life",
+   "sub": "The Mum Club (Tal?) - ask"
+  },
+  {
+   "rx": "white & co november commission",
+   "category": "Income",
+   "sub": "White & Co commission - November payslip",
+   "type": "income"
   },
   {
    "rx": "pod factory",
    "category": "Other",
-   "sub": "Loan to Pod Factory GBP15,000 (26 Nov) - due back ~30 Nov-2 Dec",
+   "sub": "Loan to Pod Factory GBP15,000 - out 26 Nov, back 1 Dec",
    "type": "transfer"
+  },
+  {
+   "rx": "ilios by nammos",
+   "category": "Life",
+   "sub": "Misc - client trip to Abu Dhabi: lunch (Calum 29 Nov)"
   },
   {
    "rx": "^leto|delizie|jumeirah beach hotel",
@@ -823,12 +839,6 @@
    "rx": "concerq",
    "category": "Entertainment",
    "sub": "Travel"
-  },
-  {
-   "rx": "pod factory",
-   "category": "Other",
-   "sub": "Loan to Pod Factory GBP15,000 (26 Nov) - due back ~30 Nov-2 Dec",
-   "type": "transfer"
   },
   {
    "rx": "richmond rc",
