@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "account": "M&S",
+    "currency": "GBP",
+    "period": "2026-11-27 to 2026-12-02",
+    "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+    "images": [
+      "IMG_5800",
+      "IMG_5801"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged flags rows present in an earlier staging file",
+    "sign": "as printed",
+    "printed": {
+      "currentBalance": -7350.25,
+      "availableCredit": 349.75,
+      "pending": 0.0,
+      "creditLimit": 7700.0,
+      "lastStatementBalance": 7195.76,
+      "minimumDue": 179.89,
+      "dueDate": "2026-12-22"
+    },
+    "flags": [
+      "NON-STERLING FEE last digit clipped on screen (4.4_); 4.49 fixed by arithmetic: 7,195.76 + 150.00 + 4.49 = 7,350.25 (printed balance)",
+      "SKYE VIP LIMOUSINE now posted (was pending 29 Nov); same merchant AED 721.00 also on ADIB CC 26 Nov - possible double charge"
+    ],
+    "rowCount": 3,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-02"
+  },
+  "images": [
+    {
+      "image": "IMG_5801",
+      "rows": [
+        {
+          "date": "2026-11-30",
+          "description": "NON-STERLING TRANSACTION FEE",
+          "amount": -4.49,
+          "note": "last digit clipped; derived from balance",
+          "image": "IMG_5801",
+          "position": 1
+        },
+        {
+          "date": "2026-11-28",
+          "description": "SKYE VIP LIMOUSINE Dubai ARE",
+          "amount": -150.0,
+          "foreign": "-721.00 AED @ 4.80666666 Mastercard-Rate",
+          "alreadyStaged": true,
+          "note": "was Pending",
+          "image": "IMG_5801",
+          "position": 2
+        },
+        {
+          "date": "2026-11-27",
+          "description": "INTEREST",
+          "amount": -7.3,
+          "alreadyStaged": true,
+          "image": "IMG_5801",
+          "position": 3
+        }
+      ]
+    }
+  ]
+}
