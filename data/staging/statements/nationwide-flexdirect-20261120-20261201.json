@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "account": "Nationwide FlexDirect",
+    "currency": "GBP",
+    "period": "2026-11-20 to 2026-12-01",
+    "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+    "images": [
+      "IMG_5820"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged flags rows present in an earlier staging file",
+    "sign": "as printed",
+    "printed": {
+      "balanceShown": 64.44,
+      "balanceLabel": "Available",
+      "overdraftLimit": 2250.0,
+      "dayBalances": {
+        "2026-12-01": 64.44,
+        "2026-11-30": 352.24,
+        "2026-11-20": 351.96
+      }
+    },
+    "flags": [
+      "351.96 + 0.28 - 287.80 = 64.44 ties to day balances",
+      "PRECISE MORTGAGES 287.80 on 1 Dec",
+      "sort code and account number on screen not recorded"
+    ],
+    "rowCount": 3,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-02"
+  },
+  "images": [
+    {
+      "image": "IMG_5820",
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "description": "PRECISE MORTGAGES",
+          "amount": -287.8,
+          "dayLabel": "Yesterday",
+          "image": "IMG_5820",
+          "position": 1
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Interest added",
+          "amount": 0.28,
+          "image": "IMG_5820",
+          "position": 2
+        },
+        {
+          "date": "2026-11-20",
+          "description": "Arranged Overdraft Interest",
+          "amount": -41.53,
+          "alreadyStaged": true,
+          "image": "IMG_5820",
+          "position": 3
+        }
+      ]
+    }
+  ]
+}
