@@ -29478,6 +29478,70 @@
       "currency": "GBP",
       "source": "UK app screenshots Sun 29 Nov 26 06:37-06:44 Dubai",
       "rows": "data/staging/statements/bos-20261120-20261130.json"
+    },
+    {
+      "card": "Tesco Clubcard",
+      "balance": 5204.81,
+      "available": 545.19,
+      "limit": null,
+      "status": "DD 253.00 (29 Nov) now in balance. Balance + available = 5,750 - implied limit confirmed, not printed",
+      "date": "2026-12-02",
+      "month": "Dec 26",
+      "currency": "GBP",
+      "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+      "rows": "data/staging/statements/tesco-clubcard-20261202.json"
+    },
+    {
+      "card": "M&S",
+      "balance": 7350.25,
+      "available": 349.75,
+      "limit": 7700.0,
+      "status": "Skye VIP Limousine 150.00 posted 28 Nov + non-sterling fee 4.49 (30 Nov). Pending 0.00. Min 179.89 due 22 Dec",
+      "dueDate": "2026-12-22",
+      "dueAmount": 179.89,
+      "date": "2026-12-02",
+      "month": "Dec 26",
+      "currency": "GBP",
+      "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+      "rows": "data/staging/statements/ms-20261202.json"
+    },
+    {
+      "card": "Amex Gold (charge)",
+      "balance": 460.0,
+      "available": null,
+      "limit": null,
+      "status": "Balance due 460.00, payment due 11 Dec. No new rows. MR 15,035",
+      "dueDate": "2026-12-11",
+      "dueAmount": 460.0,
+      "date": "2026-12-02",
+      "month": "Dec 26",
+      "currency": "GBP",
+      "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+      "rows": "data/staging/statements/amex-gold-20261122.json"
+    },
+    {
+      "card": "Classic current acct OVERDRAFT",
+      "balance": 0,
+      "available": 3000.0,
+      "limit": 3000.0,
+      "status": "IN CREDIT 13,112.68 at 07:19 2 Dec after POD FACTORY LTD +15,000.00 (1 Dec). Out 30 Nov: Tallia 150 + 500, Tesco 253.00, OD int 1.01 + 1.70; 1 Dec Pet Health 28.25. Leaving: Mum 300 (3 Dec), HSBC CC 34.71 (7 Dec). MBNA 270.74 expected 2 Dec not seen",
+      "date": "2026-12-02",
+      "month": "Dec 26",
+      "currency": "GBP",
+      "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+      "rows": "data/staging/statements/bos-20261130-20261201.json"
+    },
+    {
+      "card": "Nationwide FlexDirect OVERDRAFT",
+      "balance": 0,
+      "available": 2250.0,
+      "limit": 2250.0,
+      "status": "IN CREDIT 64.44 at 07:20 2 Dec after Precise Mortgages 287.80 (1 Dec); interest +0.28 (30 Nov)",
+      "date": "2026-12-02",
+      "month": "Dec 26",
+      "currency": "GBP",
+      "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+      "rows": "data/staging/statements/nationwide-flexdirect-20261120-20261201.json"
     }
   ],
   "personalDebts": [
