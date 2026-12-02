@@ -561,3 +561,4 @@
 {"date": "2026-12-02", "agent": "Finance", "did": "2 Dec ingest (h0176): ledger rebuilt, payday and loan return matched, card waiver confirmed, one card payment flagged urgent", "wrote": ["data/state/finance.md", "data/finance/ledger/", "data/handoffs.json"]}
 {"date": "2026-12-02", "agent": "Finance", "did": "November closed: intended vs actual with one-offs split out; December runs without a one-offs line by decision", "wrote": ["data/state/finance.md"]}
 {"date": "2026-12-02", "agent": "Finance", "did": "Partner's December budget reconciled line by line; trip budget and UK transfer updated", "wrote": ["data/state/finance.md"]}
+{"date":"2026-12-02","agent":"Content","did":"Script Hooks doc (19, calendar order); data pack for Is Modon Launching Too Many Projects; handoff to Market","wrote":["data/content.json","data/handoffs.json"]}

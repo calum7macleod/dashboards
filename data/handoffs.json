@@ -1406,5 +1406,13 @@
   "to": "Finance",
   "item": "2 Dec screenshots (07:11-07:20 Dubai): 7 files / 74 rows in data/staging/statements/ (raw per image, overlaps left in) + 5 ccBalances appended. Files: tesco-clubcard-20261202 (GBP, bal 5,204.81, avail 545.19), ms-20261202 (GBP, 7,195.76 -> 7,350.25), adib-cc-app-20261127-20261202 (AED, no balance shown; new debits 7,655.94 incl Murabaha 2,331.00, profit credit 2,331.00, plus USD 43.90), bos-20261130-20261201 (GBP, -953.36 -> 13,112.68, chain ties), mashreq-20261124-20261201 (AED, 11,112.90 -> 85,669.65), mashreq-tara-and-rent-20261130-20261201 (AED, 77,069.83 -> 116,942.00, Nov interest 372.17), nationwide-flexdirect-20261120-20261201 (GBP, 351.96 -> 64.44). Unchanged, no file: Virgin, Santander 11,489.64, Barclaycard 9,232.96 (avail 767.04 now printed), BA Amex 36.98, Wise (no new rows; total 358.70 GBP, pots same), Amex Gold 460.00 now due 11 Dec. Not sent: MBNA 1/2, HSBC, Aqua. FLAGS: Mashreq +162,556.75 on 1 Dec, narrative 'S CRS PEND APPROPRIATION CCRD ACCOU EOSB-' (not interpreted) then -48,500 to Tallia Flaher and -39,500 to Tara; Pod Factory returned 15,000 on 1 Dec; MBNA 270.74 expected 2 Dec not posted or upcoming (MBNA 1 min due 3 Dec); Skye limo now posted on both ADIB (AED 721) and M&S (150.00 + 4.49 fee); Murabaha payment = profit credit this month; M&S 12.00 gap still open; Tesco limit 5,750 confirmed by arithmetic",
   "status": "done"
+ },
+ {
+  "id": "h0177",
+  "date": "2026-12-02",
+  "from": "Content",
+  "to": "Market",
+  "item": "Stamp before filming 'Is Modon Launching Too Many Projects' (c146, being scripted 2 Dec): six 2026 Abu Dhabi launches and values in the card notes; whether Modon has launched anything since Wadeem Gardens P1 (30 Sep); Bashayer 3-4 launch date and value (only registrations found); handover years per project.",
+  "status": "open"
  }
 ]
