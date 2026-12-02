@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "account": "Tesco Clubcard",
+    "currency": "GBP",
+    "period": "2026-11-29 to 2026-12-02",
+    "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+    "images": [
+      "IMG_5797"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged flags rows present in an earlier staging file",
+    "sign": "as printed",
+    "printed": {
+      "balance": 5204.81,
+      "availableCredit": 545.19
+    },
+    "flags": [
+      "DD 253.00 (29 Nov) now in balance: 5,457.81 - 253.00 = 5,204.81 ties",
+      "balance + available = 5,750.00 - implied limit confirmed (not printed)",
+      "older rows on screen unchanged from tesco-clubcard-20261129.json and not re-keyed"
+    ],
+    "rowCount": 1,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-02"
+  },
+  "images": [
+    {
+      "image": "IMG_5797",
+      "rows": [
+        {
+          "date": "2026-11-29",
+          "description": "DIRECT DEBIT PAYMENT - THANK YOU",
+          "amount": -253.0,
+          "alreadyStaged": true,
+          "image": "IMG_5797",
+          "position": 1
+        }
+      ]
+    }
+  ]
+}
