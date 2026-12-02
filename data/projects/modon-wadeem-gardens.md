@@ -52,3 +52,10 @@ Modon launch slides via Calum (14 Sep 2026), developer payment-plan graphics (22
 - Plan per Jake: 75% financing, 25% during construction, 5% deposit; mortgage kicks in after 20% paid - "first time in UAE", ADIB product. Consistent with the ADIB 25/75 route on file (bank draws after the fourth 5%). Jake also states Modon's cash plans as "40/60 or 50/50" - supports version A (40/60) in the plan conflict above, not 45/55.
 - Location claims: tunnel coming = quickest route to Dubai, the airport and the Grand Mosque; 25 min to ADGM; 2 km air-conditioned walkway ("largest in Abu Dhabi"); largest mall in Abu Dhabi coming; schools coming.
 - Content note: Wadeem was Jake's top-performing sell reel (32.9K views, scarcity + "buying with me" hook).
+
+
+## Developer unit offer sheet - ADIB plan (via Calum, 2 Dec 2026) - SUPERSEDES the ADIB dates above
+Unit HE-WG-V-5-813 (5-bed): GSA 510.24 sqm, plot 630.00 sqm, estimated completion 30 Jun 2031, total price Đ10,720,000 (launch release 5-bed was Đ10,200,000 - unit premium or price rise, not known which). ADM registration Đ214,400 (2%), DARI fee Đ499.
+"ADIB Wadeem Gardens Payment Plan": 5% down payment on booking · 5% commencement of enabling works 30/06/2027 · 5% appointment of infrastructure contractor 30/12/2027 · 5% 50% completion of infrastructure works 30/06/2028 · 20% commencement of sub-structure 30/10/2028 · 5% completion of facade works 30/10/2030 · 55% at handover.
+The sheet does not say who pays which instalment; buyer 25% / ADIB 20% + 55% is from the Sep launch slide. Handover month now confirmed as 30 Jun 2031 (estimated) on a developer sheet.
+Applied to the 4-bed at Đ8.7M (client comparison doc, 2 Dec 2026): 5% = Đ435,000; 20% = Đ1,740,000; 55% = Đ4,785,000; buyer cash 25% + 2% = Đ2,349,000. Whether the 4-bed is still Đ8.7M is NOT confirmed - only the 5-bed unit price is on this sheet.
