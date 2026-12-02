@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "account": "Mashreq Current",
+    "currency": "AED",
+    "period": "2026-11-09 to 2026-12-01",
+    "source": "UK/UAE app screenshots Wed 2 Dec 26 07:11-07:20 Dubai",
+    "images": [
+      "IMG_5816",
+      "IMG_5815"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged flags rows present in an earlier staging file",
+    "sign": "as printed",
+    "printed": {
+      "totalAvailableBalance": 85669.65,
+      "currentBalance": 85669.65
+    },
+    "flags": [
+      "bridge from 24 Nov capture: 11,112.90 + 162,556.75 - 48,500.00 - 39,500.00 = 85,669.65 ties",
+      "+162,556.75 narrative reads 'S CRS PEND APPROPRIATION CCRD ACCOU EOSB-...' - payer/purpose not stated beyond that; not interpreted",
+      "-48,500.00 Online Local Fund Transfer to TALLIA FLAHER",
+      "account numbers and IBANs redacted"
+    ],
+    "rowCount": 7,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-02"
+  },
+  "images": [
+    {
+      "image": "IMG_5816",
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "description": "Acct to Acct transfer - FUND TRANSFER - [acct redacted] - CALUM LACHLAN MACLEOD TOC-MAE-[id redacted]-26120120121 FUND TRANSFER-MOBILE BANKING /[IBAN redacted] CALUM LACHLAN MACLEOD /REF/ SRN: MAC0112262062313",
+          "amount": -39500.0,
+          "reference": "033AACT26335C3JJ",
+          "note": "to own Tara and Rent",
+          "image": "IMG_5816",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Online Local Fund Transfer (narrative cut at bottom)",
+          "amount": -48500.0,
+          "reference": "033DBLC26335A192",
+          "image": "IMG_5816",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "image": "IMG_5815",
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "description": "Acct to Acct transfer - FUND TRANSFER - [acct redacted] - CALUM LACHLAN MACLEOD TOC-MAE-[id redacted]-26120120121 FUND TRANSFER-MOBILE BANKING /[IBAN redacted] CALUM LACHLAN MACLEOD /REF/ SRN: MAC0112262062313",
+          "amount": -39500.0,
+          "reference": "033AACT26335C3JJ",
+          "note": "to own Tara and Rent",
+          "image": "IMG_5815",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Online Local Fund Transfer - TOC-MAE-[id redacted]-26120120112 FUND TRANSFER-MOBILE BANKING /[IBAN redacted] TALLIA FLAHER EBILAEADXXX SRN: MLC0112262030879",
+          "amount": -48500.0,
+          "reference": "033DBLC26335A192",
+          "image": "IMG_5815",
+          "position": 2
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Funds Transfer - FUND TRANSFER - [acct redacted] - S CRS PEND APPROPRIATION CCRD ACCOU EOSB-261201113046E2:T-2612011132249F / [IBAN redacted] S CRS PEND APPROPRIATION CCRD ACCOU SRN: 12_06_17_9630946",
+          "amount": 162556.75,
+          "reference": "001MACT263351026",
+          "image": "IMG_5815",
+          "position": 3
+        },
+        {
+          "date": "2026-11-24",
+          "description": "IPP TRANSFER - [IBAN redacted] - RONNIE WEBB - MP_2_P - 202611240006B98111031959242",
+          "amount": 4000.0,
+          "reference": "033IPPC263280B04",
+          "alreadyStaged": true,
+          "image": "IMG_5815",
+          "position": 4
+        },
+        {
+          "date": "2026-11-09",
+          "description": "IPP TRANSFER (cut at bottom)",
+          "amount": 130.0,
+          "reference": "033IPPC263130TYD",
+          "alreadyStaged": true,
+          "image": "IMG_5815",
+          "position": 5
+        }
+      ]
+    }
+  ]
+}
