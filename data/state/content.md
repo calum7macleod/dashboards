@@ -318,3 +318,10 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Day three also has "Recording - office board - 15" 10:00-13:00 and "Message Ed" 15:00.
 - ADGM 1-3 hooks still not given to Content.
 - HELD FOR LATER (Calum: "remember the rest for later") - stay as hooks, do not drop: Next Property Crisis, Hype That Will Fail, 11.9 Billion, 9 Times More Homes, Islands Nothing Like Dubai's, 1 In 200 Dollars, Is Dubai Property Finished, Cut Losses, Agents Moving To Abu Dhabi, Brokers Fight, Iran or Covid, Money Back Dubai Offplan, Bad Payment Plan, Oversupply 71%, UK Spent More Since 2001, Islands vs Mountains, UK Refinancing, 7% Yield, Never Been Harder, 16-Storey Tower.
+
+## 55 YEARS - breakout (Metricool 3 Dec 2026, ~16h after posting)
+- 589,711 views, 450,452 reach, 11,198 shares, 3,792 saves, 317 comments, 28,468 likes, 40s avg watch, 32.6% skip (lowest ever). Previous best: Leave Dubai 14,234.
+- Followers 3,887 (30 Nov) -> ~4,879 on Metricool's latest row (daily rows look misaligned - confirm in the app).
+- What it was: a story, not a market piece. Gratitude, a date everyone shares, a hook with a picture in it (two men, a tent), posted at midday on the day. Kept the full speech hook - Content's worry about that line was wrong.
+- Lesson for the plan: dated, shareable, story-led pieces (Christmas, New Year, 6 years in the UAE, anniversaries) are the reach format; fear-led market reels are the follow format; DM product reels are the lead format.
+- Same days: Why I Quit 11,835; Most Popular Islands 2,614 (63% skip); Saadiyat 1,749 (66% skip); Wealthier carousel 1,579.
