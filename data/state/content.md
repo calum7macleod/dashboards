@@ -325,3 +325,4 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - What it was: a story, not a market piece. Gratitude, a date everyone shares, a hook with a picture in it (two men, a tent), posted at midday on the day. Kept the full speech hook - Content's worry about that line was wrong.
 - Lesson for the plan: dated, shareable, story-led pieces (Christmas, New Year, 6 years in the UAE, anniversaries) are the reach format; fear-led market reels are the follow format; DM product reels are the lead format.
 - Same days: Why I Quit 11,835; Most Popular Islands 2,614 (63% skip); Saadiyat 1,749 (66% skip); Wealthier carousel 1,579.
+- 3 Dec 10:02 native: 55 Years at 1,236,998 views, 20.4K sends, 2,388 follows from the reel at ~21h. First reel over a million.
