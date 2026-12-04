@@ -332,3 +332,12 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Instagram followers: 7,459 on Metricool's latest row (3,887 on 30 Nov). Plan targets (jake-plan.md, 26 Sep): 4K end-2026, 10K 2027, 20K 2028, 40K 2029 - end-2026 target passed 2 Dec.
 - Reintroduction reel (3 Dec): 7,187 views, skip 54%. TikTok followers 156 -> 388; 47k TikTok views on 2 Dec. YouTube 35 subscribers (target 100 by 31 Dec).
 - Is Abu Dhabi Overbuilding did not post on 3 Dec as planned.
+
+## 4 Dec 2026 - board shoot and order (Calum)
+- Filmed today on the board: Hudayriyat 20 Minutes Closer (c55), ADGM 20 Minutes Closer (c56), Roads to Nowhere (c74), Pipeline War Proof (c77), Is Modon Launching Too Many Projects (c146). Reshot with new hooks: c59 'Abu Dhabi Is Selling Too Much Property | Or is it', c58 'Is Income Tax Coming to the UAE | Let's look at the country's income to find out' (ends 'No it isn't').
+- c75 Government Spending: not in his filmed list - treated as not reshot (26 Nov take stands). Confirm.
+- Order: his 27 Nov order stands for 5-16 Dec. Then 17 Dec c55, 18 c56, 19 c74, 20 c77, 21 c146.
+- Not filmed: Bubble (c144), Wall Street Crash (c152), ADGM Tax Dodge (c153), Supply Crisis (c86), Etihad (c57), OpenAI (c79).
+- Screens 09, 10, 15 re-rendered (content right of the left fifth; 09 zoomed to the tunnels, bridge line removed); 11, 12 shifted right. Sources for 09/10/15 now rebuilt by Content (not in repo).
+- Is Abu Dhabi Overbuilding scheduled 4 Dec 15:07 by Calum. SUPPLY PDF still not built.
+- Edited, unscheduled: Week in the Life (caption pack given, 6 or 7 Dec), Hand Over by 2030, Third Hill x3.
