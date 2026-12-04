@@ -326,3 +326,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Lesson for the plan: dated, shareable, story-led pieces (Christmas, New Year, 6 years in the UAE, anniversaries) are the reach format; fear-led market reels are the follow format; DM product reels are the lead format.
 - Same days: Why I Quit 11,835; Most Popular Islands 2,614 (63% skip); Saadiyat 1,749 (66% skip); Wealthier carousel 1,579.
 - 3 Dec 10:02 native: 55 Years at 1,236,998 views, 20.4K sends, 2,388 follows from the reel at ~21h. First reel over a million.
+
+## 4 Dec 08:10 - Metricool
+- 55 Years: 1,802,203 views, 1,441,286 reach, 33,520 shares, 12,648 saves at ~44h.
+- Instagram followers: 7,459 on Metricool's latest row (3,887 on 30 Nov). Plan targets (jake-plan.md, 26 Sep): 4K end-2026, 10K 2027, 20K 2028, 40K 2029 - end-2026 target passed 2 Dec.
+- Reintroduction reel (3 Dec): 7,187 views, skip 54%. TikTok followers 156 -> 388; 47k TikTok views on 2 Dec. YouTube 35 subscribers (target 100 by 31 Dec).
+- Is Abu Dhabi Overbuilding did not post on 3 Dec as planned.
