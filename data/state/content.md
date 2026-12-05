@@ -342,3 +342,4 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Is Abu Dhabi Overbuilding scheduled 4 Dec 15:07 by Calum. SUPPLY PDF still not built.
 - Edited, unscheduled: Week in the Life (caption pack given, 6 or 7 Dec), Hand Over by 2030, Third Hill x3.
 - 4 Dec 12:55: Calum shuffled the whole 19 two days forward - now 7 to 23 Dec. 5 Dec = You Don't Know Every Island (scheduled); 6 Dec empty.
+- 5 Dec: SUPPLY PDF built (content-assets/scripts/supply-pdf/). Three supply counts: Knight Frank 36,900 under construction, Cavendish 53,000+ by end-2028, ADREC 71,000 projected by 2030. 288,400 = 2024 (no 2025 figure published). Gap is 8x on KF, ~4x on ADREC - future scripts should say 'between 4 and 8 times' or name the count. ADGM week list (7-13 Dec) and Tara Park carousel text given to Calum, not yet confirmed.
