@@ -5121,5 +5121,38 @@
   "order": 122,
   "maxScore": 3,
   "maxScoreReason": "Default on create 29 Sep"
+ },
+ {
+  "buyer": "Luigi Giuliano (TikTok luigigiuliano625)",
+  "status": "Active",
+  "stage": "New",
+  "score": 2,
+  "date": "2026-12-06",
+  "source": "TikTok DM",
+  "colleague": null,
+  "area": "Abu Dhabi",
+  "cluster1": null,
+  "cluster2": null,
+  "cluster3": null,
+  "matchedUnit": null,
+  "beds": null,
+  "finance": null,
+  "budget": null,
+  "segment": "Offplan",
+  "notes": "6 Dec: inbound TikTok DM in Italian - wants to invest in Abu Dhabi. Italian speaker, no English (uses a translator). Gave an Italian WhatsApp number (in Calum's phone, not stored here). Unqualified: budget, purpose, timeline unknown.",
+  "nextStep": "WhatsApp him in Italian with the three qualifying questions (budget, purpose, timeline)",
+  "history": "6 Dec card created from TikTok DM.",
+  "id": "luigi-giuliano-1",
+  "order": 1028,
+  "touches": [
+   {
+    "date": "2026-12-06",
+    "channel": "tiktok",
+    "summary": "Inbound DM: wants to invest in Abu Dhabi. Calum replied in Italian, got his WhatsApp number."
+   }
+  ],
+  "lastContact": "2026-12-06",
+  "nextTouch": "2026-12-06",
+  "heat": 2
  }
 ]
