@@ -5126,7 +5126,7 @@
   "buyer": "Luigi Giuliano (TikTok luigigiuliano625)",
   "status": "Active",
   "stage": "New",
-  "score": 2,
+  "score": 3,
   "date": "2026-12-06",
   "source": "TikTok DM",
   "colleague": null,
@@ -5139,8 +5139,8 @@
   "finance": null,
   "budget": null,
   "segment": "Offplan",
-  "notes": "6 Dec: inbound TikTok DM in Italian - wants to invest in Abu Dhabi. Italian speaker, no English (uses a translator). Gave an Italian WhatsApp number (in Calum's phone, not stored here). Unqualified: budget, purpose, timeline unknown.",
-  "nextStep": "WhatsApp him in Italian with the three qualifying questions (budget, purpose, timeline)",
+  "notes": "TikTok DM lead, Italian speaker - text only, no English. Already invested in Dubai. Pure investment, not to live. Budget 400k, max 500k - CURRENCY NOT CONFIRMED (likely EUR). Wants to know which Abu Dhabi project is worth it and the payment plans; asked financial district (ADGM/Reem) vs Yas (F1). WhatsApp number in Calum's phone.",
+  "nextStep": "Confirm currency of the 400-500k budget, then send 2-3 project options with payment plans in Italian",
   "history": "6 Dec card created from TikTok DM.",
   "id": "luigi-giuliano-1",
   "order": 1028,
@@ -5149,10 +5149,15 @@
     "date": "2026-12-06",
     "channel": "tiktok",
     "summary": "Inbound DM: wants to invest in Abu Dhabi. Calum replied in Italian, got his WhatsApp number."
+   },
+   {
+    "date": "2026-12-06",
+    "channel": "wa",
+    "summary": "On WhatsApp in Italian: invested in Dubai before, investment only, budget 400k max 500k (currency TBC), asks which project and payment plans, ADGM area vs Yas."
    }
   ],
   "lastContact": "2026-12-06",
   "nextTouch": "2026-12-06",
-  "heat": 2
+  "heat": 3
  }
 ]
