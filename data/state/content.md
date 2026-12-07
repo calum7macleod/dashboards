@@ -357,3 +357,10 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Title only (9): New Launch Financial District by Modon, I Moved Company, World's Richest City, What I Regret, Why Book, Could Modon Go Bankrupt, Why I Bought Offplan In ADGM, ADGM Is The UAE's Best Investment, Could Abu Dhabi Go Bankrupt.
 - Nothing films until Market stamps h0186 (12 items) plus h0183, h0185.
 - Lengths at 155 wpm: Tax Dodge 167 words about 1:05; My First about 205 words 1:20; Financial Centres about 195 words 1:15.
+
+
+## 7 Dec 2026 15:56 - Scripts Live Doc snapshot
+- Saved: content-assets/scripts/2026-12-07-scripts-live-doc.md (his words, unedited).
+- New today: Do I Regret Buying Property Near Abu Dhabi's Wall Street | Yes I'll tell you why in a sec (153 words, about 59s). Open on it: reveal sits at line 2 (advised moving to the end); 'rail stops here' should be 'will stop'; 'fund is headquartered here' is wrong (three funds, only Mubadala on Al Maryah).
+- Tax Dodge in this doc is one line only; the full version is in the ADGM launch working doc.
+- Two docs now hold different versions of the launch scripts - ask Calum which is master before building a shoot doc.
