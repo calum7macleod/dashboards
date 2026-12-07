@@ -13,3 +13,16 @@ Content agent, 7 Dec 2026, for the reel "Is Property Investment Near A Financial
 | ADGM, Abu Dhabi (Reem Island) | Apartments +22% in a year, +66% in two (Content's reading of the ADREC register, unstamped). Workforce 49,000 (+34%), AUM +54%, office towers 99% occupied, Dh60bn+ Al Maryah expansion announced 7 Dec 2026. | ADREC register; Gulf News 7 Dec 2026 |
 
 Finding: in the mature centres it has NOT been a good investment for a decade. It works where the centre is still growing - jobs rising, offices full, few homes. Not found: Hong Kong Central, Frankfurt, Shanghai Lujiazui.
+
+## Why - jobs and supply behind each (added 14:35, unstamped)
+
+| Centre | Jobs / offices | Homes | Source |
+|---|---|---|---|
+| Canary Wharf | Docklands office vacancy "almost 19%" in Q1 2025, highest on record; below 4% eight years earlier | 1,000+ more homes at Wood Wharf | CoStar, 4 Apr 2025 |
+| Lower Manhattan | Private jobs 257,187 in 2024, only +6.4% on 2000. Finance 48.5% of jobs in 2000, 33.6% in 2025 | Housing units 21,337 (2002) to 46,194 (2026); residents 32,446 to 70,761; 5,328 more permitted | NY State Comptroller, Sep 2026 |
+| La Defense | No La Defense vacancy figure found. Paris region office vacancy 11.8% at Q3 2026 (10% a year earlier); La Defense take-up +25% y/y | - | JLL Q3 2026 |
+| Singapore CBD | Offices tight - vacancy at multi-year lows (JLL) - so NOT a jobs failure | 60% stamp duty on foreign buyers since Apr 2023; investor-sized units | JLL; The Edge |
+| DIFC | 10,018 active companies, +30% in 12 months, 2,318 new firms in H1 2026; workforce 50,200 after 4,100 new jobs in 2025; DIFC Square fully leased before completion | 2,868 homes, 1,081 under construction | Gulf News / Khaleej Times 2026 |
+| ADGM | Workforce 49,000 (+34%), AUM +54%, towers 99% occupied | ~250 homes on Al Maryah, 1,100 announced | Gulf News 7 Dec 2026 |
+
+Reading: prices follow jobs growth relative to new homes. Singapore is the exception - jobs fine, tax and product killed it.
