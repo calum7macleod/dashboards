@@ -40,7 +40,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </style>
 <div class="wrap">
 <h1>Launch tracker</h1>
-<p class="sub">Every piece for the ADGM launch fortnight, best at the top. Drag a row, or use the arrows. Your order saves on this device; status is updated by Claude.</p>
+<p class="sub">Priority edits and reposts for the ADGM launch, best at the top. Drag a row, or use the arrows. Your order saves on this device; status is updated by Claude.</p>
 <div class="bar" id="filters"></div>
 <div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
 <div id="list"></div>
@@ -65,43 +65,7 @@ var D=[
 ["r4","Who Is Actually Going to Live in All These Properties","Repost","sched","Scheduled Tue 8 Dec, 17:47"],
 ["r5","Abu Dhabi Owns 0.5% of the World's Stock Market","Repost","edited","Ready - needs caption and a slot"],
 ["r6","Why Dubai Off-Plan Is Riskier Than Abu Dhabi","Repost","edited","Ready - needs caption and a slot"],
-["r7","Abu Dhabi vs Dubai: Who Wins the AI Race","Repost","edited","Ready - needs caption and a slot"],
-["m1","Government Spending UK vs UAE","New reel","editor","With editor"],
-["m2","Dubai Casino Hotel Opening 2029","New reel","editor","With editor"],
-["m3","This Beachfront Island Costs $300 a Square Foot","New reel","editor","With editor"],
-["m4","Is Income Tax Coming to the UAE","New reel","editor","With editor"],
-["m5","Hudayriyat Island Now 20 Minutes Closer to Everywhere","New reel","editor","With editor"],
-["m6","Abu Dhabi Building Roads to Nowhere","New reel","editor","With editor"],
-["m7","This Pipeline Made Abu Dhabi War Proof","New reel","editor","With editor"],
-["m8","YouTube: Who Is Building Abu Dhabi's Mega-Projects","YouTube","editor","With editor"],
-["m9","YouTube: Abu Dhabi's Most Desirable Islands","YouTube","editor","With editor"],
-["d1","What Hudayriyat Communities Hand Over by 2030","New reel","edited","Edited - not scheduled"],
-["d2","Third Hill: Why Not To Buy","New reel","edited","Edited - not scheduled"],
-["d3","Third Hill: Can Never Be Replicated","New reel","edited","Edited - not scheduled"],
-["d4","Third Hill: Most Exclusive Launch of 2026","New reel","edited","Edited - not scheduled"],
-["f1","Will Abu Dhabi's Wall Street Crash Like America's","New reel","film","Scripted - to film"],
-["f2","Is ADGM a Tax Dodge for Hedge Funds","New reel","film","Scripted - to film (script not locked)"],
-["f3","Is Abu Dhabi Property a Bubble","New reel","film","Scripted - to film"],
-["f4","Abu Dhabi Has a Property Supply Crisis","New reel","film","Scripted - to film"],
-["f5","Abu Dhabi State Owned Airline's 20 Billion Dollar Expansion","New reel","film","Scripted - to film"],
-["f6","Abu Dhabi Oil Company World's First to Run on OpenAI","New reel","film","Scripted - to film"],
-["f7","What I Bought - Tara Park","Carousel","film","Slides written - needs design"],
-["s1","1, 2 or 3 Beds - ADGM Jobs vs Homes Sold","New reel","script","To script"],
-["s2","ADGM 3 - Do I Regret Buying There","New reel","script","To script"],
-["s3","What Is Modon Doing Next - Reem Island","New reel","script","To script"],
-["s4","Could Modon Go Bankrupt","New reel","script","To script"],
-["s5","Could Abu Dhabi Go Bankrupt","New reel","script","To script"],
-["s6","Could Hudayriyat Island Fail","New reel","script","To script"],
-["s7","Will Abu Dhabi Crash Like Dubai","New reel","script","To script"],
-["s8","Half of Hudayriyat","New reel","script","To script"],
-["s9","Rent Drop (two reels)","New reel","script","To script"],
-["s10","Holiday to Dubai","New reel","script","To script"],
-["s11","Convincing My Partner","New reel","script","To script"],
-["s12","Why Book Abu Dhabi","New reel","script","To script"],
-["s13","3 Million Pounds in Tax","New reel","script","To script"],
-["s14","Christmas video","New reel","script","To script - idea not picked"],
-["s15","New Year's Eve video","New reel","script","To script - idea not picked"],
-["s16","New Year's Day video","New reel","script","To script - idea not picked"]];
+["r7","Abu Dhabi vs Dubai: Who Wins the AI Race","Repost","edited","Ready - needs caption and a slot"]];
 var LAB={posted:"Posted",sched:"Scheduled",edited:"Ready",editor:"With editor",film:"To film or design",script:"To script"};
 var KEY="launch-tracker-order-v1",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
 var byId={};D.forEach(function(x){byId[x[0]]=x;});
@@ -123,7 +87,7 @@ r.addEventListener("dragleave",function(){r.classList.remove("over");});
 r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
 list.appendChild(r);if(focusId===id){var b=r.querySelector(".mv button");if(b)b.focus({preventScroll:true});}});}
 var fb=document.getElementById("filters");
-[null,"sched","edited","editor","film","script","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
+[null,"sched","edited","editor","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
 b.addEventListener("click",function(){filter=k;fb.querySelectorAll("button").forEach(function(o){o.setAttribute("aria-pressed","false");});b.setAttribute("aria-pressed","true");render();});fb.appendChild(b);});
 var armed=false;
 document.getElementById("reset").addEventListener("click",function(){if(!armed){armed=true;this.textContent="Tap again to reset";return;}armed=false;this.textContent="Reset order";order=D.map(function(x){return x[0];});save();render();msg.textContent="Back to the starting order";});
