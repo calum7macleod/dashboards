@@ -1,0 +1,136 @@
+<title>Launch Tracker</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+/* One ranked list, best at the top. Status is a coloured chip on each row. Order is the viewer's; status is Claude's. */
+:root{--bg:#F5EDE0;--panel:#FFFDF8;--fg:#152A1F;--muted:#5E7468;--line:#D9CDB8;--gold:#9A7B24;
+--posted-bg:#E4E1DA;--posted-fg:#4A4F4B;--sched-bg:#DDEBCB;--sched-fg:#23470A;--edited-bg:#D9E8F8;--edited-fg:#0C447C;
+--editor-bg:#F8E6C4;--editor-fg:#5C3406;--film-bg:#EBDDF6;--film-fg:#4A1E78;--script-bg:#F6DCDC;--script-fg:#7A1F1F}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#152A1F;--panel:#1E3D2F;--fg:#F5EDE0;--muted:#8FA898;--line:#2E5A40;--gold:#E8C96B;
+--posted-bg:#33423A;--posted-fg:#C9D3CC;--sched-bg:#27500A;--sched-fg:#DDEBCB;--edited-bg:#0C447C;--edited-fg:#D9E8F8;
+--editor-bg:#633806;--editor-fg:#F8E6C4;--film-bg:#4A1E78;--film-fg:#EBDDF6;--script-bg:#6B1F1F;--script-fg:#F6DCDC;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#152A1F;--panel:#1E3D2F;--fg:#F5EDE0;--muted:#8FA898;--line:#2E5A40;--gold:#E8C96B;
+--posted-bg:#33423A;--posted-fg:#C9D3CC;--sched-bg:#27500A;--sched-fg:#DDEBCB;--edited-bg:#0C447C;--edited-fg:#D9E8F8;
+--editor-bg:#633806;--editor-fg:#F8E6C4;--film-bg:#4A1E78;--film-fg:#EBDDF6;--script-bg:#6B1F1F;--script-fg:#F6DCDC;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;line-height:1.4}
+.wrap{max-width:820px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:22px;font-weight:600;margin:0 0 4px;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 14px;font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.chip{font-size:12px;font-weight:500;padding:3px 9px;border-radius:6px;white-space:nowrap}
+button{font:inherit;font-size:14px;font-weight:500;padding:8px 14px;border-radius:8px;border:1px solid var(--fg);background:var(--fg);color:var(--bg);cursor:pointer}
+button.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+button.f{padding:5px 10px;font-size:13px;background:transparent;color:var(--fg);border-color:var(--line)}
+button.f[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button:focus-visible,.row:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#msg{font-size:13px;color:var(--muted)}
+.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px;cursor:grab}
+.row.drag{opacity:.45}.row.over{border-color:var(--gold);box-shadow:0 -3px 0 var(--gold)}
+.n{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;text-align:right}
+.t{font-weight:500;overflow-wrap:anywhere}
+.m{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px;font-size:12.5px;color:var(--muted)}
+.mv{display:flex;gap:4px}
+.mv button{padding:0;width:34px;height:34px;font-size:15px;line-height:1;background:transparent;color:var(--fg);border-color:var(--line)}
+.posted{background:var(--posted-bg);color:var(--posted-fg)}.sched{background:var(--sched-bg);color:var(--sched-fg)}.edited{background:var(--edited-bg);color:var(--edited-fg)}
+.editor{background:var(--editor-bg);color:var(--editor-fg)}.film{background:var(--film-bg);color:var(--film-fg)}.script{background:var(--script-bg);color:var(--script-fg)}
+textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.upd{font-size:12.5px;color:var(--muted);margin-top:18px}
+@media (max-width:520px){.row{grid-template-columns:26px minmax(0,1fr) auto;gap:8px}.mv button{width:32px;height:32px}}
+</style>
+<div class="wrap">
+<h1>Launch tracker</h1>
+<p class="sub">Every piece for the ADGM launch fortnight, best at the top. Drag a row, or use the arrows. Your order saves on this device; status is updated by Claude.</p>
+<div class="bar" id="filters"></div>
+<div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
+<div id="list"></div>
+<textarea id="out" hidden readonly aria-label="Your order as text"></textarea>
+<p class="upd" id="upd"></p>
+</div>
+<script>
+(function(){
+var UPDATED="Status as of Mon 7 Dec 2026, 12:25";
+/* id, title, kind, status key, status text */
+var D=[
+["e1","ADGM Now 20 Minutes Closer to Everywhere","New reel","editor","With editor - edit priority 1"],
+["e2","Abu Dhabi's Wall Street Uses English Law","New reel","editor","With editor - edit priority 2"],
+["e3","I Quit Dubai Real Estate for Abu Dhabi","New reel","editor","With editor - edit priority 3"],
+["e4","Is it Too Late to Invest in Abu Dhabi","New reel","editor","With editor - edit priority 4"],
+["e5","Is Modon Launching Too Many Projects","New reel","editor","With editor - edit priority 5"],
+["e6","Dubai Down 16%, Abu Dhabi Up 178%","New reel","editor","With editor - edit priority 6"],
+["e7","Abu Dhabi Is Selling Too Much Property","New reel","editor","With editor - edit priority 7"],
+["r1","Abu Dhabi Is Wealthier Than Dubai","Repost","posted","Posted Mon 7 Dec, 12:06"],
+["r2","I Purchased Off-Plan in Abu Dhabi. What Happens Next","Repost","sched","Scheduled Mon 7 Dec, 17:47"],
+["r3","Why I Bought an Off-Plan Apartment in Abu Dhabi","Repost","sched","Scheduled Tue 8 Dec, 10:07"],
+["r4","Who Is Actually Going to Live in All These Properties","Repost","sched","Scheduled Tue 8 Dec, 17:47"],
+["r5","Abu Dhabi Owns 0.5% of the World's Stock Market","Repost","edited","Ready - needs caption and a slot"],
+["r6","Why Dubai Off-Plan Is Riskier Than Abu Dhabi","Repost","edited","Ready - needs caption and a slot"],
+["r7","Abu Dhabi vs Dubai: Who Wins the AI Race","Repost","edited","Ready - needs caption and a slot"],
+["m1","Government Spending UK vs UAE","New reel","editor","With editor"],
+["m2","Dubai Casino Hotel Opening 2029","New reel","editor","With editor"],
+["m3","This Beachfront Island Costs $300 a Square Foot","New reel","editor","With editor"],
+["m4","Is Income Tax Coming to the UAE","New reel","editor","With editor"],
+["m5","Hudayriyat Island Now 20 Minutes Closer to Everywhere","New reel","editor","With editor"],
+["m6","Abu Dhabi Building Roads to Nowhere","New reel","editor","With editor"],
+["m7","This Pipeline Made Abu Dhabi War Proof","New reel","editor","With editor"],
+["m8","YouTube: Who Is Building Abu Dhabi's Mega-Projects","YouTube","editor","With editor"],
+["m9","YouTube: Abu Dhabi's Most Desirable Islands","YouTube","editor","With editor"],
+["d1","What Hudayriyat Communities Hand Over by 2030","New reel","edited","Edited - not scheduled"],
+["d2","Third Hill: Why Not To Buy","New reel","edited","Edited - not scheduled"],
+["d3","Third Hill: Can Never Be Replicated","New reel","edited","Edited - not scheduled"],
+["d4","Third Hill: Most Exclusive Launch of 2026","New reel","edited","Edited - not scheduled"],
+["f1","Will Abu Dhabi's Wall Street Crash Like America's","New reel","film","Scripted - to film"],
+["f2","Is ADGM a Tax Dodge for Hedge Funds","New reel","film","Scripted - to film (script not locked)"],
+["f3","Is Abu Dhabi Property a Bubble","New reel","film","Scripted - to film"],
+["f4","Abu Dhabi Has a Property Supply Crisis","New reel","film","Scripted - to film"],
+["f5","Abu Dhabi State Owned Airline's 20 Billion Dollar Expansion","New reel","film","Scripted - to film"],
+["f6","Abu Dhabi Oil Company World's First to Run on OpenAI","New reel","film","Scripted - to film"],
+["f7","What I Bought - Tara Park","Carousel","film","Slides written - needs design"],
+["s1","1, 2 or 3 Beds - ADGM Jobs vs Homes Sold","New reel","script","To script"],
+["s2","ADGM 3 - Do I Regret Buying There","New reel","script","To script"],
+["s3","What Is Modon Doing Next - Reem Island","New reel","script","To script"],
+["s4","Could Modon Go Bankrupt","New reel","script","To script"],
+["s5","Could Abu Dhabi Go Bankrupt","New reel","script","To script"],
+["s6","Could Hudayriyat Island Fail","New reel","script","To script"],
+["s7","Will Abu Dhabi Crash Like Dubai","New reel","script","To script"],
+["s8","Half of Hudayriyat","New reel","script","To script"],
+["s9","Rent Drop (two reels)","New reel","script","To script"],
+["s10","Holiday to Dubai","New reel","script","To script"],
+["s11","Convincing My Partner","New reel","script","To script"],
+["s12","Why Book Abu Dhabi","New reel","script","To script"],
+["s13","3 Million Pounds in Tax","New reel","script","To script"],
+["s14","Christmas video","New reel","script","To script - idea not picked"],
+["s15","New Year's Eve video","New reel","script","To script - idea not picked"],
+["s16","New Year's Day video","New reel","script","To script - idea not picked"]];
+var LAB={posted:"Posted",sched:"Scheduled",edited:"Ready",editor:"With editor",film:"To film or design",script:"To script"};
+var KEY="launch-tracker-order-v1",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
+var byId={};D.forEach(function(x){byId[x[0]]=x;});
+var order=D.map(function(x){return x[0];}),filter=null;
+try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.length){var seen={};var o=[];s.forEach(function(id){if(byId[id]&&!seen[id]){seen[id]=1;o.push(id);}});order.forEach(function(id){if(!seen[id])o.push(id);});order=o;msg.textContent="Your saved order";}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textContent="Saved on this device";}catch(e){msg.textContent="Could not save here - use Copy my order";}out.hidden=true;}
+function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
+var dragId=null;
+function render(focusId){list.innerHTML="";order.forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
+var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;
+r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m"><span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div></div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button></div>';
+r.querySelectorAll(".mv button").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,cur=order.indexOf(id),to=cur+d;
+if(filter){while(to>=0&&to<order.length&&byId[order[to]][3]!==filter)to+=d;}move(id,to);});});
+r.addEventListener("dragstart",function(e){dragId=id;r.classList.add("drag");try{e.dataTransfer.setData("text/plain",id);}catch(_){}});
+r.addEventListener("dragend",function(){dragId=null;r.classList.remove("drag");});
+r.addEventListener("dragover",function(e){e.preventDefault();r.classList.add("over");});
+r.addEventListener("dragleave",function(){r.classList.remove("over");});
+r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
+list.appendChild(r);if(focusId===id){var b=r.querySelector(".mv button");if(b)b.focus({preventScroll:true});}});}
+var fb=document.getElementById("filters");
+[null,"sched","edited","editor","film","script","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
+b.addEventListener("click",function(){filter=k;fb.querySelectorAll("button").forEach(function(o){o.setAttribute("aria-pressed","false");});b.setAttribute("aria-pressed","true");render();});fb.appendChild(b);});
+var armed=false;
+document.getElementById("reset").addEventListener("click",function(){if(!armed){armed=true;this.textContent="Tap again to reset";return;}armed=false;this.textContent="Reset order";order=D.map(function(x){return x[0];});save();render();msg.textContent="Back to the starting order";});
+document.getElementById("copy").addEventListener("click",function(){var txt="My launch order:\n"+order.map(function(id,i){var x=byId[id];return (i+1)+". "+x[1]+" ["+x[4]+"]";}).join("\n");out.value=txt;out.hidden=false;
+function fb2(){out.focus();out.select();msg.textContent="Select all and copy, then paste it to Claude";}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){msg.textContent="Copied - paste it to Claude";},fb2);}else{fb2();}});
+document.getElementById("upd").textContent=UPDATED;
+render();
+})();
+</script>
