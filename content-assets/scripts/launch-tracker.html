@@ -41,7 +41,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </style>
 <div class="wrap">
 <h1>Launch tracker</h1>
-<p class="sub">Priority edits and reposts for the ADGM launch. Drag any row up or down, or use the arrows - whatever its status. Your order saves on this device; status is updated by Claude.</p>
+<p class="sub">Priority edits, reposts and the scripts in work for the ADGM launch. Drag any row up or down, or use the arrows - whatever its status. Your order saves on this device; status is updated by Claude.</p>
 <div class="bar" id="filters"></div>
 <div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
 <div id="list"></div>
@@ -50,7 +50,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Status as of Mon 7 Dec 2026, 12:25";
+var UPDATED="Status as of Mon 7 Dec 2026, 13:22";
 /* id, title, kind, status key, status text */
 var D=[
 ["r2","I Purchased Off-Plan in Abu Dhabi. What Happens Next","Repost","sched","Scheduled Mon 7 Dec, 17:47"],
@@ -66,8 +66,15 @@ var D=[
 ["e5","Is Modon Launching Too Many Projects","New reel","editor","With editor - edit priority 5"],
 ["e6","Dubai Down 16%, Abu Dhabi Up 178%","New reel","editor","With editor - edit priority 6"],
 ["e7","Abu Dhabi Is Selling Too Much Property","New reel","editor","With editor - edit priority 7"],
-["r1","Abu Dhabi Is Wealthier Than Dubai","Repost","posted","Posted Mon 7 Dec, 12:06"]];
-var LAB={posted:"Posted",sched:"Scheduled",edited:"Backup reposts",editor:"With editor",film:"To film or design",script:"To script"};
+["r1","Abu Dhabi Is Wealthier Than Dubai","Repost","posted","Posted Mon 7 Dec, 12:06"],
+["w1","Will Abu Dhabi's Wall Street Crash Like America's","New reel","film","Scripted - ready to film"],
+["w2","Is ADGM a Tax Dodge for Hedge Funds","New reel","film","Scripted - needs your sign-off, then film"],
+["w3","Is Abu Dhabi Property a Bubble","New reel","film","Scripted - ready to film"],
+["w4","Abu Dhabi Has a Property Supply Crisis","New reel","film","Scripted - one line to fix, then film"],
+["w5","Do I Regret Buying in ADGM","New reel","script","Title only - needs hook and script"],
+["w6","Why Book Abu Dhabi Off-Plan with an Abu Dhabi Agent","New reel","script","Hooked - needs script"],
+["w7","Could Modon Go Bankrupt","New reel","script","Hook only - needs rehook and script"]];
+var LAB={posted:"Posted",sched:"Scheduled",edited:"Backup reposts",editor:"With editor",film:"Scripted, to film",script:"To script"};
 var KEY="launch-tracker-order-v4",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
 var byId={};D.forEach(function(x){byId[x[0]]=x;});
 var order=D.map(function(x){return x[0];}),filter=null;
@@ -76,7 +83,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textCont
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
 var dragId=null;
-var SEC=["posted","sched","editor","edited"],SECLAB={0:"Already posted",1:"Up next - your order"};
+var SEC=["posted","sched","editor","film","script","edited"],SECLAB={0:"Already posted",1:"Up next - your order"};
 function grp(id){return byId[id][3]==="posted"?0:1;}
 if(!(s&&s.length))order.sort(function(a,b){return SEC.indexOf(byId[a][3])-SEC.indexOf(byId[b][3]);});
 function view(){return order.slice().sort(function(a,b){return grp(a)-grp(b);});}
@@ -93,7 +100,7 @@ r.addEventListener("dragleave",function(){r.classList.remove("over");});
 r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&grp(dragId)===grp(id)){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
 list.appendChild(r);if(focusId===id){var b=r.querySelector(".mv button");if(b)b.focus({preventScroll:true});}});}
 var fb=document.getElementById("filters");
-[null,"sched","edited","editor","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
+[null,"sched","editor","film","script","edited","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
 b.addEventListener("click",function(){filter=k;fb.querySelectorAll("button").forEach(function(o){o.setAttribute("aria-pressed","false");});b.setAttribute("aria-pressed","true");render();});fb.appendChild(b);});
 var armed=false;
 document.getElementById("reset").addEventListener("click",function(){if(!armed){armed=true;this.textContent="Tap again to reset";return;}armed=false;this.textContent="Reset order";order=D.map(function(x){return x[0];});save();render();msg.textContent="Back to the starting order";});
