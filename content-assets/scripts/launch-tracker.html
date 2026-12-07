@@ -41,7 +41,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </style>
 <div class="wrap">
 <h1>Launch tracker</h1>
-<p class="sub">Priority edits and reposts for the ADGM launch. Drag a row within its section, or use the arrows. Your order saves on this device; status is updated by Claude.</p>
+<p class="sub">Priority edits and reposts for the ADGM launch. Drag any row up or down, or use the arrows - whatever its status. Your order saves on this device; status is updated by Claude.</p>
 <div class="bar" id="filters"></div>
 <div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
 <div id="list"></div>
@@ -68,7 +68,7 @@ var D=[
 ["e7","Abu Dhabi Is Selling Too Much Property","New reel","editor","With editor - edit priority 7"],
 ["r1","Abu Dhabi Is Wealthier Than Dubai","Repost","posted","Posted Mon 7 Dec, 12:06"]];
 var LAB={posted:"Posted",sched:"Scheduled",edited:"Backup reposts",editor:"With editor",film:"To film or design",script:"To script"};
-var KEY="launch-tracker-order-v3",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
+var KEY="launch-tracker-order-v4",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
 var byId={};D.forEach(function(x){byId[x[0]]=x;});
 var order=D.map(function(x){return x[0];}),filter=null;
 try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.length){var seen={};var o=[];s.forEach(function(id){if(byId[id]&&!seen[id]){seen[id]=1;o.push(id);}});order.forEach(function(id){if(!seen[id])o.push(id);});order=o;msg.textContent="Your saved order";}}catch(e){}
@@ -76,19 +76,21 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textCont
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
 var dragId=null;
-var SEC=["posted","sched","editor","edited"],SECLAB={posted:"Already posted",sched:"Scheduled",editor:"With editor - in edit priority order",edited:"Backup reposts - only if we need them"};
-function view(){return order.slice().sort(function(a,b){return SEC.indexOf(byId[a][3])-SEC.indexOf(byId[b][3]);});}
+var SEC=["posted","sched","editor","edited"],SECLAB={0:"Already posted",1:"Up next - your order"};
+function grp(id){return byId[id][3]==="posted"?0:1;}
+if(!(s&&s.length))order.sort(function(a,b){return SEC.indexOf(byId[a][3])-SEC.indexOf(byId[b][3]);});
+function view(){return order.slice().sort(function(a,b){return grp(a)-grp(b);});}
 function render(focusId){list.innerHTML="";var last=null;view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
-if(x[3]!==last){last=x[3];var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[x[3]]||x[3];list.appendChild(h);}
+if(grp(id)!==last){last=grp(id);var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[last];list.appendChild(h);}
 var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;
 r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m"><span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div></div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button></div>';
-r.querySelectorAll(".mv button").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return byId[o][3]===x[3];}),k=same.indexOf(id)+d;
+r.querySelectorAll(".mv button").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return grp(o)===grp(id)&&(!filter||byId[o][3]===filter);}),k=same.indexOf(id)+d;
 if(k<0||k>=same.length)return;var other=same[k],a=order.indexOf(id),c=order.indexOf(other);order[a]=other;order[c]=id;save();render(id);});});
 r.addEventListener("dragstart",function(e){dragId=id;r.classList.add("drag");try{e.dataTransfer.setData("text/plain",id);}catch(_){}});
 r.addEventListener("dragend",function(){dragId=null;r.classList.remove("drag");});
 r.addEventListener("dragover",function(e){e.preventDefault();r.classList.add("over");});
 r.addEventListener("dragleave",function(){r.classList.remove("over");});
-r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&byId[dragId][3]===x[3]){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
+r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&grp(dragId)===grp(id)){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
 list.appendChild(r);if(focusId===id){var b=r.querySelector(".mv button");if(b)b.focus({preventScroll:true});}});}
 var fb=document.getElementById("filters");
 [null,"sched","edited","editor","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
