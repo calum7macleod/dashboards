@@ -36,11 +36,12 @@ button:focus-visible,.row:focus-visible{outline:2px solid var(--gold);outline-of
 .editor{background:var(--editor-bg);color:var(--editor-fg)}.film{background:var(--film-bg);color:var(--film-fg)}.script{background:var(--script-bg);color:var(--script-fg)}
 textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px}
 .upd{font-size:12.5px;color:var(--muted);margin-top:18px}
+.sec{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:20px 0 8px}
 @media (max-width:520px){.row{grid-template-columns:26px minmax(0,1fr) auto;gap:8px}.mv button{width:32px;height:32px}}
 </style>
 <div class="wrap">
 <h1>Launch tracker</h1>
-<p class="sub">Priority edits and reposts for the ADGM launch, best at the top. Drag a row, or use the arrows. Your order saves on this device; status is updated by Claude.</p>
+<p class="sub">Priority edits and reposts for the ADGM launch. Drag a row within its section, or use the arrows. Your order saves on this device; status is updated by Claude.</p>
 <div class="bar" id="filters"></div>
 <div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
 <div id="list"></div>
@@ -52,6 +53,12 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 var UPDATED="Status as of Mon 7 Dec 2026, 12:25";
 /* id, title, kind, status key, status text */
 var D=[
+["r2","I Purchased Off-Plan in Abu Dhabi. What Happens Next","Repost","sched","Scheduled Mon 7 Dec, 17:47"],
+["r3","Why I Bought an Off-Plan Apartment in Abu Dhabi","Repost","sched","Scheduled Tue 8 Dec, 10:07"],
+["r4","Who Is Actually Going to Live in All These Properties","Repost","sched","Scheduled Tue 8 Dec, 17:47"],
+["r5","Abu Dhabi Owns 0.5% of the World's Stock Market","Repost","edited","Backup - needs caption and a slot"],
+["r6","Why Dubai Off-Plan Is Riskier Than Abu Dhabi","Repost","edited","Backup - needs caption and a slot"],
+["r7","Abu Dhabi vs Dubai: Who Wins the AI Race","Repost","edited","Backup - needs caption and a slot"],
 ["e1","ADGM Now 20 Minutes Closer to Everywhere","New reel","editor","With editor - edit priority 1"],
 ["e2","Abu Dhabi's Wall Street Uses English Law","New reel","editor","With editor - edit priority 2"],
 ["e3","I Quit Dubai Real Estate for Abu Dhabi","New reel","editor","With editor - edit priority 3"],
@@ -59,15 +66,9 @@ var D=[
 ["e5","Is Modon Launching Too Many Projects","New reel","editor","With editor - edit priority 5"],
 ["e6","Dubai Down 16%, Abu Dhabi Up 178%","New reel","editor","With editor - edit priority 6"],
 ["e7","Abu Dhabi Is Selling Too Much Property","New reel","editor","With editor - edit priority 7"],
-["r1","Abu Dhabi Is Wealthier Than Dubai","Repost","posted","Posted Mon 7 Dec, 12:06"],
-["r2","I Purchased Off-Plan in Abu Dhabi. What Happens Next","Repost","sched","Scheduled Mon 7 Dec, 17:47"],
-["r3","Why I Bought an Off-Plan Apartment in Abu Dhabi","Repost","sched","Scheduled Tue 8 Dec, 10:07"],
-["r4","Who Is Actually Going to Live in All These Properties","Repost","sched","Scheduled Tue 8 Dec, 17:47"],
-["r5","Abu Dhabi Owns 0.5% of the World's Stock Market","Repost","edited","Ready - needs caption and a slot"],
-["r6","Why Dubai Off-Plan Is Riskier Than Abu Dhabi","Repost","edited","Ready - needs caption and a slot"],
-["r7","Abu Dhabi vs Dubai: Who Wins the AI Race","Repost","edited","Ready - needs caption and a slot"]];
-var LAB={posted:"Posted",sched:"Scheduled",edited:"Ready",editor:"With editor",film:"To film or design",script:"To script"};
-var KEY="launch-tracker-order-v1",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
+["r1","Abu Dhabi Is Wealthier Than Dubai","Repost","posted","Posted Mon 7 Dec, 12:06"]];
+var LAB={posted:"Posted",sched:"Scheduled",edited:"Backup reposts",editor:"With editor",film:"To film or design",script:"To script"};
+var KEY="launch-tracker-order-v3",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
 var byId={};D.forEach(function(x){byId[x[0]]=x;});
 var order=D.map(function(x){return x[0];}),filter=null;
 try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.length){var seen={};var o=[];s.forEach(function(id){if(byId[id]&&!seen[id]){seen[id]=1;o.push(id);}});order.forEach(function(id){if(!seen[id])o.push(id);});order=o;msg.textContent="Your saved order";}}catch(e){}
@@ -75,23 +76,26 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textCont
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
 var dragId=null;
-function render(focusId){list.innerHTML="";order.forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
+var SEC=["posted","sched","editor","edited"],SECLAB={posted:"Already posted",sched:"Scheduled",editor:"With editor - in edit priority order",edited:"Backup reposts - only if we need them"};
+function view(){return order.slice().sort(function(a,b){return SEC.indexOf(byId[a][3])-SEC.indexOf(byId[b][3]);});}
+function render(focusId){list.innerHTML="";var last=null;view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
+if(x[3]!==last){last=x[3];var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[x[3]]||x[3];list.appendChild(h);}
 var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;
 r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m"><span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div></div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button></div>';
-r.querySelectorAll(".mv button").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,cur=order.indexOf(id),to=cur+d;
-if(filter){while(to>=0&&to<order.length&&byId[order[to]][3]!==filter)to+=d;}move(id,to);});});
+r.querySelectorAll(".mv button").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return byId[o][3]===x[3];}),k=same.indexOf(id)+d;
+if(k<0||k>=same.length)return;var other=same[k],a=order.indexOf(id),c=order.indexOf(other);order[a]=other;order[c]=id;save();render(id);});});
 r.addEventListener("dragstart",function(e){dragId=id;r.classList.add("drag");try{e.dataTransfer.setData("text/plain",id);}catch(_){}});
 r.addEventListener("dragend",function(){dragId=null;r.classList.remove("drag");});
 r.addEventListener("dragover",function(e){e.preventDefault();r.classList.add("over");});
 r.addEventListener("dragleave",function(){r.classList.remove("over");});
-r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
+r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&byId[dragId][3]===x[3]){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
 list.appendChild(r);if(focusId===id){var b=r.querySelector(".mv button");if(b)b.focus({preventScroll:true});}});}
 var fb=document.getElementById("filters");
 [null,"sched","edited","editor","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
 b.addEventListener("click",function(){filter=k;fb.querySelectorAll("button").forEach(function(o){o.setAttribute("aria-pressed","false");});b.setAttribute("aria-pressed","true");render();});fb.appendChild(b);});
 var armed=false;
 document.getElementById("reset").addEventListener("click",function(){if(!armed){armed=true;this.textContent="Tap again to reset";return;}armed=false;this.textContent="Reset order";order=D.map(function(x){return x[0];});save();render();msg.textContent="Back to the starting order";});
-document.getElementById("copy").addEventListener("click",function(){var txt="My launch order:\n"+order.map(function(id,i){var x=byId[id];return (i+1)+". "+x[1]+" ["+x[4]+"]";}).join("\n");out.value=txt;out.hidden=false;
+document.getElementById("copy").addEventListener("click",function(){var txt="My launch order:\n"+view().map(function(id,i){var x=byId[id];return (i+1)+". "+x[1]+" ["+x[4]+"]";}).join("\n");out.value=txt;out.hidden=false;
 function fb2(){out.focus();out.select();msg.textContent="Select all and copy, then paste it to Claude";}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){msg.textContent="Copied - paste it to Claude";},fb2);}else{fb2();}});
 document.getElementById("upd").textContent=UPDATED;
