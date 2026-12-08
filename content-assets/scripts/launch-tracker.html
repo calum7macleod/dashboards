@@ -55,11 +55,11 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Status as of Tue 8 Dec 2026, 07:22";
+var UPDATED="Status as of Tue 8 Dec 2026, 13:45";
 /* id, title, kind, status key, status text */
 var D=[
 ["r2","I Purchased Off-Plan in Abu Dhabi. What Happens Next","Repost","sched","Scheduled Wed 9 Dec, 10:07"],
-["r3","Why I Bought an Off-Plan Apartment in Abu Dhabi","Repost","sched","Scheduled Tue 8 Dec, 10:07"],
+["r3","Why I Bought an Off-Plan Apartment in Abu Dhabi","Repost","posted","Posted Tue 8 Dec, 10:07"],
 ["r4","Who Is Actually Going to Live in All These Properties","Repost","sched","Scheduled Tue 8 Dec, 17:47"],
 ["r5","Abu Dhabi Owns 0.5% of the World's Stock Market","Repost","edited","Backup - needs caption and a slot"],
 ["r6","Why Dubai Off-Plan Is Riskier Than Abu Dhabi","Repost","edited","Backup - needs caption and a slot"],
@@ -84,10 +84,13 @@ var D=[
 ["w10","Where I Invested as an Agent Who Sees Every Project","New reel","film","Scripted - numbers with Market, then film"],
 ["w11","Property Investment Near Financial Centres Is Bad","New reel","film","Scripted - numbers with Market, then film"],
 ["w12","My First UAE Property Investment","New reel","film","Scripted - numbers with Market, then film"],
-["w13","New Launch Financial District by Modon","New reel","script","Title only - needs hook and script"],
+["w13","New Modon Launch Al Markaz","New reel","editor","Filmed Tue 8 Dec, marina view - to edit"],
 ["w14","I Moved Company for Early Booking Access","New reel","script","Title only - needs hook and script"],
 ["w15","Abu Dhabi Is the World's Richest City","New reel","script","Hooked - needs script"],
-["w16","Could Abu Dhabi Go Bankrupt","New reel","script","Title only - needs hook and script"]];
+["w16","Could Abu Dhabi Go Bankrupt","New reel","script","Title only - needs hook and script"],
+["a1","Al Markaz Launch Gets Me Excited About My Own Investment","New reel","editor","Filmed Tue 8 Dec, marina view - to edit"],
+["a2","Modon Just Announced 14 Thousand New Homes In ADGM","New reel","editor","Filmed Tue 8 Dec, marina view - to edit"],
+["a3","Equinox is More Premium than Any Other Branded Residence","New reel","editor","Filmed Tue 8 Dec, marina view - to edit"]];
 var LAB={posted:"Posted",sched:"Scheduled",edited:"Backup reposts",editor:"With editor",film:"Scripted, to film",script:"To script"};
 var KEY="launch-tracker-order-v4",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
 var byId={};D.forEach(function(x){byId[x[0]]=x;});

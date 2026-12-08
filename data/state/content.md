@@ -391,3 +391,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - 5k+ view pattern (IG since Nov): Calum in the title (Why I quit / Why I will leave), Dubai named in the hook, numbered list with last point held back, blunt. Developer or district-only titles sink (1.5-2.5k, 60-70% skip).
 - Launch doc now 26 entries (11 scripted). NOT on the tracker - Calum said not yet.
 - Handoff h0187 to Market.
+
+
+## 8 Dec 2026 13:45 - four AlMarkaz naturals FILMED (marina view behind)
+- c155 New Modon Launch Al Markaz; c156 Gets Me Excited About My Own Investment; c157 14 thousand new Homes; c158 Equinox is More Premium. On the launch tracker as 'Filmed Tue 8 Dec, marina view - to edit'.
+- Filmed as written, so these went on camera unstamped: '7 of the world's 20 biggest hedge funds' / 'a third of'; '85% owned by L'imad' (he told a colleague 80% the same day); 'rail starts at ADGM... central Dubai'; 'first handover in 4 years'; DIFC 'around a third' of the homes.
+- Calum is sorting tracker order next.
