@@ -53,7 +53,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Status as of Tue 8 Dec 2026, 13:47";
+var UPDATED="Status as of Tue 8 Dec 2026, 13:49";
 /* id, title, kind, status key, status text */
 var D=[
 ["r2","I Purchased Off-Plan in Abu Dhabi. What Happens Next","Repost","sched","Scheduled Wed 9 Dec, 10:07"],
@@ -101,6 +101,10 @@ var dragId=null;
 var SEC=["posted","sched","editor","film","script","edited"],SECLAB={0:"Already posted",1:"Up next - your order"};
 function grp(id){return byId[id][3]==="posted"?0:1;}
 if(!(s&&s.length))order.sort(function(a,b){return SEC.indexOf(byId[a][3])-SEC.indexOf(byId[b][3]);});
+/* one-off: Calum asked for the four AlMarkaz reels at the top (8 Dec). Runs once per browser, then his own order rules again. */
+var PIN=["w13","a1","a2","a3"],PK="launch-tracker-pin-20261208a";
+function pinTop(){order=PIN.concat(order.filter(function(id){return PIN.indexOf(id)<0;}));}
+try{if(!localStorage.getItem(PK)){pinTop();localStorage.setItem(PK,"1");localStorage.setItem(KEY,JSON.stringify(order));}}catch(e){pinTop();}
 function view(){return order.slice().sort(function(a,b){return grp(a)-grp(b);});}
 function render(focusId){list.innerHTML="";var last=null;view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
 if(grp(id)!==last){last=grp(id);var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[last];list.appendChild(h);}
