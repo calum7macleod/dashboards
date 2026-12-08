@@ -364,3 +364,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - New today: Do I Regret Buying Property Near Abu Dhabi's Wall Street | Yes I'll tell you why in a sec (153 words, about 59s). Open on it: reveal sits at line 2 (advised moving to the end); 'rail stops here' should be 'will stop'; 'fund is headquartered here' is wrong (three funds, only Mubadala on Al Maryah).
 - Tax Dodge in this doc is one line only; the full version is in the ADGM launch working doc.
 - Two docs now hold different versions of the launch scripts - ask Calum which is master before building a shoot doc.
+
+
+## 8 Dec 2026 07:18 - actions for Sanjar (editor), pinned at the top of the launch tracker
+- 1. Ensure sound is fixed on all content for this week.
+- 2. Redo ADGM 20 Minutes with fixed sound and a slightly different visual hook so it's new - after everything for today and tomorrow is edited.
+- c56 posted 7 Dec 18:07 with a sound issue.
