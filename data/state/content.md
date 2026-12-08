@@ -431,3 +431,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Calum's rules for the plan: first 10 launch reels inside 9-14 Dec; ADGM ones by Fri 18 Dec; general Abu Dhabi after; similar reels on different days; non-ADGM waits.
 - Everything non-ADGM previously dated in content.json (casino, beachfront, Third Hill, c55, c58, c59, c74, c77 etc.) is paused until after 19 Dec - postDates on those cards are now stale.
 - 14:07 is a placeholder third slot - not checked against Metricool best times.
+
+
+## 8 Dec 2026 16:30 - launch tracker controls
+- Each day has - and + to set how many posts go out (0 to 6, default 3); each reel has arrows (one slot) and -1d / +1d (whole day). His order and day counts live in his browser only - ask him for 'Copy my order' before assuming the default plan still stands.
+- English Law caption pack given (plan slot Fri 11 Dec 14:07; it is the ready spare). The reel promises 'a full analysis PDF' for DM ADGM - no such PDF exists yet; offered to build it.
+- New Modon Launch draft reviewed in Metricool: caption right; date was in the past (8 Dec 16:19), Facebook set to Post not Reel, no first comment.

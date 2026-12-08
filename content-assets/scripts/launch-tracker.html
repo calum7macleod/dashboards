@@ -38,13 +38,15 @@ button:focus-visible,.row:focus-visible{outline:2px solid var(--gold);outline-of
 textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px}
 .upd{font-size:12.5px;color:var(--muted);margin-top:18px}
 .sec{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:20px 0 8px}
-.day{font-size:14px;font-weight:600;color:var(--gold);margin:14px 0 6px;padding-top:8px;border-top:1px solid var(--line)}
+.day{font-size:14px;font-weight:600;color:var(--gold);margin:14px 0 6px;padding-top:8px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.day .dc{display:flex;gap:8px;align-items:center;font-weight:500;color:var(--muted);font-size:13px}
+.day .dc button{padding:0;width:30px;height:30px;font-size:16px;line-height:1;background:transparent;color:var(--fg);border-color:var(--line)}
 .slot{font-variant-numeric:tabular-nums;font-weight:600;color:var(--fg)}
 @media (max-width:520px){.row{grid-template-columns:26px minmax(0,1fr) auto;gap:8px}.mv button{width:32px;height:32px}.mv{flex-wrap:wrap;width:68px}}
 </style>
 <div class="wrap">
 <h1>Launch tracker</h1>
-<p class="sub">The ADGM launch posting plan, 3 a day from Wed 9 Dec. Slots follow the order: the arrows move a reel one slot, -1d and +1d move it a whole day, and you can drag. Every date below shifts to match. Your order saves on this device; status is updated by Claude.</p>
+<p class="sub">The ADGM launch posting plan from Wed 9 Dec. Use - and + beside a day to set how many go out that day. The arrows move a reel one slot, -1d and +1d move it a whole day, and you can drag. Everything below re-dates to match. Your order saves on this device; status is updated by Claude.</p>
 <h2 class="sec" style="margin-top:0">Actions for Sanjar</h2>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">1. Ensure sound is fixed on all content for this week</span></div>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:18px"><span class="t">2. Redo ADGM 20 Minutes with fixed sound and a slightly different visual hook so it's new</span><div class="m">After everything for today and tomorrow is edited</div></div>
@@ -56,7 +58,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Tue 8 Dec 2026, 16:18";
+var UPDATED="Plan and status as of Tue 8 Dec 2026, 16:30";
 /* id, title, kind, status key, status text */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
@@ -109,20 +111,32 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textCont
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
 var dragId=null;
-var SECLAB={0:"Already posted or going out today",1:"Posting plan - 3 a day from Wed 9 Dec",2:"Later - not ADGM"};
+var SECLAB={0:"Already posted or going out today",1:"Posting plan from Wed 9 Dec",2:"Later - not ADGM"};
 var G0={r1:1,e1:1,r3:1,r4:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1};
 function grp(id){return G0[id]?0:(G2[id]?2:1);}
 var TIMES=["10:07","14:07","17:47"],DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-function dayOf(k){var d=new Date(2026,11,9+Math.floor(k/3));return DN[d.getDay()]+" "+d.getDate()+" "+MN[d.getMonth()];}
-function slots(){var m={},k=0;view().forEach(function(o){if(grp(o)===1){m[o]={day:dayOf(k),time:TIMES[k%3]};k++;}});return m;}
+var TBY={1:["17:47"],2:["10:07","17:47"],3:["10:07","14:07","17:47"],4:["10:07","13:07","16:07","19:07"],5:["09:07","11:37","14:07","16:37","19:07"],6:["08:07","10:07","12:37","15:07","17:47","20:07"]};
+var CK="launch-tracker-daycounts-v1",counts={};try{counts=JSON.parse(localStorage.getItem(CK))||{};}catch(e){}
+function cnt(d){var c=counts[d];return (c===0||c)?c:3;}
+function setCnt(d,c){counts[d]=Math.max(0,Math.min(6,c));try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}render();}
+function dayName(d){var x=new Date(2026,11,9+d);return DN[x.getDay()]+" "+x.getDate()+" "+MN[x.getMonth()];}
+function layout(){var plan=view().filter(function(o){return grp(o)===1;}),days=[],m={},k=0,d=0,empty=0;
+while(k<plan.length&&d<120){var c=cnt(d);if(c===0){empty++;if(empty>20)c=3;}else{empty=0;}
+var ids=plan.slice(k,k+c);days.push({d:d,c:c,ids:ids});ids.forEach(function(o,i){m[o]={d:d,day:dayName(d),time:(TBY[c]||TBY[3])[i],i:i};});k+=c;d++;}
+return {m:m,days:days,plan:plan};}
+function slots(){return layout().m;}
+function dayHead(d){var c=cnt(d),h=document.createElement("div");h.className="day";h.innerHTML='<span>'+dayName(d)+'</span><span class="dc"><button aria-label="One fewer post on '+dayName(d)+'" data-c="-1">&minus;</button><span>'+c+(c===1?" post":" posts")+'</span><button aria-label="One more post on '+dayName(d)+'" data-c="1">+</button></span>';
+h.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){setCnt(d,cnt(d)+(+b.dataset.c));});});return h;}
 function view(){return order.slice().sort(function(a,b){return grp(a)-grp(b);});}
-function render(focusId){list.innerHTML="";var last=null,lastDay=null,sl=slots();view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
+function render(focusId){list.innerHTML="";var last=null,lastD=-1,sl=slots();view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
 if(grp(id)!==last){last=grp(id);var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[last];list.appendChild(h);}
-if(sl[id]&&sl[id].day!==lastDay){lastDay=sl[id].day;var dh=document.createElement("div");dh.className="day";dh.textContent=lastDay;list.appendChild(dh);}
+if(sl[id]&&sl[id].d>lastD){for(var dd=lastD+1;dd<=sl[id].d;dd++)list.appendChild(dayHead(dd));lastD=sl[id].d;}
 var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;
 r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m">'+(sl[id]?'<span class="slot">'+sl[id].time+'</span>':'')+'<span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div></div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button>'+(sl[id]?'<button class="dj" aria-label="Move to the day before" data-j="-3">-1d</button><button class="dj" aria-label="Move to the day after" data-j="3">+1d</button>':'')+'</div>';
-r.querySelectorAll(".mv button[data-j]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var j=+b.dataset.j,same=view().filter(function(o){return grp(o)===1;}),k=Math.max(0,Math.min(same.length-1,same.indexOf(id)+j));
-if(k===same.indexOf(id))return;var target=same[k];order.splice(order.indexOf(id),1);order.splice(order.indexOf(target)+(j>0?1:0),0,id);save();render(id);});});
+r.querySelectorAll(".mv button[data-j]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var j=(+b.dataset.j)>0?1:-1,L2=layout(),cur=L2.m[id],di=-1;L2.days.forEach(function(x,n){if(x.d===cur.d)di=n;});var ti=di+j;while(ti>=0&&ti<L2.days.length&&L2.days[ti].c===0)ti+=j;
+var plan=L2.plan.filter(function(o){return o!==id;}),T;
+if(ti<0)T=0;else if(ti>=L2.days.length)T=plan.length;else{var start=0;for(var n=0;n<ti;n++)start+=L2.days[n].c;T=Math.min(plan.length,start+Math.min(cur.i,L2.days[ti].c-1));}
+plan.splice(T,0,id);var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;});order=g0.concat(plan,g2);save();render(id);});});
 r.querySelectorAll(".mv button[data-d]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return grp(o)===grp(id)&&(!filter||byId[o][3]===filter);}),k=same.indexOf(id)+d;
 if(k<0||k>=same.length)return;var other=same[k],a=order.indexOf(id),c=order.indexOf(other);order[a]=other;order[c]=id;save();render(id);});});
 r.addEventListener("dragstart",function(e){dragId=id;r.classList.add("drag");try{e.dataTransfer.setData("text/plain",id);}catch(_){}});
