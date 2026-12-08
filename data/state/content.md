@@ -437,3 +437,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Each day has - and + to set how many posts go out (0 to 6, default 3); each reel has arrows (one slot) and -1d / +1d (whole day). His order and day counts live in his browser only - ask him for 'Copy my order' before assuming the default plan still stands.
 - English Law caption pack given (plan slot Fri 11 Dec 14:07; it is the ready spare). The reel promises 'a full analysis PDF' for DM ADGM - no such PDF exists yet; offered to build it.
 - New Modon Launch draft reviewed in Metricool: caption right; date was in the past (8 Dec 16:19), Facebook set to Post not Reel, no first comment.
+
+
+## 8 Dec 2026 16:42 - New Modon Launch Al Markaz POSTED
+- c155 posted Tue 8 Dec 16:12 on all five networks, a day ahead of plan. Who Will Live repost moved by Calum to 18:47 today.
+- Plan re-flowed one slot earlier (30 reels, Wed 9 to Fri 18 Dec, 3 a day by default). Tail reordered to keep similar reels on different days. Dates in content-assets/scripts/2026-12-08-posting-plan.md and on cards c156-c173 are now one slot out - the tracker is the live plan.
+- 48h metrics for c155 due Thu 10 Dec 16:12.
