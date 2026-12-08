@@ -374,3 +374,11 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 
 ## 8 Dec 2026 07:22 - video comments (launch tracker, under the Sanjar actions)
 - English Law: check sound; blur or remove the Google Earth bit to make it as hidden as possible.
+
+
+## 8 Dec 2026 07:30 - THE LAUNCH: Al Markaz (Modon, ADGM)
+- Calum shared the masterplan slide (photo of the launch screen). Not yet confirmed whether the name can be used publicly.
+- Masterplan: 1.3 million sqm area; 50,000+ sqm parks and greenery; 14,000+ homes; 70-berth marina; 7 hotels and resorts; 5 schools and early learning centres; 3 healthcare facilities.
+- Script impact: 14,000 homes clashes with 'adds only 1,100 homes' (that was Aldar/Mubadala's Al Maryah expansion) and with the scarcity lines in Supply Crisis / Every Launch. 14,000 is about 38% of the 37,000 under construction citywide.
+- Counter-angle: ADGM workforce 49,027, +34% = about 12,400 new workers in a year. 14,000 homes over the whole build is roughly one year of workforce growth.
+- Comparison: DIFC Zabeel District Phase A = 463 homes (one source, Feb 2026).
