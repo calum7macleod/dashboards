@@ -417,3 +417,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Snapshot (his words, unedited): content-assets/scripts/2026-12-08-adgm-launch-doc-1527.md.
 - 26 scripts. 4 filmed today (c155-c158). 22 to film. Not on the launch tracker except the 4 filmed and the earlier 16 rows.
 - Blocked on off-the-record numbers: Modon Is Keeping 65%, 50% Pre-Let. Blocked on a figure from Calum: Phase 1 (Tara Park P1 vs P2 price).
+
+
+## 8 Dec 2026 15:32 - all 22 remaining launch scripts cleared to film
+- Calum: 'Jake said I can film them' - Modon Is Keeping 65% and 50% Pre-Let are cleared by Jake (figures remain off the record / unsourced publicly).
+- Phase 1: no Tara Park line (Calum's call). His doc version has none.
+- Shoot Doc 2 - 8 Dec 2026.docx built: 22 scripts, one per page, hook first, his words verbatim, in doc order.
