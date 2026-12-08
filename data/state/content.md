@@ -423,3 +423,11 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Calum: 'Jake said I can film them' - Modon Is Keeping 65% and 50% Pre-Let are cleared by Jake (figures remain off the record / unsourced publicly).
 - Phase 1: no Tara Park line (Calum's call). His doc version has none.
 - Shoot Doc 2 - 8 Dec 2026.docx built: 22 scripts, one per page, hook first, his words verbatim, in doc order.
+
+
+## 8 Dec 2026 15:50 - POSTING PLAN SET: 3 a day, Wed 9 to Sat 19 Dec
+- Launch tracker rebuilt as the plan (31 reels, slots 10:07 / 14:07 / 17:47, dates follow row order). Plan file: content-assets/scripts/2026-12-08-posting-plan.md.
+- Recording order agreed (22): Burj Khalifa Effect, I Moved Company, Offices 99%, Phase 1, Equinox or Unbranded, Why Book, Modon 65%, 50% Pre-Let, Al Markaz vs DIFC 2, Could Modon Go Bankrupt, Do I Regret, World's Richest City, My First, I See Every Launch, Tax Dodge, Wall Street Crash, Financial Centres, Best Investment, Why I Purchased, Could Abu Dhabi Go Bankrupt, Bubble, Supply Crisis. Shoot Doc 2 is in the earlier order for 11-19 - rebuild on his 'go'.
+- Calum's rules for the plan: first 10 launch reels inside 9-14 Dec; ADGM ones by Fri 18 Dec; general Abu Dhabi after; similar reels on different days; non-ADGM waits.
+- Everything non-ADGM previously dated in content.json (casino, beachfront, Third Hill, c55, c58, c59, c74, c77 etc.) is paused until after 19 Dec - postDates on those cards are now stale.
+- 14:07 is a placeholder third slot - not checked against Metricool best times.
