@@ -411,3 +411,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Modon H1 2026 (Gulf News 30 Jul 2026): property sales AED 26bn (2.6x H1 2025, AED 23bn in Abu Dhabi); revenue AED 9.2bn (+40%); net profit AED 2.2bn; backlog AED 65.4bn (doubled); unrestricted cash AED 8.6bn + AED 1.5bn undrawn; net debt AED 912m, 0.18x EBITDA; total assets AED 92bn; equity AED 57bn; recurring revenue 38% of group; Hudayriyat Golf Estates AED 13bn in days.
 - Scripted this afternoon in his style: Offices 99% Full (NY 21% empty, his final), Phase 1 (needs Tara Park P1 vs P2 price), I Moved Company (his short version, keyword ACCESS), Why Book With An Abu Dhabi Agent (benefits version), World's Richest City (1.9tn, 'every cryptocurrency' - true 8 Dec at 1.82tn total crypto cap, margin 4%), Could Modon Go Bankrupt.
 - New keyword: ACCESS = wants to book (high intent). ADGM = wants information.
+
+
+## 8 Dec 2026 15:27 - ADGM Launch Doc: all 26 scripted
+- Snapshot (his words, unedited): content-assets/scripts/2026-12-08-adgm-launch-doc-1527.md.
+- 26 scripts. 4 filmed today (c155-c158). 22 to film. Not on the launch tracker except the 4 filmed and the earlier 16 rows.
+- Blocked on off-the-record numbers: Modon Is Keeping 65%, 50% Pre-Let. Blocked on a figure from Calum: Phase 1 (Tara Park P1 vs P2 price).
