@@ -370,3 +370,7 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - 1. Ensure sound is fixed on all content for this week.
 - 2. Redo ADGM 20 Minutes with fixed sound and a slightly different visual hook so it's new - after everything for today and tomorrow is edited.
 - c56 posted 7 Dec 18:07 with a sound issue.
+
+
+## 8 Dec 2026 07:22 - video comments (launch tracker, under the Sanjar actions)
+- English Law: check sound; blur or remove the Google Earth bit to make it as hidden as possible.
