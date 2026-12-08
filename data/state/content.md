@@ -397,3 +397,10 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - c155 New Modon Launch Al Markaz; c156 Gets Me Excited About My Own Investment; c157 14 thousand new Homes; c158 Equinox is More Premium. On the launch tracker as 'Filmed Tue 8 Dec, marina view - to edit'.
 - Filmed as written, so these went on camera unstamped: '7 of the world's 20 biggest hedge funds' / 'a third of'; '85% owned by L'imad' (he told a colleague 80% the same day); 'rail starts at ADGM... central Dubai'; 'first handover in 4 years'; DIFC 'around a third' of the homes.
 - Calum is sorting tracker order next.
+
+
+## 8 Dec 2026 14:16 - STANDING RULE (Calum): one relatable line in every script
+- Every future script carries one thing that makes a number relative, like 'they could buy every bitcoin on earth with that money'. One per script, on the biggest number, anchored to things his audience knows. Verify it like any figure.
+- His writing style (learned today, he rejected three polished drafts): fact first then reason; one bullet is one breath, no full stops, joined with 'and' or commas; numbers as spoken ('14 thousand', '34 percent'); plain words ('I purchased', 'myself'); Dubai or London as yardstick; one dry aside; own purchase near the end; ends on the DM line, no punchline. Keep number formats consistent through a script.
+- Scripted today in his style: Al Markaz vs DIFC 2 (Wall Streets hook, homes-per-worker ratio 1 per 3 vs 1 per 10+); Burj Khalifa Effect (finished 14:14). Both unstamped.
+- 10 to script: Al Markaz vs DIFC 2 (done), Burj Khalifa Effect (done), Equinox or Unbranded (drafted), Phase 1, Offices 99% Full, World's Richest City, Why Book, I Moved Company, Modon Keeping 65% (needs source), 50% Pre-Let (needs source).
