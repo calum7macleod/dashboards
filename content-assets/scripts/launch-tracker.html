@@ -58,21 +58,21 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Tue 8 Dec 2026, 16:42";
+var UPDATED="Plan and status as of Tue 8 Dec 2026, 19:32";
 /* id, title, kind, status key, status text */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
 ["e1", "ADGM Now 20 Minutes Closer to Everywhere", "New reel", "posted", "Posted Mon 7 Dec, 18:07 - sound issue, redo planned"],
 ["r3", "Why I Bought an Off-Plan Apartment in Abu Dhabi", "Repost", "posted", "Posted Tue 8 Dec, 10:07"],
 ["w13", "New Modon Launch Al Markaz", "Launch", "posted", "Posted Tue 8 Dec, 16:12"],
-["r4", "Who Is Actually Going to Live in All These Properties", "Repost", "sched", "Going out today, Tue 8 Dec, 18:47"],
+["r4", "Who Is Actually Going to Live in All These Properties", "Repost", "posted", "Posted Tue 8 Dec, 18:47"],
+["e2", "Abu Dhabi's Wall Street Uses English Law", "ADGM", "sched", "Scheduled in Metricool"],
 ["r2", "I Purchased Off-Plan in Abu Dhabi. What Happens Next", "Repost", "sched", "Scheduled in Metricool"],
 ["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["n1", "The Burj Khalifa Effect Is Coming To Abu Dhabi", "Launch", "film", "Scripted - to film"],
 ["a1", "Al Markaz Launch Gets Me Excited About My Own Investment", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["w14", "I Moved Company for Early Booking Access", "Launch", "film", "Scripted - to film"],
-["e2", "Abu Dhabi's Wall Street Uses English Law", "ADGM", "edited", "Edited and approved - needs scheduling"],
 ["n2", "Offices are 99% Full in Abu Dhabi's Wall Street", "Launch", "film", "Scripted - to film"],
 ["n3", "Phase 1 Buyers Make The Most Money", "Launch", "film", "Scripted - to film"],
 ["w5", "Do I Regret Buying Property Near Abu Dhabi's Wall Street", "ADGM", "film", "Scripted - to film"],
@@ -111,7 +111,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textCont
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
 var dragId=null;
-var SECLAB={0:"Already posted or going out today",1:"Posting plan from Wed 9 Dec",2:"Later - not ADGM"};
+var SECLAB={0:"Already posted",1:"Posting plan from Wed 9 Dec",2:"Later - not ADGM"};
 var G0={r1:1,e1:1,r3:1,r4:1,w13:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1};
 function grp(id){return G0[id]?0:(G2[id]?2:1);}
 var TIMES=["10:07","14:07","17:47"],DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];

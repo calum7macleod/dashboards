@@ -443,3 +443,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - c155 posted Tue 8 Dec 16:12 on all five networks, a day ahead of plan. Who Will Live repost moved by Calum to 18:47 today.
 - Plan re-flowed one slot earlier (30 reels, Wed 9 to Fri 18 Dec, 3 a day by default). Tail reordered to keep similar reels on different days. Dates in content-assets/scripts/2026-12-08-posting-plan.md and on cards c156-c173 are now one slot out - the tracker is the live plan.
 - 48h metrics for c155 due Thu 10 Dec 16:12.
+
+
+## 8 Dec 2026 19:32 - Metricool check
+- Posted today: Why I Bought (10:07), New Modon Launch Al Markaz (16:12), Who Will Live (18:47).
+- Scheduled: English Law Wed 9 Dec 10:07 (c73); What Happens Next moved to Wed 9 Dec 14:07. Tracker updated to match.
+- Phase 1 Buyers (c162): scripted, not filmed, not in Metricool. Default plan slot Fri 11 Dec 17:47; fourth in recording order.
