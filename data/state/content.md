@@ -382,3 +382,12 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Script impact: 14,000 homes clashes with 'adds only 1,100 homes' (that was Aldar/Mubadala's Al Maryah expansion) and with the scarcity lines in Supply Crisis / Every Launch. 14,000 is about 38% of the 37,000 under construction citywide.
 - Counter-angle: ADGM workforce 49,027, +34% = about 12,400 new workers in a year. 14,000 homes over the whole build is roughly one year of workforce growth.
 - Comparison: DIFC Zabeel District Phase A = 463 homes (one source, Feb 2026).
+
+
+## 8 Dec 2026 12:05 - AlMarkaz launch day scripting
+- Official name: AlMarkaz ADGM (one word). Launch coverage confirms: 14,000+ homes for 50,000+ residents, offices for 40,000+ employees and 2,000+ companies, L'imad Towers 120,000 sqm (L'imad and Modon HQs), UAE's first Equinox hotel and residences, AlMarkaz station to DIFC in 30 minutes, 70-berth marina, 6km waterfront.
+- Shoot Doc - 8 Dec 2026.docx built (4 scripts, his words): New Modon Launch Al Markaz; Al Markaz Launch Gets Me Excited; Modon Just Announced 14 thousand new Homes; Equinox is More Premium.
+- In work: Modon Is Keeping 65% (belief angle; 65% unsourced); Equinox or Unbranded (studio, stat heavy; research note 2026-12-08-research-branded-vs-unbranded.md).
+- 5k+ view pattern (IG since Nov): Calum in the title (Why I quit / Why I will leave), Dubai named in the hook, numbered list with last point held back, blunt. Developer or district-only titles sink (1.5-2.5k, 60-70% skip).
+- Launch doc now 26 entries (11 scripted). NOT on the tracker - Calum said not yet.
+- Handoff h0187 to Market.
