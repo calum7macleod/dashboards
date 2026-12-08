@@ -404,3 +404,10 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - His writing style (learned today, he rejected three polished drafts): fact first then reason; one bullet is one breath, no full stops, joined with 'and' or commas; numbers as spoken ('14 thousand', '34 percent'); plain words ('I purchased', 'myself'); Dubai or London as yardstick; one dry aside; own purchase near the end; ends on the DM line, no punchline. Keep number formats consistent through a script.
 - Scripted today in his style: Al Markaz vs DIFC 2 (Wall Streets hook, homes-per-worker ratio 1 per 3 vs 1 per 10+); Burj Khalifa Effect (finished 14:14). Both unstamped.
 - 10 to script: Al Markaz vs DIFC 2 (done), Burj Khalifa Effect (done), Equinox or Unbranded (drafted), Phase 1, Offices 99% Full, World's Richest City, Why Book, I Moved Company, Modon Keeping 65% (needs source), 50% Pre-Let (needs source).
+
+
+## 8 Dec 2026 15:10 - CORRECTION: Modon ownership, and Modon accounts
+- L'imad Holding owns 84.76% of Modon Holding since 30 Oct 2025 (bought out IHC and ADQ). L'imad is wholly owned by the Abu Dhabi government. Source: Modon's own announcement. Calum's '85% owned by L'imad' is CORRECT - Content was wrong for two days saying it was split with IHC. The '80%' he sent a colleague on 8 Dec is the wrong one.
+- Modon H1 2026 (Gulf News 30 Jul 2026): property sales AED 26bn (2.6x H1 2025, AED 23bn in Abu Dhabi); revenue AED 9.2bn (+40%); net profit AED 2.2bn; backlog AED 65.4bn (doubled); unrestricted cash AED 8.6bn + AED 1.5bn undrawn; net debt AED 912m, 0.18x EBITDA; total assets AED 92bn; equity AED 57bn; recurring revenue 38% of group; Hudayriyat Golf Estates AED 13bn in days.
+- Scripted this afternoon in his style: Offices 99% Full (NY 21% empty, his final), Phase 1 (needs Tara Park P1 vs P2 price), I Moved Company (his short version, keyword ACCESS), Why Book With An Abu Dhabi Agent (benefits version), World's Richest City (1.9tn, 'every cryptocurrency' - true 8 Dec at 1.82tn total crypto cap, margin 4%), Could Modon Go Bankrupt.
+- New keyword: ACCESS = wants to book (high intent). ADGM = wants information.
