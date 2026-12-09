@@ -28,3 +28,34 @@ Dubai Hills 347,500 to 260,000 (-25%; only 58 and 93 leases). JLT / Jumeirah Isl
 - Villas fell a little more than apartments on the median.
 - Cheapest areas held; mid and prime fell most.
 - Published research for comparison: fam Properties new apartment leases -9.1% Aug-Oct vs 2025; same building and unit -15.3% vs January.
+
+
+## By community (same names as Jake Nazer's chart) - added 9 Dec 07:50
+Apartments, new leases. 'Same size' = change measured inside size bands (15-45, 45-75, 75-115, 115-170, 170+ sq m) and weighted, so a shift toward smaller or bigger flats does not move it. This is the figure on the studio screen 16-rents-apartments.jpg.
+
+| Community | Feb leases | Nov leases | Feb median | Nov median | Median change | Same-size change |
+|---|---|---|---|---|---|---|
+| JVT | 163 | 404 | 75,000 | 65,000 | -13.3% | -7.7% |
+| Dubai Sports City | 316 | 429 | 60,000 | 53,000 | -11.7% | -9.9% |
+| Jumeirah Lakes Towers | 325 | 414 | 93,400 | 79,000 | -15.4% | -10.3% |
+| Sobha Hartland | 175 | 191 | 110,000 | 100,000 | -9.1% | -10.9% |
+| Town Square | 162 | 192 | 72,000 | 64,231 | -10.8% | -11.1% |
+| DAMAC Hills | 193 | 235 | 70,000 | 50,000 | -28.6% | -12.1% |
+| Dubai Marina | 752 | 910 | 131,125 | 114,841 | -12.4% | -14.4% |
+| Dubai South | 273 | 316 | 57,000 | 50,000 | -12.3% | -14.4% |
+| JVC | 1484 | 1854 | 75,000 | 63,000 | -16.0% | -15.2% |
+| City Walk | 76 | 87 | 215,000 | 175,000 | -18.6% | -15.3% |
+| Downtown Dubai | 1118 | 1308 | 182,500 | 165,000 | -9.6% | -15.3% |
+| Dubai Hills | 227 | 407 | 115,000 | 103,000 | -10.4% | -16.0% |
+| Al Furjan | 129 | 165 | 75,000 | 66,000 | -12.0% | -16.5% |
+| Business Bay | 1085 | 1505 | 107,000 | 85,000 | -20.6% | -16.6% |
+| The Greens | 128 | 163 | 120,000 | 95,000 | -20.8% | -17.2% |
+| Meydan | 398 | 542 | 70,000 | 55,000 | -21.4% | -19.5% |
+| Creek Harbour | 1102 | 1807 | 125,000 | 113,000 | -9.6% | -20.2% |
+| Palm Jumeirah | 139 | 164 | 235,000 | 170,000 | -27.7% | -20.4% |
+
+Not possible from the register: JGE (shares an area with Production City), JBR and Bluewaters (inside Dubai Marina's area), DIFC, Al Barari, Jumeirah Bay; MJL and DAMAC Hills 2 apartments have too few leases.
+
+Villas, new leases (median change): Dubai Sports City 11% (82/54 leases); DAMAC Hills 2 0% (235/256 leases); DAMAC Hills -2% (46/46 leases); Town Square -6% (66/54 leases); Al Furjan -7% (21/24 leases); JVC -15% (61/54 leases); Dubai South -15% (80/72 leases); Jumeirah Lakes Towers -20% (27/40 leases); Meydan -24% (24/20 leases); Dubai Hills -25% (58/93 leases).
+
+CORRECTION to the area labels above: Al Hebiah Fifth is Remraam / DAMAC Lagoons, not DAMAC Hills. DAMAC Hills is Al Hebiah Third (villas 210,000 to 205,000, -2%). Wadi Al Safa 7 is Arabian Ranches 2 / Serena, not Arabian Ranches 3.
