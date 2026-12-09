@@ -449,3 +449,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Posted today: Why I Bought (10:07), New Modon Launch Al Markaz (16:12), Who Will Live (18:47).
 - Scheduled: English Law Wed 9 Dec 10:07 (c73); What Happens Next moved to Wed 9 Dec 14:07. Tracker updated to match.
 - Phase 1 Buyers (c162): scripted, not filmed, not in Metricool. Default plan slot Fri 11 Dec 17:47; fourth in recording order.
+
+
+## 9 Dec 2026 07:30 - LOCKED: all 22 filmed today, all in the studio
+- Calum: recording all 22 remaining launch-doc scripts today (Wed 9 Dec), all in studio. Order: Burj Khalifa Effect, I Moved Company, Offices 99%, Phase 1, Equinox or Unbranded, Why Book, Modon 65%, 50% Pre-Let, Al Markaz vs DIFC 2, Could Modon Go Bankrupt, Do I Regret, World's Richest City, My First, I See Every Launch, Tax Dodge, Wall Street Crash, Financial Centres, Best Investment, Why I Purchased, Could Abu Dhabi Go Bankrupt, Bubble, Supply Crisis. 3,802 words, about 24.5 min of speech.
+- He may also film some pre-launch hooked reels today - asked for the list of hooks (27 hooked cards, none scripted).
+- Today in Metricool: English Law 10:07, What Happens Next 14:07; 17:47 open.
