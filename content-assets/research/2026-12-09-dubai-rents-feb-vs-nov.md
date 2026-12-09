@@ -85,3 +85,16 @@ Size bands 60-170, 170-230, 230-300, 300-400, 400+ sq m; a band counts when both
 | Jumeirah Islands | 27 | 40 | -19.9% | -21.2% | 97% |
 
 WARNING: the plain median overstated two areas because the mix of villa sizes changed between months. Dubai Hills is -25% on the plain median but -10% like for like; Meydan is -24% plain and not usable (44 leases, 40% coverage). Use the same-size column on camera. Meydan and Al Furjan villas are left off the screen.
+
+
+## Villa screen 17 rebuilt 9 Dec 08:10 - four thin areas added at Calum's request
+Bands need 4+ leases a month here (6+ elsewhere). Marked * and hatched on the screen.
+
+| Community | Feb leases | Nov leases | Plain median | Same-size change | Coverage |
+|---|---|---|---|---|---|
+| Meydan | 24 | 20 | -23.8% | +3.3% | 55% |
+| Palm Jumeirah | 12 | 14 | -30.8% | 0.0% | 88% |
+| JVT | 15 | 22 | +1.7% | -7.7% | 86% |
+| Al Furjan | 21 | 24 | -7.1% | -10.1% | 91% |
+
+Palm: the 400+ sq m band is 12 leases in Feb and 11 in Nov, median 1.5m AED both months. The -31% plain median comes from three smaller homes (327-339 sq m) appearing in November. Meydan: +3% rests on 13 Feb and 11 Nov leases. Not for firm claims on camera.
