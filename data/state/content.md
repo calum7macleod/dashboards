@@ -455,3 +455,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Calum: recording all 22 remaining launch-doc scripts today (Wed 9 Dec), all in studio. Order: Burj Khalifa Effect, I Moved Company, Offices 99%, Phase 1, Equinox or Unbranded, Why Book, Modon 65%, 50% Pre-Let, Al Markaz vs DIFC 2, Could Modon Go Bankrupt, Do I Regret, World's Richest City, My First, I See Every Launch, Tax Dodge, Wall Street Crash, Financial Centres, Best Investment, Why I Purchased, Could Abu Dhabi Go Bankrupt, Bubble, Supply Crisis. 3,802 words, about 24.5 min of speech.
 - He may also film some pre-launch hooked reels today - asked for the list of hooks (27 hooked cards, none scripted).
 - Today in Metricool: English Law 10:07, What Happens Next 14:07; 17:47 open.
+
+
+## 9 Dec 2026 07:50 - Dubai rents Feb vs Nov 2026, own analysis
+- Calum exported two DLD rent-contract files (Feb and Nov 2026). Analysis: content-assets/research/2026-12-09-dubai-rents-feb-vs-nov.md. Conflict start date confirmed 28 Feb 2026, so February is the last month before.
+- New apartment leases -6.7% (75,000 to 70,000); new villa leases -8.1% (185,000 to 170,000); renewals up 1-2%.
+- Scripting this morning, his order: Rent Dropping Apartments (c133), Rent Dropping Villas (c141), Iran or Covid (c18), 3 Million Pounds In Tax (c119), Should Owners Cut Losses (c145).
