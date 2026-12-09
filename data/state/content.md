@@ -474,3 +474,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - ADGM Launch Doc is now 30 scripts; 1-4 recorded. Recording Doc - 9 Dec 2026.docx covers 5-30 (26 scripts, 88 sections of 15-25s, 4,639 words, about 30 min of speech), words untouched. Copy: content-assets/scripts/2026-12-09-recording-doc.md.
 - New in the doc since yesterday: 27 Apartment Rents, 28 Villa Rents, 29 Iran or Covid, 30 3 Million Pounds In Tax. c145 Cut Losses dropped.
 - Standing: never edit his words in a recording doc; sections 15-25s each.
+
+- 08:53: recording doc rebuilt as plain teleprompter paragraphs (no bullets/times). Equinox or Unbranded (c164) rewritten pro-Equinox at Calum's request and swapped in: verdict now 'Equinox', unbranded only for rent-today buyers. His Word doc still holds the old version.
