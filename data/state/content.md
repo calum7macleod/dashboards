@@ -461,3 +461,10 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Calum exported two DLD rent-contract files (Feb and Nov 2026). Analysis: content-assets/research/2026-12-09-dubai-rents-feb-vs-nov.md. Conflict start date confirmed 28 Feb 2026, so February is the last month before.
 - New apartment leases -6.7% (75,000 to 70,000); new villa leases -8.1% (185,000 to 170,000); renewals up 1-2%.
 - Scripting this morning, his order: Rent Dropping Apartments (c133), Rent Dropping Villas (c141), Iran or Covid (c18), 3 Million Pounds In Tax (c119), Should Owners Cut Losses (c145).
+
+
+## 9 Dec 2026 08:05 - rent reels: screens and scripts
+- Screens 16 (apartments, 18 of Jake's areas) and 17 (villas, 15 communities) in content-assets/scripts/screens/. Same-size adjusted changes, Feb vs Nov 2026.
+- Apartment reel script is Calum's own (structure copied from a Jake Nazer video; data is ours): 'How Much Have Apartment Rents Dropped in Dubai Since The Conflict'. 282 thousand off-plan apartments in 2.5 years is Jake's stat, unsourced here.
+- Villa reel rewritten to the same-size figures. Do NOT use 'Dubai Hills down a quarter' - that was a size-mix artefact; like for like it is -10%.
+- Area label corrections: Al Hebiah Fifth = Remraam / DAMAC Lagoons; Al Hebiah Third = DAMAC Hills; Wadi Al Safa 7 = Arabian Ranches 2 / Serena; Wadi Al Safa 5 = Villanova / Arabian Ranches 3; Al Hebiah Sixth = Mudon.

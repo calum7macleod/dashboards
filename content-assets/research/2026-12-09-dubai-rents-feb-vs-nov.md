@@ -59,3 +59,29 @@ Not possible from the register: JGE (shares an area with Production City), JBR a
 Villas, new leases (median change): Dubai Sports City 11% (82/54 leases); DAMAC Hills 2 0% (235/256 leases); DAMAC Hills -2% (46/46 leases); Town Square -6% (66/54 leases); Al Furjan -7% (21/24 leases); JVC -15% (61/54 leases); Dubai South -15% (80/72 leases); Jumeirah Lakes Towers -20% (27/40 leases); Meydan -24% (24/20 leases); Dubai Hills -25% (58/93 leases).
 
 CORRECTION to the area labels above: Al Hebiah Fifth is Remraam / DAMAC Lagoons, not DAMAC Hills. DAMAC Hills is Al Hebiah Third (villas 210,000 to 205,000, -2%). Wadi Al Safa 7 is Arabian Ranches 2 / Serena, not Arabian Ranches 3.
+
+
+## Villas by community, same-size adjusted - added 9 Dec 08:05 (studio screen 17-rents-villas.jpg)
+Size bands 60-170, 170-230, 230-300, 300-400, 400+ sq m; a band counts when both months have 6+ leases. Shown on the screen only where both months have 25+ leases and the bands cover 70%+ of them.
+
+| Community | Feb leases | Nov leases | Median change | Same-size change | Coverage |
+|---|---|---|---|---|---|
+| Meydan | 24 | 20 | -23.8% | 6.4% | 36% |
+| The Valley | 59 | 66 | 0.0% | -1.2% | 77% |
+| DAMAC Hills 2 | 235 | 256 | 0.0% | -2.4% | 98% |
+| Mudon | 68 | 57 | -4.1% | -3.8% | 96% |
+| Town Square | 66 | 54 | -6.2% | -4.3% | 94% |
+| Arabian Ranches 2 & Serena | 62 | 66 | -1.5% | -4.6% | 91% |
+| DAMAC Hills | 46 | 46 | -2.4% | -5.4% | 74% |
+| Dubai Sports City | 82 | 54 | 10.9% | -7.8% | 99% |
+| Villanova & Arabian Ranches 3 | 166 | 229 | -10.0% | -8.9% | 100% |
+| Dubai Hills | 58 | 93 | -25.2% | -9.6% | 100% |
+| Al Furjan | 21 | 24 | -7.1% | -10.7% | 67% |
+| The Springs & Meadows | 68 | 115 | -13.0% | -10.8% | 97% |
+| DAMAC Lagoons | 32 | 136 | -11.8% | -12.5% | 77% |
+| Dubai South | 80 | 72 | -15.3% | -13.7% | 97% |
+| Arabian Ranches | 30 | 39 | -15.0% | -17.4% | 74% |
+| JVC | 61 | 54 | -15.0% | -17.6% | 86% |
+| Jumeirah Islands | 27 | 40 | -19.9% | -21.2% | 97% |
+
+WARNING: the plain median overstated two areas because the mix of villa sizes changed between months. Dubai Hills is -25% on the plain median but -10% like for like; Meydan is -24% plain and not usable (44 leases, 40% coverage). Use the same-size column on camera. Meydan and Al Furjan villas are left off the screen.
