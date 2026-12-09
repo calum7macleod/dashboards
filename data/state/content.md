@@ -468,3 +468,9 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Apartment reel script is Calum's own (structure copied from a Jake Nazer video; data is ours): 'How Much Have Apartment Rents Dropped in Dubai Since The Conflict'. 282 thousand off-plan apartments in 2.5 years is Jake's stat, unsourced here.
 - Villa reel rewritten to the same-size figures. Do NOT use 'Dubai Hills down a quarter' - that was a size-mix artefact; like for like it is -10%.
 - Area label corrections: Al Hebiah Fifth = Remraam / DAMAC Lagoons; Al Hebiah Third = DAMAC Hills; Wadi Al Safa 7 = Arabian Ranches 2 / Serena; Wadi Al Safa 5 = Villanova / Arabian Ranches 3; Al Hebiah Sixth = Mudon.
+
+
+## 9 Dec 2026 08:55 - recording doc for Sanjar
+- ADGM Launch Doc is now 30 scripts; 1-4 recorded. Recording Doc - 9 Dec 2026.docx covers 5-30 (26 scripts, 88 sections of 15-25s, 4,639 words, about 30 min of speech), words untouched. Copy: content-assets/scripts/2026-12-09-recording-doc.md.
+- New in the doc since yesterday: 27 Apartment Rents, 28 Villa Rents, 29 Iran or Covid, 30 3 Million Pounds In Tax. c145 Cut Losses dropped.
+- Standing: never edit his words in a recording doc; sections 15-25s each.
