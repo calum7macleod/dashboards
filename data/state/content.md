@@ -508,3 +508,12 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 
 - 10 Dec 11:54 QUEUED (Calum: do after the order changes are done, not before): a simple list / table to paste into an email, no times. Columns: day to post | hook | where and when filmed | type. Type is either "full screen edit" or "caption and hook only". Covers the locked plan.
 - 10 Dec 11:54: Calum wants to change the locked order - waiting for his changes.
+
+- 10 Dec 11:58 LOCKED PLAN CHANGED BY CALUM (this replaces the 11:55 list): Phase 1 to Fri, 50% Pre-Let to Sat, I See Every Launch to Sun, Tax Dodge to Mon.
+- Thu 10: 10:07 Equinox is More Premium than Any Other Branded Residence; 14:07 Modon Is Keeping 65% Of Al Markaz for Itself; 17:47 Green Spine What It Means
+- Fri 11: 10:07 Offices are 99% Full in Abu Dhabi's Wall Street; 13:07 I Moved Company for Early Booking Access; 16:07 Marina In A Financial Centre; 19:07 Phase 1 Buyers Make The Most Money
+- Sat 12: 10:07 Al Markaz Launch Gets Me Excited About My Own Investment; 13:07 Why Book Abu Dhabi Offplan With An Abu Dhabi Agent; 16:07 Equinox Centre Of The Centre; 19:07 50% of Al Markaz Offices Already Pre-Let
+- Sun 13: 10:07 Do I Regret Buying Property Near Abu Dhabi's Wall Street; 14:07 Equinox or Unbranded Which is a Better Investment; 17:47 I See Every Offplan Launch, This Is Where I Invested Myself
+- Mon 14: 10:07 Property Investment Near Financial Centres is Bad; 14:07 Al Markaz vs DIFC 2; 17:47 Is ADGM A Tax Dodge For Hedge Funds
+- Tue 15: 10:07 My First UAE Property Investment; 17:47 ADGM Is The UAE's Best Investment
+- Wed 16: nothing planned.
