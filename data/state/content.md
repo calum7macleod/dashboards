@@ -517,3 +517,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Mon 14: 10:07 Property Investment Near Financial Centres is Bad; 14:07 Al Markaz vs DIFC 2; 17:47 Is ADGM A Tax Dodge For Hedge Funds
 - Tue 15: 10:07 My First UAE Property Investment; 17:47 ADGM Is The UAE's Best Investment
 - Wed 16: nothing planned.
+
+- 10 Dec 12:01 Calum: swapped rows 23 and 24 - Sun 13 17:47 is now Property Investment Near Financial Centres is Bad; Mon 14 10:07 is now I See Every Offplan Launch.
