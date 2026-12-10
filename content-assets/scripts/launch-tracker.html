@@ -65,7 +65,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan locked Thu 10 Dec 2026, 12:01 - status only from here";
+var UPDATED="Plan locked Thu 10 Dec 2026 - status as of 15:00";
 /* id, title, kind, status key, status text, raw video link (optional) */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
@@ -76,17 +76,17 @@ var D=[
 ["r2", "I Purchased Off-Plan in Abu Dhabi. What Happens Next", "Repost", "posted", "Posted Wed 9 Dec, 14:07"],
 ["e2", "Abu Dhabi's Wall Street Uses English Law", "ADGM", "posted", "Posted Wed 9 Dec, 10:07"],
 ["p1", "My Al Markaz First Impressions (with Jake)", "Launch", "posted", "Posted Wed 9 Dec, 16:54"],
-["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "posted", "Posted Thu 10 Dec"],
-["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
+["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "posted", "Posted Thu 10 Dec, 10:33"],
+["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "posted", "Posted Thu 10 Dec, 14:26"],
 ["n5", "Modon Is Keeping 65% Of Al Markaz for Itself", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["g1", "Green Spine What It Means", "Launch", "editor", "Raw video with Sanjar - hook captions only", "https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&dl=0"],
+["g1", "Green Spine What It Means", "Launch", "sched", "Scheduled Thu 10 Dec, 18:07", "https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&dl=0"],
 ["n2", "Offices are 99% Full in Abu Dhabi's Wall Street", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["w14", "I Moved Company for Early Booking Access", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["g2", "Marina In A Financial Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&dl=0"],
+["g2", "Marina In A Financial Centre", "Launch", "sched", "Scheduled in Metricool for Sat 12 Dec, 14:30", "https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&dl=0"],
 ["a1", "Al Markaz Launch Gets Me Excited About My Own Investment", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["w6", "Why Book Abu Dhabi Offplan With An Abu Dhabi Agent", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["n3", "Phase 1 Buyers Make The Most Money", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["g3", "Equinox Centre Of The Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/i5gp0o8kuqb4yr5pfel5b/Video-09-12-2026-15-49-58.mov?rlkey=1pj5fobnq9wyazkppaca99yff&dl=0"],
+["g3", "Equinox Centre Of The Centre", "Launch", "sched", "Scheduled in Metricool for Fri 11 Dec, 14:40", "https://www.dropbox.com/scl/fi/i5gp0o8kuqb4yr5pfel5b/Video-09-12-2026-15-49-58.mov?rlkey=1pj5fobnq9wyazkppaca99yff&dl=0"],
 ["n6", "50% of Al Markaz Offices Already Pre-Let", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["w5", "Do I Regret Buying Property Near Abu Dhabi's Wall Street", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["n4", "Equinox or Unbranded Which is a Better Investment", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
@@ -120,7 +120,7 @@ var D=[
 /* LOCKED PLAN - Calum's order as pasted Thu 10 Dec 11:49. Do not change days, times or order before Wed 16 Dec. Status only. */
 var LOCK={"a3": [1, "10:07"], "n5": [1, "14:07"], "g1": [1, "17:47"], "n2": [2, "10:07"], "w14": [2, "13:07"], "g2": [2, "16:07"], "n3": [2, "19:07"], "a1": [3, "10:07"], "w6": [3, "13:07"], "g3": [3, "16:07"], "n6": [3, "19:07"], "w5": [4, "10:07"], "n4": [4, "14:07"], "w10": [5, "10:07"], "w11": [4, "17:47"], "n7": [5, "14:07"], "w2": [5, "17:47"], "w12": [6, "10:07"], "w9": [6, "17:47"]};
 var LOCKDAYS=[1,2,3,4,5,6,7];
-var G0={"r1": 1, "e1": 1, "r3": 1, "r4": 1, "w13": 1, "r2": 1, "e2": 1, "p1": 1, "a2": 1},GA={"e3": 1, "n1": 1, "w7": 1, "w1": 1, "w8": 1, "w15": 1, "e5": 1, "e8": 1};
+var G0={"r1": 1, "e1": 1, "r3": 1, "r4": 1, "w13": 1, "r2": 1, "e2": 1, "p1": 1, "a2": 1, "a3": 1},GA={"e3": 1, "n1": 1, "w7": 1, "w1": 1, "w8": 1, "w15": 1, "e5": 1, "e8": 1};
 var LAB={posted:"Posted",sched:"Scheduled",edited:"Edited, not scheduled",editor:"With editor",film:"Scripted, to film",script:"To script"};
 var SECLAB={0:"Already posted",1:"Locked plan - Thu 10 to Wed 16 Dec",3:"Later - ADGM",4:"Later - not ADGM"};
 var KEY="launch-tracker-order-v6",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");

@@ -519,3 +519,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Wed 16: nothing planned.
 
 - 10 Dec 12:01 Calum: swapped rows 23 and 24 - Sun 13 17:47 is now Property Investment Near Financial Centres is Bad; Mon 14 10:07 is now I See Every Offplan Launch.
+
+- 10 Dec 15:00 Metricool review: posted today 14 Thousand Homes 10:33 and Equinox is More Premium 14:26 (all 5 networks). Scheduled: Green Spine Thu 18:07; Equinox Centre Fri 11 14:40; Marina Sat 12 14:30 - those two are the other way round from the locked plan (told Calum). Modon 65% (today's plan) not in Metricool. No drafts. CTA wording differs: Equinox Premium says 'prices now', Green Spine / Equinox Centre say 'when they're released', Marina says 'the information'. Caption packs given today: 14k Homes, Equinox Premium, Green Spine, Equinox Centre, Marina.
