@@ -44,6 +44,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 .day .dc button{padding:0;width:30px;height:30px;font-size:16px;line-height:1;background:transparent;color:var(--fg);border-color:var(--line)}
 .slot{font-variant-numeric:tabular-nums;font-weight:600;color:var(--fg)}
 @media (max-width:520px){.row{grid-template-columns:26px minmax(0,1fr) auto;gap:8px}.mv button{width:32px;height:32px}.mv{flex-wrap:wrap;width:68px}}
+.lk{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:8px;background:#C9A84C;color:#152A1F !important;font-weight:700;font-size:14px;text-decoration:none}
 .day.over{outline:2px dashed currentColor;outline-offset:2px}
 </style>
 <div class="wrap">
@@ -52,7 +53,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 <h2 class="sec" style="margin-top:0">Actions for Sanjar</h2>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">1. Ensure sound is fixed on all content for this week</span></div>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">2. Redo ADGM 20 Minutes with fixed sound and a slightly different visual hook so it's new</span><div class="m">After everything for today and tomorrow is edited</div></div>
-<div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:18px"><span class="t">3. New for today: Green Spine What It Means - hook captions only</span><div class="m">Hook text: GREEN SPINE WHAT IT MEANS &nbsp;·&nbsp; <a href="https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&amp;dl=0" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Raw video (Dropbox)</a></div></div>
+<div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:18px"><span class="t">3. New for today: Green Spine What It Means - hook captions only</span><div class="m">Hook text: GREEN SPINE WHAT IT MEANS</div><a class="lk" href="https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&amp;dl=0" target="_blank" rel="noopener">Open raw video (Dropbox) &#8599;</a><div class="m" style="word-break:break-all;margin-top:6px">https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&amp;dl=0</div></div>
 <div class="bar" id="filters"></div>
 <div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
 <div id="list"></div>
@@ -61,7 +62,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Thu 10 Dec 2026, 11:02";
+var UPDATED="Plan and status as of Thu 10 Dec 2026, 11:05";
 /* id, title, kind, status key, status text */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
@@ -74,7 +75,7 @@ var D=[
 ["p1", "My Al Markaz First Impressions (with Jake)", "Launch", "posted", "Posted Wed 9 Dec, 16:54"],
 ["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "edited", "Edited - draft in Metricool, needs a time"],
-["g1", "Green Spine What It Means", "Launch", "editor", "Raw video with Sanjar - hook captions only"],
+["g1", "Green Spine What It Means", "Launch", "editor", "Raw video with Sanjar - hook captions only", "https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&dl=0"],
 ["n1", "The Burj Khalifa Effect Is Coming To Abu Dhabi", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["a1", "Al Markaz Launch Gets Me Excited About My Own Investment", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["w14", "I Moved Company for Early Booking Access", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
@@ -155,7 +156,7 @@ function render(focusId){list.innerHTML="";var last=null,lastD=START-1,sl=slots(
 if(grp(id)!==last){last=grp(id);var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[last];list.appendChild(h);}
 if(sl[id]&&sl[id].d>lastD){for(var dd=lastD+1;dd<=sl[id].d;dd++)list.appendChild(dayHead(dd));lastD=sl[id].d;}
 var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;
-r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m">'+(sl[id]?'<span class="slot">'+sl[id].time+'</span>':'')+'<span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div></div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button>'+(sl[id]?'<button class="dj" aria-label="Move to the day before" data-j="-3">-1d</button><button class="dj" aria-label="Move to the day after" data-j="3">+1d</button>':'')+'</div>';
+r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m">'+(sl[id]?'<span class="slot">'+sl[id].time+'</span>':'')+'<span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div>'+(x[5]?'<a class="lk" href="'+x[5].replace(/&/g,"&amp;")+'" target="_blank" rel="noopener" draggable="false">Open raw video (Dropbox) &#8599;</a>':'')+'</div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button>'+(sl[id]?'<button class="dj" aria-label="Move to the day before" data-j="-3">-1d</button><button class="dj" aria-label="Move to the day after" data-j="3">+1d</button>':'')+'</div>';
 r.querySelectorAll(".mv button[data-j]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var j=(+b.dataset.j)>0?1:-1,L2=layout(),cur=L2.m[id],td=cur.d+j;if(td<START)return;
 var mine=L2.days.filter(function(x){return x.d===cur.d;})[0].ids.length,s0=startOf(cur.d,-1);place(id,j<0?s0:s0+mine-1,td);});});
 r.querySelectorAll(".mv button[data-d]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return grp(o)===grp(id)&&(!filter||byId[o][3]===filter);}),k=same.indexOf(id)+d;
