@@ -505,3 +505,6 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Later - ADGM: I Quit Dubai RE, Burj Khalifa Effect, Could Modon Go Bankrupt, Wall Street Crash, Why I Purchased, World's Richest City, Modon Too Many Projects, 20 Minutes redo.
 - Later - not ADGM: 3 Million Pounds In Tax, Apartment Rents, Villa Rents, Iran or Covid, Could Abu Dhabi Go Bankrupt, Bubble, Supply Crisis, Too Late, Dubai Down 16%, Selling Too Much, three backup reposts.
 - Tracker is now static: LOCK map in the page (id -> day, time), order key v6, no day counts. To mark a locked reel posted, add its id to G0 and change its status; the rest keep their day and time.
+
+- 10 Dec 11:54 QUEUED (Calum: do after the order changes are done, not before): a simple list / table to paste into an email, no times. Columns: day to post | hook | where and when filmed | type. Type is either "full screen edit" or "caption and hook only". Covers the locked plan.
+- 10 Dec 11:54: Calum wants to change the locked order - waiting for his changes.
