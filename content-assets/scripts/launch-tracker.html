@@ -45,11 +45,12 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 .slot{font-variant-numeric:tabular-nums;font-weight:600;color:var(--fg)}
 @media (max-width:520px){.row{grid-template-columns:26px minmax(0,1fr) auto;gap:8px}.mv button{width:32px;height:32px}.mv{flex-wrap:wrap;width:68px}}
 .lk{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:8px;background:#C9A84C;color:#152A1F !important;font-weight:700;font-size:14px;text-decoration:none}
+.lockd{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;white-space:nowrap}
 .day.over{outline:2px dashed currentColor;outline-offset:2px}
 </style>
 <div class="wrap">
 <h1>Launch tracker</h1>
-<p class="sub">The ADGM launch posting plan from Thu 10 Dec. Drag a reel onto another day, or onto a reel in that day, and it is added to that day - that day gets one more and the day it left gets one fewer. Nothing else moves. The arrows do the same at the top or bottom of a day, and -1d and +1d move it to the day before or after. Use - and + beside a day to set how many go out that day. Your order saves on this device.</p>
+<p class="sub">The ADGM launch posting plan. Thu 10 to Wed 16 Dec is locked - days, times and order do not change, only the status of each reel. Everything else waits in two Later lists, strongest first, and can be reordered with the arrows or by dragging.</p>
 <h2 class="sec" style="margin-top:0">Actions for Sanjar</h2>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">1. Ensure sound is fixed on all content for this week</span></div>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">2. Redo ADGM 20 Minutes with fixed sound and a slightly different visual hook so it's new</span><div class="m">After everything for today and tomorrow is edited</div></div>
@@ -57,143 +58,109 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">4. New for tomorrow (Fri 11 Dec): Marina In A Financial Centre - hook and captions only</span><div class="m">Hook text: MARINA IN A FINANCIAL CENTRE</div><a class="lk" href="https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&amp;dl=0" target="_blank" rel="noopener">Open raw video (Dropbox) &#8599;</a><div class="m" style="word-break:break-all;margin-top:6px">https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&amp;dl=0</div></div>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:18px"><span class="t">5. New for Sat 12 Dec: Equinox Centre Of The Centre - hook and captions only</span><div class="m">Hook text: EQUINOX CENTRE OF THE CENTRE</div><a class="lk" href="https://www.dropbox.com/scl/fi/i5gp0o8kuqb4yr5pfel5b/Video-09-12-2026-15-49-58.mov?rlkey=1pj5fobnq9wyazkppaca99yff&amp;dl=0" target="_blank" rel="noopener">Open raw video (Dropbox) &#8599;</a><div class="m" style="word-break:break-all;margin-top:6px">https://www.dropbox.com/scl/fi/i5gp0o8kuqb4yr5pfel5b/Video-09-12-2026-15-49-58.mov?rlkey=1pj5fobnq9wyazkppaca99yff&amp;dl=0</div></div>
 <div class="bar" id="filters"></div>
-<div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
+<div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset later order</button><span id="msg"></span></div>
 <div id="list"></div>
 <textarea id="out" hidden readonly aria-label="Your order as text"></textarea>
 <p class="upd" id="upd"></p>
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Thu 10 Dec 2026, 11:40";
-/* id, title, kind, status key, status text */
+var UPDATED="Plan locked Thu 10 Dec 2026, 11:55 - status only from here";
+/* id, title, kind, status key, status text, raw video link (optional) */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
 ["e1", "ADGM Now 20 Minutes Closer to Everywhere", "New reel", "posted", "Posted Mon 7 Dec, 18:07 - sound issue, redo planned"],
 ["r3", "Why I Bought an Off-Plan Apartment in Abu Dhabi", "Repost", "posted", "Posted Tue 8 Dec, 10:07"],
-["w13", "New Modon Launch Al Markaz", "Launch", "posted", "Posted Tue 8 Dec, 16:12"],
 ["r4", "Who Is Actually Going to Live in All These Properties", "Repost", "posted", "Posted Tue 8 Dec, 18:47"],
-["e2", "Abu Dhabi's Wall Street Uses English Law", "ADGM", "posted", "Posted Wed 9 Dec, 10:07"],
+["w13", "New Modon Launch Al Markaz", "Launch", "posted", "Posted Tue 8 Dec, 16:12"],
 ["r2", "I Purchased Off-Plan in Abu Dhabi. What Happens Next", "Repost", "posted", "Posted Wed 9 Dec, 14:07"],
+["e2", "Abu Dhabi's Wall Street Uses English Law", "ADGM", "posted", "Posted Wed 9 Dec, 10:07"],
 ["p1", "My Al Markaz First Impressions (with Jake)", "Launch", "posted", "Posted Wed 9 Dec, 16:54"],
-["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "posted", "Posted Thu 10 Dec"],
+["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
+["n5", "Modon Is Keeping 65% Of Al Markaz for Itself", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["g1", "Green Spine What It Means", "Launch", "editor", "Raw video with Sanjar - hook captions only", "https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&dl=0"],
-["g2", "Marina In A Financial Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&dl=0"],
-["g3", "Equinox Centre Of The Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/i5gp0o8kuqb4yr5pfel5b/Video-09-12-2026-15-49-58.mov?rlkey=1pj5fobnq9wyazkppaca99yff&dl=0"],
-["n1", "The Burj Khalifa Effect Is Coming To Abu Dhabi", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["a1", "Al Markaz Launch Gets Me Excited About My Own Investment", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
-["w14", "I Moved Company for Early Booking Access", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["n2", "Offices are 99% Full in Abu Dhabi's Wall Street", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w14", "I Moved Company for Early Booking Access", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["g2", "Marina In A Financial Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&dl=0"],
+["a1", "Al Markaz Launch Gets Me Excited About My Own Investment", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
+["w6", "Why Book Abu Dhabi Offplan With An Abu Dhabi Agent", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["n3", "Phase 1 Buyers Make The Most Money", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["g3", "Equinox Centre Of The Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/i5gp0o8kuqb4yr5pfel5b/Video-09-12-2026-15-49-58.mov?rlkey=1pj5fobnq9wyazkppaca99yff&dl=0"],
+["n6", "50% of Al Markaz Offices Already Pre-Let", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["w5", "Do I Regret Buying Property Near Abu Dhabi's Wall Street", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["n4", "Equinox or Unbranded Which is a Better Investment", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["w6", "Why Book Abu Dhabi Offplan With An Abu Dhabi Agent", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["w15", "Abu Dhabi is the World's Richest City", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["n5", "Modon Is Keeping 65% Of Al Markaz for Itself", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["n6", "50% of Al Markaz Offices Already Pre-Let", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["n7", "Al Markaz vs DIFC 2", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["w7", "Could Modon Go Bankrupt", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["w12", "My First UAE Property Investment", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["e5", "Is Modon Launching Too Many Projects", "Modon", "editor", "Filmed 4 Dec - with editor"],
-["w2", "Is ADGM A Tax Dodge For Hedge Funds", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["w1", "Will Abu Dhabi's Wall Street Crash Like America's", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["e3", "I Quit Dubai Real Estate for Abu Dhabi", "ADGM", "editor", "Filmed 4 Dec - with editor"],
-["w9", "ADGM Is The UAE's Best Investment", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["w11", "Property Investment Near Financial Centres is Bad", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["w10", "I See Every Offplan Launch, This Is Where I Invested Myself", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["e8", "ADGM Now 20 Minutes Closer to Everywhere (redo, new visual hook)", "ADGM", "editor", "Sanjar to redo with fixed sound"],
-["w3", "Is Abu Dhabi Property A Bubble", "General Abu Dhabi", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w11", "Property Investment Near Financial Centres is Bad", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["n7", "Al Markaz vs DIFC 2", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w12", "My First UAE Property Investment", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w2", "Is ADGM A Tax Dodge For Hedge Funds", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w9", "ADGM Is The UAE's Best Investment", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["e3", "I Quit Dubai Real Estate for Abu Dhabi", "ADGM", "editor", "Filmed 4 Dec - with editor"],
+["n1", "The Burj Khalifa Effect Is Coming To Abu Dhabi", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w7", "Could Modon Go Bankrupt", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w1", "Will Abu Dhabi's Wall Street Crash Like America's", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["w8", "Why I Purchased Property In Abu Dhabi's Wall Street", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w15", "Abu Dhabi is the World's Richest City", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["e5", "Is Modon Launching Too Many Projects", "Modon", "editor", "Filmed 4 Dec - with editor"],
+["e8", "ADGM Now 20 Minutes Closer to Everywhere (redo, new visual hook)", "ADGM", "editor", "Sanjar to redo with fixed sound"],
+["x4", "I Paid 3 Million Pounds In Tax, Now I Pay None", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["x1", "How Much Have Apartment Rents Dropped in Dubai Since The Conflict", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["x2", "How Much Have Villa Rents Dropped in Dubai Since The Conflict", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["x3", "Iran or Covid, What Hit Dubai Property Harder", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["w16", "Could Abu Dhabi Go Bankrupt", "General Abu Dhabi", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w3", "Is Abu Dhabi Property A Bubble", "General Abu Dhabi", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["w4", "Abu Dhabi has a Property Supply Crisis", "General Abu Dhabi", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["e4", "Is it Too Late to Invest in Abu Dhabi", "Not ADGM", "editor", "Filmed 4 Dec - with editor"],
 ["e6", "Dubai Down 16%, Abu Dhabi Up 178%", "Not ADGM", "editor", "Filmed 4 Dec - with editor"],
 ["e7", "Abu Dhabi Is Selling Too Much Property", "Not ADGM", "editor", "Filmed 4 Dec - with editor"],
-["x1", "How Much Have Apartment Rents Dropped in Dubai Since The Conflict", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["x2", "How Much Have Villa Rents Dropped in Dubai Since The Conflict", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["x3", "Iran or Covid, What Hit Dubai Property Harder", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
-["x4", "I Paid 3 Million Pounds In Tax, Now I Pay None", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["r5", "Abu Dhabi Owns 0.5% of the World's Stock Market", "Backup repost", "edited", "Backup - needs caption"],
 ["r6", "Why Dubai Off-Plan Is Riskier Than Abu Dhabi", "Backup repost", "edited", "Backup - needs caption"],
 ["r7", "Abu Dhabi vs Dubai: Who Wins the AI Race", "Backup repost", "edited", "Backup - needs caption"]];
+/* LOCKED PLAN - Calum's order as pasted Thu 10 Dec 11:49. Do not change days, times or order before Wed 16 Dec. Status only. */
+var LOCK={"a3": [1, "10:07"], "n5": [1, "14:07"], "g1": [1, "17:47"], "n2": [2, "10:07"], "w14": [2, "14:07"], "g2": [2, "17:47"], "a1": [3, "10:07"], "w6": [3, "13:07"], "n3": [3, "16:07"], "g3": [3, "19:07"], "n6": [4, "10:07"], "w5": [4, "14:07"], "n4": [4, "17:47"], "w10": [5, "10:07"], "w11": [5, "14:07"], "n7": [5, "17:47"], "w12": [6, "10:07"], "w2": [6, "14:07"], "w9": [6, "17:47"]};
+var LOCKDAYS=[1,2,3,4,5,6,7];
+var G0={"r1": 1, "e1": 1, "r3": 1, "r4": 1, "w13": 1, "r2": 1, "e2": 1, "p1": 1, "a2": 1},GA={"e3": 1, "n1": 1, "w7": 1, "w1": 1, "w8": 1, "w15": 1, "e5": 1, "e8": 1};
 var LAB={posted:"Posted",sched:"Scheduled",edited:"Edited, not scheduled",editor:"With editor",film:"Scripted, to film",script:"To script"};
-var KEY="launch-tracker-order-v5",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
+var SECLAB={0:"Already posted",1:"Locked plan - Thu 10 to Wed 16 Dec",3:"Later - ADGM",4:"Later - not ADGM"};
+var KEY="launch-tracker-order-v6",list=document.getElementById("list"),msg=document.getElementById("msg"),out=document.getElementById("out");
 var byId={};D.forEach(function(x){byId[x[0]]=x;});
-var order=D.map(function(x){return x[0];}),filter=null;
-try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.length){var seen={};var o=[];s.forEach(function(id){if(byId[id]&&!seen[id]){seen[id]=1;o.push(id);}});order.forEach(function(id){if(!seen[id])o.push(id);});order=o;msg.textContent="Your saved order";}}catch(e){}
+var order=D.map(function(x){return x[0];}),filter=null,dragId=null;
+try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.length){var seen={},o=[];s.forEach(function(id){if(byId[id]&&!seen[id]){seen[id]=1;o.push(id);}});order.forEach(function(id){if(!seen[id])o.push(id);});order=o;}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textContent="Saved on this device";}catch(e){msg.textContent="Could not save here - use Copy my order";}out.hidden=true;}
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
-function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
-var dragId=null;
-var SECLAB={0:"Already posted",1:"Posting plan from Thu 10 Dec",2:"Later - not ADGM"};
-var G0={r1:1,e1:1,r3:1,r4:1,w13:1,e2:1,r2:1,p1:1,a2:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1,x1:1,x2:1,x3:1,x4:1},START=1;
-function grp(id){return G0[id]?0:(G2[id]?2:1);}
-var TIMES=["10:07","14:07","17:47"],DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-var TBY={1:["17:47"],2:["10:07","17:47"],3:["10:07","14:07","17:47"],4:["10:07","13:07","16:07","19:07"],5:["09:07","11:37","14:07","16:37","19:07"],6:["08:07","10:07","12:37","15:07","17:47","20:07"],7:["08:07","10:07","12:07","14:07","16:07","18:07","20:07"],8:["07:07","09:07","11:07","13:07","15:07","17:07","19:07","21:07"]};
-var CK="launch-tracker-daycounts-v1",counts={};try{counts=JSON.parse(localStorage.getItem(CK))||{};}catch(e){}
-function cnt(d){var c=counts[d];return (c===0||c)?c:3;}
-/* one-time: 14 Thousand New Homes went out on Thu 10 Dec, so today has one fewer left to post */
-(function(){var FLAG="launch-tracker-posted-a2",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
-if(done)return;counts[START]=Math.max(0,cnt(START)-1);try{localStorage.setItem(CK,JSON.stringify(counts));localStorage.setItem(FLAG,"1");}catch(e){}})();
-/* one-time: add Green Spine to today (Thu 10 Dec) as an extra post, whatever order is saved on this device */
-(function(){var FLAG="launch-tracker-added-g1",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
-if(done)return;var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;}),plan=order.filter(function(o){return grp(o)===1&&o!=="g1";});
-plan.splice(Math.min(cnt(START),plan.length),0,"g1");order=g0.concat(plan,g2);counts[START]=Math.min(8,cnt(START)+1);
-try{localStorage.setItem(CK,JSON.stringify(counts));localStorage.setItem(KEY,JSON.stringify(order));localStorage.setItem(FLAG,"1");}catch(e){}})();
-/* one-time: add Marina to tomorrow (Fri 11 Dec) as an extra post, whatever order is saved on this device */
-(function(){var FLAG="launch-tracker-added-g2",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
-if(done)return;var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;}),plan=order.filter(function(o){return grp(o)===1&&o!=="g2";});
-var pos=0;for(var dd=START;dd<=START+1;dd++)pos+=cnt(dd);plan.splice(Math.min(pos,plan.length),0,"g2");order=g0.concat(plan,g2);counts[START+1]=Math.min(8,cnt(START+1)+1);
-try{localStorage.setItem(CK,JSON.stringify(counts));localStorage.setItem(KEY,JSON.stringify(order));localStorage.setItem(FLAG,"1");}catch(e){}})();
-/* one-time: add Equinox Centre to Sat 12 Dec as an extra post, whatever order is saved on this device */
-(function(){var FLAG="launch-tracker-added-g3",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
-if(done)return;var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;}),plan=order.filter(function(o){return grp(o)===1&&o!=="g3";});
-var pos=0;for(var dd=START;dd<=START+2;dd++)pos+=cnt(dd);plan.splice(Math.min(pos,plan.length),0,"g3");order=g0.concat(plan,g2);counts[START+2]=Math.min(8,cnt(START+2)+1);
-try{localStorage.setItem(CK,JSON.stringify(counts));localStorage.setItem(KEY,JSON.stringify(order));localStorage.setItem(FLAG,"1");}catch(e){}})();
-function setCnt(d,c){counts[d]=Math.max(0,Math.min(8,c));try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}render();}
+function grp(id){return G0[id]?0:(LOCK[id]?1:(GA[id]?3:4));}
+var DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function dayName(d){var x=new Date(2026,11,9+d);return DN[x.getDay()]+" "+x.getDate()+" "+MN[x.getMonth()];}
-function layout(){var plan=view().filter(function(o){return grp(o)===1;}),days=[],m={},k=0,d=START,empty=0;
-while(k<plan.length&&d<120){var c=cnt(d);if(c===0){empty++;if(empty>20)c=3;}else{empty=0;}
-var ids=plan.slice(k,k+c);days.push({d:d,c:c,ids:ids});ids.forEach(function(o,i){m[o]={d:d,day:dayName(d),time:(TBY[c]||TBY[3])[i],i:i};});k+=c;d++;}
-return {m:m,days:days,plan:plan};}
-function slots(){return layout().m;}
-function startOf(d,skipD){var n=0;for(var x=START;x<d;x++)n+=cnt(x)-(x===skipD?1:0);return n;}
-/* put id at index T of the plan (counted without id). If td is another day, that day grows by one and the old day shrinks by one. */
-function place(id,T,td){var L=layout(),cur=L.m[id],plan=L.plan.filter(function(o){return o!==id;});
-if(cur&&td!==null&&td!==cur.d&&td>=START&&cnt(td)<8){counts[cur.d]=Math.max(0,L.days.filter(function(x){return x.d===cur.d;})[0].ids.length-1);counts[td]=cnt(td)+1;try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}}
-plan.splice(Math.max(0,Math.min(plan.length,T)),0,id);var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;});order=g0.concat(plan,g2);save();render(id);}
-function dayHead(d){var c=cnt(d),h=document.createElement("div");h.className="day";h.innerHTML='<span>'+dayName(d)+'</span><span class="dc"><button aria-label="One fewer post on '+dayName(d)+'" data-c="-1">&minus;</button><span>'+c+(c===1?" post":" posts")+'</span><button aria-label="One more post on '+dayName(d)+'" data-c="1">+</button></span>';
-h.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){setCnt(d,cnt(d)+(+b.dataset.c));});});
-h.addEventListener("dragover",function(e){if(dragId&&grp(dragId)===1){e.preventDefault();h.classList.add("over");}});
-h.addEventListener("dragleave",function(){h.classList.remove("over");});
-h.addEventListener("drop",function(e){e.preventDefault();h.classList.remove("over");if(!dragId||grp(dragId)!==1)return;var cur=layout().m[dragId];if(!cur)return;place(dragId,startOf(d,cur.d<d?cur.d:-1),d);});
-return h;}
-function view(){return order.slice().sort(function(a,b){return grp(a)-grp(b);});}
-function render(focusId){list.innerHTML="";var last=null,lastD=START-1,sl=slots();view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
-if(grp(id)!==last){last=grp(id);var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[last];list.appendChild(h);}
-if(sl[id]&&sl[id].d>lastD){for(var dd=lastD+1;dd<=sl[id].d;dd++)list.appendChild(dayHead(dd));lastD=sl[id].d;}
-var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;
-r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m">'+(sl[id]?'<span class="slot">'+sl[id].time+'</span>':'')+'<span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div>'+(x[5]?'<a class="lk" href="'+x[5].replace(/&/g,"&amp;")+'" target="_blank" rel="noopener" draggable="false">Open raw video (Dropbox) &#8599;</a>':'')+'</div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button>'+(sl[id]?'<button class="dj" aria-label="Move to the day before" data-j="-3">-1d</button><button class="dj" aria-label="Move to the day after" data-j="3">+1d</button>':'')+'</div>';
-r.querySelectorAll(".mv button[data-j]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var j=(+b.dataset.j)>0?1:-1,L2=layout(),cur=L2.m[id],td=cur.d+j;if(td<START)return;
-var mine=L2.days.filter(function(x){return x.d===cur.d;})[0].ids.length,s0=startOf(cur.d,-1);place(id,j<0?s0:s0+mine-1,td);});});
-r.querySelectorAll(".mv button[data-d]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return grp(o)===grp(id)&&(!filter||byId[o][3]===filter);}),k=same.indexOf(id)+d;
-var L3=layout(),cur=L3.m[id];
-if(!filter&&cur){var mineIds=L3.days.filter(function(x){return x.d===cur.d;})[0].ids,edge=(d<0&&cur.i===0)||(d>0&&cur.i===mineIds.length-1);
-if(edge){var td=cur.d+d;if(td<START)return;place(id,L3.plan.indexOf(id),td);return;}}
+function lockKey(id){return LOCK[id][0]*10000+parseInt(LOCK[id][1].replace(":",""),10);}
+function view(){var g=[[],[],[],[],[]];order.forEach(function(id){g[grp(id)].push(id);});g[1].sort(function(a,b){return lockKey(a)-lockKey(b);});return g[0].concat(g[1],g[3],g[4]);}
+function dayHead(d,n){var h=document.createElement("div");h.className="day";h.innerHTML='<span>'+dayName(d)+'</span><span class="dc"><span>'+(n?n+(n===1?" post":" posts"):"nothing planned")+' &middot; locked</span></span>';return h;}
+function render(focusId){list.innerHTML="";var last=null,v=view(),perDay={};
+v.forEach(function(id){if(grp(id)===1){var d=LOCK[id][0];perDay[d]=(perDay[d]||0)+1;}});
+var shownDays={};
+function daysUpTo(d){LOCKDAYS.forEach(function(x){if(x<=d&&!shownDays[x]){shownDays[x]=1;if(!filter||perDay[x])list.appendChild(dayHead(x,perDay[x]||0));}});}
+v.forEach(function(id,i){var x=byId[id],g=grp(id);
+if(g!==last){if(last===1&&!filter)daysUpTo(99);last=g;var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[g];list.appendChild(h);}
+if(filter&&x[3]!==filter)return;
+if(g===1)daysUpTo(LOCK[id][0]);
+var movable=(g!==1),r=document.createElement("div");r.className="row";r.draggable=movable;r.tabIndex=0;r.dataset.id=id;
+r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m">'+(g===1?'<span class="slot">'+LOCK[id][1]+'</span>':'')+'<span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div>'+(x[5]?'<a class="lk" href="'+x[5].replace(/&/g,"&amp;")+'" target="_blank" rel="noopener" draggable="false">Open raw video (Dropbox) &#8599;</a>':'')+'</div><div class="mv">'+(movable?'<button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button>':'<span class="lockd" title="Locked until Wed 16 Dec">Locked</span>')+'</div>';
+if(movable){
+r.querySelectorAll(".mv button[data-d]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return grp(o)===g&&(!filter||byId[o][3]===filter);}),k=same.indexOf(id)+d;
 if(k<0||k>=same.length)return;var other=same[k],a=order.indexOf(id),c=order.indexOf(other);order[a]=other;order[c]=id;save();render(id);});});
 r.addEventListener("dragstart",function(e){dragId=id;r.classList.add("drag");try{e.dataTransfer.setData("text/plain",id);}catch(_){}});
 r.addEventListener("dragend",function(){dragId=null;r.classList.remove("drag");});
-r.addEventListener("dragover",function(e){e.preventDefault();r.classList.add("over");});
+r.addEventListener("dragover",function(e){if(dragId&&grp(dragId)===g){e.preventDefault();r.classList.add("over");}});
 r.addEventListener("dragleave",function(){r.classList.remove("over");});
-r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&grp(dragId)===grp(id)){var Ld=layout();if(grp(id)===1&&Ld.m[id]&&Ld.m[dragId]){var pl=Ld.plan.filter(function(o){return o!==dragId;});place(dragId,pl.indexOf(id),Ld.m[id].d);}
-else{var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}}});
-list.appendChild(r);if(focusId===id){var b=r.querySelector(".mv button");if(b)b.focus({preventScroll:true});}});}
+r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&grp(dragId)===g){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});}
+list.appendChild(r);if(focusId===id){var fb1=r.querySelector(".mv button");if(fb1)fb1.focus({preventScroll:true});}});
+if(last===1&&!filter)daysUpTo(99);}
 var fb=document.getElementById("filters");
 [null,"sched","editor","film","script","edited","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
 b.addEventListener("click",function(){filter=k;fb.querySelectorAll("button").forEach(function(o){o.setAttribute("aria-pressed","false");});b.setAttribute("aria-pressed","true");render();});fb.appendChild(b);});
 var armed=false;
-document.getElementById("reset").addEventListener("click",function(){if(!armed){armed=true;this.textContent="Tap again to reset";return;}armed=false;this.textContent="Reset order";order=D.map(function(x){return x[0];});save();render();msg.textContent="Back to the starting order";});
-document.getElementById("copy").addEventListener("click",function(){var txt="My launch order:\n"+view().map(function(id,i){var x=byId[id];var s2=slots()[id];return (i+1)+". "+(s2?s2.day+" "+s2.time+" - ":"")+x[1]+" ["+x[4]+"]";}).join("\n");out.value=txt;out.hidden=false;
+document.getElementById("reset").addEventListener("click",function(){if(!armed){armed=true;this.textContent="Tap again to reset";return;}armed=false;this.textContent="Reset later order";order=D.map(function(x){return x[0];});save();render();msg.textContent="Later sections back to the starting order. The locked plan is unchanged";});
+document.getElementById("copy").addEventListener("click",function(){var lastG=null,lines=[];view().forEach(function(id,i){var x=byId[id],g=grp(id);if(g!==lastG){lastG=g;lines.push("-- "+SECLAB[g]+" --");}lines.push((i+1)+". "+(g===1?dayName(LOCK[id][0])+" "+LOCK[id][1]+" - ":"")+x[1]+" ["+x[4]+"]");});var txt="My launch order:\n"+lines.join("\n");out.value=txt;out.hidden=false;
 function fb2(){out.focus();out.select();msg.textContent="Select all and copy, then paste it to Claude";}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){msg.textContent="Copied - paste it to Claude";},fb2);}else{fb2();}});
 document.getElementById("upd").textContent=UPDATED;

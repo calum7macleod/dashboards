@@ -491,3 +491,17 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - 10 Dec 11:12: Equinox Centre Of The Centre (c176) added to the tracker for Sat 12 Dec (action 5). Three natural Al Markaz reels from 9 Dec now in the plan: Green Spine (Thu), Marina (Fri), Equinox Centre (Sat). No captions written - video not viewable from here.
 
 - 10 Dec 11:40: 14 Thousand New Homes (c157) posted today; moved to posted on tracker and board. 48h metrics due Sat 12 Dec.
+
+
+## 10 Dec 2026 11:55 - LAUNCH PLAN LOCKED (Calum, in caps): do not edit or change the order Thu 10 to Wed 16 Dec. Status changes only.
+- 2026-12-10: 10:07 Equinox is More Premium; 14:07 Modon Is Keeping 65%; 17:47 Green Spine What It Means
+- 2026-12-11: 10:07 Offices 99% Full; 14:07 I Moved Company; 17:47 Marina In A Financial Centre
+- 2026-12-12: 10:07 Gets Me Excited; 13:07 Why Book; 16:07 Phase 1; 19:07 Equinox Centre Of The Centre
+- 2026-12-13: 10:07 50% Pre-Let; 14:07 Do I Regret; 17:47 Equinox or Unbranded
+- 2026-12-14: 10:07 I See Every Launch; 14:07 Financial Centres is Bad; 17:47 Al Markaz vs DIFC 2
+- 2026-12-15: 10:07 My First; 14:07 Tax Dodge; 17:47 Best Investment
+- Wed 16 Dec: nothing planned.
+- His Thu 17 and Fri 18 reels moved to Later. Later is now two lists, my order, strongest first, movable.
+- Later - ADGM: I Quit Dubai RE, Burj Khalifa Effect, Could Modon Go Bankrupt, Wall Street Crash, Why I Purchased, World's Richest City, Modon Too Many Projects, 20 Minutes redo.
+- Later - not ADGM: 3 Million Pounds In Tax, Apartment Rents, Villa Rents, Iran or Covid, Could Abu Dhabi Go Bankrupt, Bubble, Supply Crisis, Too Late, Dubai Down 16%, Selling Too Much, three backup reposts.
+- Tracker is now static: LOCK map in the page (id -> day, time), order key v6, no day counts. To mark a locked reel posted, add its id to G0 and change its status; the rest keep their day and time.
