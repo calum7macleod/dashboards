@@ -1,4 +1,5 @@
 <title>Launch Tracker</title>
+<meta name="claude:search" content="A posting plan and status tracker for a run of short video reels about a property launch. Each row is one reel with its status, grouped into already posted, the day-by-day posting plan and later. Rows can be reordered with arrows or by dragging, and the number of posts per day can be changed. A content calendar or production board.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -58,7 +59,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Tue 8 Dec 2026, 19:32";
+var UPDATED="Plan and status as of Thu 10 Dec 2026, 10:45";
 /* id, title, kind, status key, status text */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
@@ -66,39 +67,44 @@ var D=[
 ["r3", "Why I Bought an Off-Plan Apartment in Abu Dhabi", "Repost", "posted", "Posted Tue 8 Dec, 10:07"],
 ["w13", "New Modon Launch Al Markaz", "Launch", "posted", "Posted Tue 8 Dec, 16:12"],
 ["r4", "Who Is Actually Going to Live in All These Properties", "Repost", "posted", "Posted Tue 8 Dec, 18:47"],
-["e2", "Abu Dhabi's Wall Street Uses English Law", "ADGM", "sched", "Scheduled in Metricool"],
-["r2", "I Purchased Off-Plan in Abu Dhabi. What Happens Next", "Repost", "sched", "Scheduled in Metricool"],
+["e2", "Abu Dhabi's Wall Street Uses English Law", "ADGM", "posted", "Posted Wed 9 Dec, 10:07"],
+["r2", "I Purchased Off-Plan in Abu Dhabi. What Happens Next", "Repost", "posted", "Posted Wed 9 Dec, 14:07"],
+["p1", "My Al Markaz First Impressions (with Jake)", "Launch", "posted", "Posted Wed 9 Dec, 16:54"],
 ["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
-["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
-["n1", "The Burj Khalifa Effect Is Coming To Abu Dhabi", "Launch", "film", "Scripted - to film"],
+["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "edited", "Edited - draft in Metricool, needs a time"],
+["n1", "The Burj Khalifa Effect Is Coming To Abu Dhabi", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["a1", "Al Markaz Launch Gets Me Excited About My Own Investment", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
-["w14", "I Moved Company for Early Booking Access", "Launch", "film", "Scripted - to film"],
-["n2", "Offices are 99% Full in Abu Dhabi's Wall Street", "Launch", "film", "Scripted - to film"],
-["n3", "Phase 1 Buyers Make The Most Money", "Launch", "film", "Scripted - to film"],
-["w5", "Do I Regret Buying Property Near Abu Dhabi's Wall Street", "ADGM", "film", "Scripted - to film"],
-["n4", "Equinox or Unbranded Which is a Better Investment", "Launch", "film", "Scripted - to film (studio)"],
-["w6", "Why Book Abu Dhabi Offplan With An Abu Dhabi Agent", "Launch", "film", "Scripted - to film"],
-["w15", "Abu Dhabi is the World's Richest City", "ADGM", "film", "Scripted - to film"],
-["n5", "Modon Is Keeping 65% Of Al Markaz for Itself", "Launch", "film", "Scripted - to film"],
-["n6", "50% of Al Markaz Offices Already Pre-Let", "Launch", "film", "Scripted - to film"],
-["n7", "Al Markaz vs DIFC 2", "Launch", "film", "Scripted - to film (studio)"],
-["w7", "Could Modon Go Bankrupt", "Launch", "film", "Scripted - to film"],
-["w12", "My First UAE Property Investment", "ADGM", "film", "Scripted - to film"],
+["w14", "I Moved Company for Early Booking Access", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["n2", "Offices are 99% Full in Abu Dhabi's Wall Street", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["n3", "Phase 1 Buyers Make The Most Money", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w5", "Do I Regret Buying Property Near Abu Dhabi's Wall Street", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["n4", "Equinox or Unbranded Which is a Better Investment", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w6", "Why Book Abu Dhabi Offplan With An Abu Dhabi Agent", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w15", "Abu Dhabi is the World's Richest City", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["n5", "Modon Is Keeping 65% Of Al Markaz for Itself", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["n6", "50% of Al Markaz Offices Already Pre-Let", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["n7", "Al Markaz vs DIFC 2", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w7", "Could Modon Go Bankrupt", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w12", "My First UAE Property Investment", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["e5", "Is Modon Launching Too Many Projects", "Modon", "editor", "Filmed 4 Dec - with editor"],
-["w2", "Is ADGM A Tax Dodge For Hedge Funds", "ADGM", "film", "Scripted - to film"],
-["w1", "Will Abu Dhabi's Wall Street Crash Like America's", "ADGM", "film", "Scripted - to film"],
+["w2", "Is ADGM A Tax Dodge For Hedge Funds", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w1", "Will Abu Dhabi's Wall Street Crash Like America's", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["e3", "I Quit Dubai Real Estate for Abu Dhabi", "ADGM", "editor", "Filmed 4 Dec - with editor"],
-["w9", "ADGM Is The UAE's Best Investment", "ADGM", "film", "Scripted - to film"],
-["w11", "Property Investment Near Financial Centres is Bad", "ADGM", "film", "Scripted - to film"],
-["w10", "I See Every Offplan Launch, This Is Where I Invested Myself", "ADGM", "film", "Scripted - to film"],
+["w9", "ADGM Is The UAE's Best Investment", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w11", "Property Investment Near Financial Centres is Bad", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w10", "I See Every Offplan Launch, This Is Where I Invested Myself", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["e8", "ADGM Now 20 Minutes Closer to Everywhere (redo, new visual hook)", "ADGM", "editor", "Sanjar to redo with fixed sound"],
-["w3", "Is Abu Dhabi Property A Bubble", "General Abu Dhabi", "film", "Scripted - to film"],
-["w8", "Why I Purchased Property In Abu Dhabi's Wall Street", "ADGM", "film", "Scripted - to film"],
-["w16", "Could Abu Dhabi Go Bankrupt", "General Abu Dhabi", "film", "Scripted - to film"],
-["w4", "Abu Dhabi has a Property Supply Crisis", "General Abu Dhabi", "film", "Scripted - to film"],
+["w3", "Is Abu Dhabi Property A Bubble", "General Abu Dhabi", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w8", "Why I Purchased Property In Abu Dhabi's Wall Street", "ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w16", "Could Abu Dhabi Go Bankrupt", "General Abu Dhabi", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["w4", "Abu Dhabi has a Property Supply Crisis", "General Abu Dhabi", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["e4", "Is it Too Late to Invest in Abu Dhabi", "Not ADGM", "editor", "Filmed 4 Dec - with editor"],
 ["e6", "Dubai Down 16%, Abu Dhabi Up 178%", "Not ADGM", "editor", "Filmed 4 Dec - with editor"],
 ["e7", "Abu Dhabi Is Selling Too Much Property", "Not ADGM", "editor", "Filmed 4 Dec - with editor"],
+["x1", "How Much Have Apartment Rents Dropped in Dubai Since The Conflict", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["x2", "How Much Have Villa Rents Dropped in Dubai Since The Conflict", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["x3", "Iran or Covid, What Hit Dubai Property Harder", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
+["x4", "I Paid 3 Million Pounds In Tax, Now I Pay None", "Not ADGM", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["r5", "Abu Dhabi Owns 0.5% of the World's Stock Market", "Backup repost", "edited", "Backup - needs caption"],
 ["r6", "Why Dubai Off-Plan Is Riskier Than Abu Dhabi", "Backup repost", "edited", "Backup - needs caption"],
 ["r7", "Abu Dhabi vs Dubai: Who Wins the AI Race", "Backup repost", "edited", "Backup - needs caption"]];
@@ -111,8 +117,8 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(order));msg.textCont
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
 var dragId=null;
-var SECLAB={0:"Already posted",1:"Posting plan from Wed 9 Dec",2:"Later - not ADGM"};
-var G0={r1:1,e1:1,r3:1,r4:1,w13:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1};
+var SECLAB={0:"Already posted",1:"Posting plan from Thu 10 Dec",2:"Later - not ADGM"};
+var G0={r1:1,e1:1,r3:1,r4:1,w13:1,e2:1,r2:1,p1:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1,x1:1,x2:1,x3:1,x4:1},START=1;
 function grp(id){return G0[id]?0:(G2[id]?2:1);}
 var TIMES=["10:07","14:07","17:47"],DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 var TBY={1:["17:47"],2:["10:07","17:47"],3:["10:07","14:07","17:47"],4:["10:07","13:07","16:07","19:07"],5:["09:07","11:37","14:07","16:37","19:07"],6:["08:07","10:07","12:37","15:07","17:47","20:07"]};
@@ -120,7 +126,7 @@ var CK="launch-tracker-daycounts-v1",counts={};try{counts=JSON.parse(localStorag
 function cnt(d){var c=counts[d];return (c===0||c)?c:3;}
 function setCnt(d,c){counts[d]=Math.max(0,Math.min(6,c));try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}render();}
 function dayName(d){var x=new Date(2026,11,9+d);return DN[x.getDay()]+" "+x.getDate()+" "+MN[x.getMonth()];}
-function layout(){var plan=view().filter(function(o){return grp(o)===1;}),days=[],m={},k=0,d=0,empty=0;
+function layout(){var plan=view().filter(function(o){return grp(o)===1;}),days=[],m={},k=0,d=START,empty=0;
 while(k<plan.length&&d<120){var c=cnt(d);if(c===0){empty++;if(empty>20)c=3;}else{empty=0;}
 var ids=plan.slice(k,k+c);days.push({d:d,c:c,ids:ids});ids.forEach(function(o,i){m[o]={d:d,day:dayName(d),time:(TBY[c]||TBY[3])[i],i:i};});k+=c;d++;}
 return {m:m,days:days,plan:plan};}
@@ -128,7 +134,7 @@ function slots(){return layout().m;}
 function dayHead(d){var c=cnt(d),h=document.createElement("div");h.className="day";h.innerHTML='<span>'+dayName(d)+'</span><span class="dc"><button aria-label="One fewer post on '+dayName(d)+'" data-c="-1">&minus;</button><span>'+c+(c===1?" post":" posts")+'</span><button aria-label="One more post on '+dayName(d)+'" data-c="1">+</button></span>';
 h.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){setCnt(d,cnt(d)+(+b.dataset.c));});});return h;}
 function view(){return order.slice().sort(function(a,b){return grp(a)-grp(b);});}
-function render(focusId){list.innerHTML="";var last=null,lastD=-1,sl=slots();view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
+function render(focusId){list.innerHTML="";var last=null,lastD=START-1,sl=slots();view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
 if(grp(id)!==last){last=grp(id);var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[last];list.appendChild(h);}
 if(sl[id]&&sl[id].d>lastD){for(var dd=lastD+1;dd<=sl[id].d;dd++)list.appendChild(dayHead(dd));lastD=sl[id].d;}
 var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;

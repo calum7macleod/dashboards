@@ -476,3 +476,10 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - Standing: never edit his words in a recording doc; sections 15-25s each.
 
 - 08:53: recording doc rebuilt as plain teleprompter paragraphs (no bullets/times). Equinox or Unbranded (c164) rewritten pro-Equinox at Calum's request and swapped in: verdict now 'Equinox', unbranded only for rent-today buyers. His Word doc still holds the old version.
+
+
+## 10 Dec 2026 10:45 - tracker and numbers
+- Wed 9 Dec: all 26 remaining scripts recorded in the studio (22 launch + Apartment Rents, Villa Rents, Iran or Covid, 3 Million Pounds In Tax). All with editor.
+- Launch tracker updated and republished to both URLs: English Law, What Happens Next and My Al Markaz First Impressions (with Jake, posted natively 9 Dec 16:54) moved to posted; plan now starts Thu 10 Dec (START=1 keeps his per-day counts); 14 Thousand New Homes = edited, Metricool draft had a past time (10:15); four non-launch reels added under Later. Tracker artifacts are now published with the claude-artifacts tools (publish_files, pub copy needs a doctype wrapper).
+- IG reels 29 Oct-9 Dec excl. the 2.04m UAE birthday reel: 50 reels, 188,914 views, 3,778 per reel, median about 2,500; weekly views 8,890 / 15,796 / 46,205 / 27,391 / 33,542 / 57,090; per reel 1,778 / 2,257 / 4,200 / 4,565 / 5,590 / 3,806. Skip rate 51% overall; reels over 7k views skip 44%, watch 24s; the rest 57%, 13s. Jake First Impressions at <1 day: 924 views, 69% skip, 10s.
+- 3-a-day week: total views +70%, per reel -32%. Told Calum; his call.
