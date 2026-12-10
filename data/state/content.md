@@ -487,3 +487,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - 10 Dec 11:02: Green Spine What It Means (c174) added to the tracker for today - natural reel, hook captions only, raw video with Sanjar (action 3 on the tracker). Tracker: moving a reel to another day now adds to that day and changes both days' counts.
 
 - 10 Dec 11:08: Marina In A Financial Centre (c175) added to the tracker for Fri 11 Dec - natural reel, hook and captions only, raw video with Sanjar (action 4). Raw-video links show as a gold button on the action and on the row (6th field of a D row).
+
+- 10 Dec 11:12: Equinox Centre Of The Centre (c176) added to the tracker for Sat 12 Dec (action 5). Three natural Al Markaz reels from 9 Dec now in the plan: Green Spine (Thu), Marina (Fri), Equinox Centre (Sat). No captions written - video not viewable from here.
