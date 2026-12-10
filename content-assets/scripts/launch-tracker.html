@@ -44,10 +44,11 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 .day .dc button{padding:0;width:30px;height:30px;font-size:16px;line-height:1;background:transparent;color:var(--fg);border-color:var(--line)}
 .slot{font-variant-numeric:tabular-nums;font-weight:600;color:var(--fg)}
 @media (max-width:520px){.row{grid-template-columns:26px minmax(0,1fr) auto;gap:8px}.mv button{width:32px;height:32px}.mv{flex-wrap:wrap;width:68px}}
+.day.over{outline:2px dashed currentColor;outline-offset:2px}
 </style>
 <div class="wrap">
 <h1>Launch tracker</h1>
-<p class="sub">The ADGM launch posting plan from Wed 9 Dec. Use - and + beside a day to set how many go out that day. The arrows move a reel one slot, -1d and +1d move it a whole day, and you can drag. Everything below re-dates to match. Your order saves on this device; status is updated by Claude.</p>
+<p class="sub">The ADGM launch posting plan from Thu 10 Dec. Drag a reel onto another day, or onto a reel in that day, and it is added to that day - that day gets one more and the day it left gets one fewer. Nothing else moves. The arrows do the same at the top or bottom of a day, and -1d and +1d move it to the day before or after. Use - and + beside a day to set how many go out that day. Your order saves on this device.</p>
 <h2 class="sec" style="margin-top:0">Actions for Sanjar</h2>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">1. Ensure sound is fixed on all content for this week</span></div>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:18px"><span class="t">2. Redo ADGM 20 Minutes with fixed sound and a slightly different visual hook so it's new</span><div class="m">After everything for today and tomorrow is edited</div></div>
@@ -59,7 +60,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Thu 10 Dec 2026, 10:45";
+var UPDATED="Plan and status as of Thu 10 Dec 2026, 10:55";
 /* id, title, kind, status key, status text */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
@@ -121,35 +122,46 @@ var SECLAB={0:"Already posted",1:"Posting plan from Thu 10 Dec",2:"Later - not A
 var G0={r1:1,e1:1,r3:1,r4:1,w13:1,e2:1,r2:1,p1:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1,x1:1,x2:1,x3:1,x4:1},START=1;
 function grp(id){return G0[id]?0:(G2[id]?2:1);}
 var TIMES=["10:07","14:07","17:47"],DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-var TBY={1:["17:47"],2:["10:07","17:47"],3:["10:07","14:07","17:47"],4:["10:07","13:07","16:07","19:07"],5:["09:07","11:37","14:07","16:37","19:07"],6:["08:07","10:07","12:37","15:07","17:47","20:07"]};
+var TBY={1:["17:47"],2:["10:07","17:47"],3:["10:07","14:07","17:47"],4:["10:07","13:07","16:07","19:07"],5:["09:07","11:37","14:07","16:37","19:07"],6:["08:07","10:07","12:37","15:07","17:47","20:07"],7:["08:07","10:07","12:07","14:07","16:07","18:07","20:07"],8:["07:07","09:07","11:07","13:07","15:07","17:07","19:07","21:07"]};
 var CK="launch-tracker-daycounts-v1",counts={};try{counts=JSON.parse(localStorage.getItem(CK))||{};}catch(e){}
 function cnt(d){var c=counts[d];return (c===0||c)?c:3;}
-function setCnt(d,c){counts[d]=Math.max(0,Math.min(6,c));try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}render();}
+function setCnt(d,c){counts[d]=Math.max(0,Math.min(8,c));try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}render();}
 function dayName(d){var x=new Date(2026,11,9+d);return DN[x.getDay()]+" "+x.getDate()+" "+MN[x.getMonth()];}
 function layout(){var plan=view().filter(function(o){return grp(o)===1;}),days=[],m={},k=0,d=START,empty=0;
 while(k<plan.length&&d<120){var c=cnt(d);if(c===0){empty++;if(empty>20)c=3;}else{empty=0;}
 var ids=plan.slice(k,k+c);days.push({d:d,c:c,ids:ids});ids.forEach(function(o,i){m[o]={d:d,day:dayName(d),time:(TBY[c]||TBY[3])[i],i:i};});k+=c;d++;}
 return {m:m,days:days,plan:plan};}
 function slots(){return layout().m;}
+function startOf(d,skipD){var n=0;for(var x=START;x<d;x++)n+=cnt(x)-(x===skipD?1:0);return n;}
+/* put id at index T of the plan (counted without id). If td is another day, that day grows by one and the old day shrinks by one. */
+function place(id,T,td){var L=layout(),cur=L.m[id],plan=L.plan.filter(function(o){return o!==id;});
+if(cur&&td!==null&&td!==cur.d&&td>=START&&cnt(td)<8){counts[cur.d]=Math.max(0,L.days.filter(function(x){return x.d===cur.d;})[0].ids.length-1);counts[td]=cnt(td)+1;try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}}
+plan.splice(Math.max(0,Math.min(plan.length,T)),0,id);var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;});order=g0.concat(plan,g2);save();render(id);}
 function dayHead(d){var c=cnt(d),h=document.createElement("div");h.className="day";h.innerHTML='<span>'+dayName(d)+'</span><span class="dc"><button aria-label="One fewer post on '+dayName(d)+'" data-c="-1">&minus;</button><span>'+c+(c===1?" post":" posts")+'</span><button aria-label="One more post on '+dayName(d)+'" data-c="1">+</button></span>';
-h.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){setCnt(d,cnt(d)+(+b.dataset.c));});});return h;}
+h.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){setCnt(d,cnt(d)+(+b.dataset.c));});});
+h.addEventListener("dragover",function(e){if(dragId&&grp(dragId)===1){e.preventDefault();h.classList.add("over");}});
+h.addEventListener("dragleave",function(){h.classList.remove("over");});
+h.addEventListener("drop",function(e){e.preventDefault();h.classList.remove("over");if(!dragId||grp(dragId)!==1)return;var cur=layout().m[dragId];if(!cur)return;place(dragId,startOf(d,cur.d<d?cur.d:-1),d);});
+return h;}
 function view(){return order.slice().sort(function(a,b){return grp(a)-grp(b);});}
 function render(focusId){list.innerHTML="";var last=null,lastD=START-1,sl=slots();view().forEach(function(id,i){var x=byId[id];if(filter&&x[3]!==filter)return;
 if(grp(id)!==last){last=grp(id);var h=document.createElement("h2");h.className="sec";h.textContent=SECLAB[last];list.appendChild(h);}
 if(sl[id]&&sl[id].d>lastD){for(var dd=lastD+1;dd<=sl[id].d;dd++)list.appendChild(dayHead(dd));lastD=sl[id].d;}
 var r=document.createElement("div");r.className="row";r.draggable=true;r.tabIndex=0;r.dataset.id=id;
 r.innerHTML='<div class="n">'+(i+1)+'</div><div><div class="t">'+esc(x[1])+'</div><div class="m">'+(sl[id]?'<span class="slot">'+sl[id].time+'</span>':'')+'<span class="chip '+x[3]+'">'+esc(x[4])+'</span><span>'+esc(x[2])+'</span></div></div><div class="mv"><button aria-label="Move up" data-d="-1">&#9650;</button><button aria-label="Move down" data-d="1">&#9660;</button>'+(sl[id]?'<button class="dj" aria-label="Move to the day before" data-j="-3">-1d</button><button class="dj" aria-label="Move to the day after" data-j="3">+1d</button>':'')+'</div>';
-r.querySelectorAll(".mv button[data-j]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var j=(+b.dataset.j)>0?1:-1,L2=layout(),cur=L2.m[id],di=-1;L2.days.forEach(function(x,n){if(x.d===cur.d)di=n;});var ti=di+j;while(ti>=0&&ti<L2.days.length&&L2.days[ti].c===0)ti+=j;
-var plan=L2.plan.filter(function(o){return o!==id;}),T;
-if(ti<0)T=0;else if(ti>=L2.days.length)T=plan.length;else{var start=0;for(var n=0;n<ti;n++)start+=L2.days[n].c;T=Math.min(plan.length,start+Math.min(cur.i,L2.days[ti].c-1));}
-plan.splice(T,0,id);var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;});order=g0.concat(plan,g2);save();render(id);});});
+r.querySelectorAll(".mv button[data-j]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var j=(+b.dataset.j)>0?1:-1,L2=layout(),cur=L2.m[id],td=cur.d+j;if(td<START)return;
+var mine=L2.days.filter(function(x){return x.d===cur.d;})[0].ids.length,s0=startOf(cur.d,-1);place(id,j<0?s0:s0+mine-1,td);});});
 r.querySelectorAll(".mv button[data-d]").forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var d=+b.dataset.d,same=view().filter(function(o){return grp(o)===grp(id)&&(!filter||byId[o][3]===filter);}),k=same.indexOf(id)+d;
+var L3=layout(),cur=L3.m[id];
+if(!filter&&cur){var mineIds=L3.days.filter(function(x){return x.d===cur.d;})[0].ids,edge=(d<0&&cur.i===0)||(d>0&&cur.i===mineIds.length-1);
+if(edge){var td=cur.d+d;if(td<START)return;place(id,L3.plan.indexOf(id),td);return;}}
 if(k<0||k>=same.length)return;var other=same[k],a=order.indexOf(id),c=order.indexOf(other);order[a]=other;order[c]=id;save();render(id);});});
 r.addEventListener("dragstart",function(e){dragId=id;r.classList.add("drag");try{e.dataTransfer.setData("text/plain",id);}catch(_){}});
 r.addEventListener("dragend",function(){dragId=null;r.classList.remove("drag");});
 r.addEventListener("dragover",function(e){e.preventDefault();r.classList.add("over");});
 r.addEventListener("dragleave",function(){r.classList.remove("over");});
-r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&grp(dragId)===grp(id)){var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}});
+r.addEventListener("drop",function(e){e.preventDefault();r.classList.remove("over");if(dragId&&dragId!==id&&grp(dragId)===grp(id)){var Ld=layout();if(grp(id)===1&&Ld.m[id]&&Ld.m[dragId]){var pl=Ld.plan.filter(function(o){return o!==dragId;});place(dragId,pl.indexOf(id),Ld.m[id].d);}
+else{var from=order.indexOf(dragId);order.splice(from,1);order.splice(order.indexOf(id),0,dragId);save();render(dragId);}}});
 list.appendChild(r);if(focusId===id){var b=r.querySelector(".mv button");if(b)b.focus({preventScroll:true});}});}
 var fb=document.getElementById("filters");
 [null,"sched","editor","film","script","edited","posted"].forEach(function(k){var b=document.createElement("button");b.className="f";b.textContent=k?LAB[k]:"All";b.setAttribute("aria-pressed",k===filter?"true":"false");
