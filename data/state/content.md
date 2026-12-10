@@ -489,3 +489,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - 10 Dec 11:08: Marina In A Financial Centre (c175) added to the tracker for Fri 11 Dec - natural reel, hook and captions only, raw video with Sanjar (action 4). Raw-video links show as a gold button on the action and on the row (6th field of a D row).
 
 - 10 Dec 11:12: Equinox Centre Of The Centre (c176) added to the tracker for Sat 12 Dec (action 5). Three natural Al Markaz reels from 9 Dec now in the plan: Green Spine (Thu), Marina (Fri), Equinox Centre (Sat). No captions written - video not viewable from here.
+
+- 10 Dec 11:40: 14 Thousand New Homes (c157) posted today; moved to posted on tracker and board. 48h metrics due Sat 12 Dec.

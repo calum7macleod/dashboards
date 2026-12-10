@@ -64,7 +64,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Thu 10 Dec 2026, 11:12";
+var UPDATED="Plan and status as of Thu 10 Dec 2026, 11:40";
 /* id, title, kind, status key, status text */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
@@ -76,7 +76,7 @@ var D=[
 ["r2", "I Purchased Off-Plan in Abu Dhabi. What Happens Next", "Repost", "posted", "Posted Wed 9 Dec, 14:07"],
 ["p1", "My Al Markaz First Impressions (with Jake)", "Launch", "posted", "Posted Wed 9 Dec, 16:54"],
 ["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
-["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "edited", "Edited - draft in Metricool, needs a time"],
+["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "posted", "Posted Thu 10 Dec"],
 ["g1", "Green Spine What It Means", "Launch", "editor", "Raw video with Sanjar - hook captions only", "https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&dl=0"],
 ["g2", "Marina In A Financial Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&dl=0"],
 ["g3", "Equinox Centre Of The Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/i5gp0o8kuqb4yr5pfel5b/Video-09-12-2026-15-49-58.mov?rlkey=1pj5fobnq9wyazkppaca99yff&dl=0"],
@@ -126,12 +126,15 @@ function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function move(id,to){var i=order.indexOf(id);if(i<0||to<0||to>=order.length)return;order.splice(i,1);order.splice(to,0,id);save();render(id);}
 var dragId=null;
 var SECLAB={0:"Already posted",1:"Posting plan from Thu 10 Dec",2:"Later - not ADGM"};
-var G0={r1:1,e1:1,r3:1,r4:1,w13:1,e2:1,r2:1,p1:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1,x1:1,x2:1,x3:1,x4:1},START=1;
+var G0={r1:1,e1:1,r3:1,r4:1,w13:1,e2:1,r2:1,p1:1,a2:1},G2={e4:1,e6:1,e7:1,r5:1,r6:1,r7:1,x1:1,x2:1,x3:1,x4:1},START=1;
 function grp(id){return G0[id]?0:(G2[id]?2:1);}
 var TIMES=["10:07","14:07","17:47"],DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 var TBY={1:["17:47"],2:["10:07","17:47"],3:["10:07","14:07","17:47"],4:["10:07","13:07","16:07","19:07"],5:["09:07","11:37","14:07","16:37","19:07"],6:["08:07","10:07","12:37","15:07","17:47","20:07"],7:["08:07","10:07","12:07","14:07","16:07","18:07","20:07"],8:["07:07","09:07","11:07","13:07","15:07","17:07","19:07","21:07"]};
 var CK="launch-tracker-daycounts-v1",counts={};try{counts=JSON.parse(localStorage.getItem(CK))||{};}catch(e){}
 function cnt(d){var c=counts[d];return (c===0||c)?c:3;}
+/* one-time: 14 Thousand New Homes went out on Thu 10 Dec, so today has one fewer left to post */
+(function(){var FLAG="launch-tracker-posted-a2",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
+if(done)return;counts[START]=Math.max(0,cnt(START)-1);try{localStorage.setItem(CK,JSON.stringify(counts));localStorage.setItem(FLAG,"1");}catch(e){}})();
 /* one-time: add Green Spine to today (Thu 10 Dec) as an extra post, whatever order is saved on this device */
 (function(){var FLAG="launch-tracker-added-g1",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
 if(done)return;var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;}),plan=order.filter(function(o){return grp(o)===1&&o!=="g1";});
