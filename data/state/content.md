@@ -485,3 +485,5 @@ Format of my edits: strike-through + bold, sentences stay whole, word count by w
 - 3-a-day week: total views +70%, per reel -32%. Told Calum; his call.
 
 - 10 Dec 11:02: Green Spine What It Means (c174) added to the tracker for today - natural reel, hook captions only, raw video with Sanjar (action 3 on the tracker). Tracker: moving a reel to another day now adds to that day and changes both days' counts.
+
+- 10 Dec 11:08: Marina In A Financial Centre (c175) added to the tracker for Fri 11 Dec - natural reel, hook and captions only, raw video with Sanjar (action 4). Raw-video links show as a gold button on the action and on the row (6th field of a D row).

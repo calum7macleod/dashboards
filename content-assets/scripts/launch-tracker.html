@@ -53,7 +53,8 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 <h2 class="sec" style="margin-top:0">Actions for Sanjar</h2>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">1. Ensure sound is fixed on all content for this week</span></div>
 <div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">2. Redo ADGM 20 Minutes with fixed sound and a slightly different visual hook so it's new</span><div class="m">After everything for today and tomorrow is edited</div></div>
-<div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:18px"><span class="t">3. New for today: Green Spine What It Means - hook captions only</span><div class="m">Hook text: GREEN SPINE WHAT IT MEANS</div><a class="lk" href="https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&amp;dl=0" target="_blank" rel="noopener">Open raw video (Dropbox) &#8599;</a><div class="m" style="word-break:break-all;margin-top:6px">https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&amp;dl=0</div></div>
+<div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:6px"><span class="t">3. New for today: Green Spine What It Means - hook captions only</span><div class="m">Hook text: GREEN SPINE WHAT IT MEANS</div><a class="lk" href="https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&amp;dl=0" target="_blank" rel="noopener">Open raw video (Dropbox) &#8599;</a><div class="m" style="word-break:break-all;margin-top:6px">https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&amp;dl=0</div></div>
+<div style="background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:10px 12px;margin-bottom:18px"><span class="t">4. New for tomorrow (Fri 11 Dec): Marina In A Financial Centre - hook and captions only</span><div class="m">Hook text: MARINA IN A FINANCIAL CENTRE</div><a class="lk" href="https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&amp;dl=0" target="_blank" rel="noopener">Open raw video (Dropbox) &#8599;</a><div class="m" style="word-break:break-all;margin-top:6px">https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&amp;dl=0</div></div>
 <div class="bar" id="filters"></div>
 <div class="bar"><button id="copy">Copy my order</button><button class="ghost" id="reset">Reset order</button><span id="msg"></span></div>
 <div id="list"></div>
@@ -62,7 +63,7 @@ textarea{width:100%;min-height:180px;margin-top:10px;font:13px/1.5 ui-monospace,
 </div>
 <script>
 (function(){
-var UPDATED="Plan and status as of Thu 10 Dec 2026, 11:05";
+var UPDATED="Plan and status as of Thu 10 Dec 2026, 11:08";
 /* id, title, kind, status key, status text */
 var D=[
 ["r1", "Abu Dhabi Is Wealthier Than Dubai", "Repost", "posted", "Posted Mon 7 Dec, 12:06"],
@@ -76,6 +77,7 @@ var D=[
 ["a3", "Equinox is More Premium than Any Other Branded Residence", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["a2", "Modon Just Announced 14 Thousand New Homes In ADGM", "Launch", "edited", "Edited - draft in Metricool, needs a time"],
 ["g1", "Green Spine What It Means", "Launch", "editor", "Raw video with Sanjar - hook captions only", "https://www.dropbox.com/scl/fi/fw52ukg0wfvdfug8miolt/Video-09-12-2026-15-46-38.mov?rlkey=cawj0058zeim6pr7w2bk8fywj&dl=0"],
+["g2", "Marina In A Financial Centre", "Launch", "editor", "Raw video with Sanjar - hook and captions only", "https://www.dropbox.com/scl/fi/aq8z5qguw00licpux1koc/Video-09-12-2026-15-47-51.mov?rlkey=dmnz9zu4prswl3zbjxp7nshs8&dl=0"],
 ["n1", "The Burj Khalifa Effect Is Coming To Abu Dhabi", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
 ["a1", "Al Markaz Launch Gets Me Excited About My Own Investment", "Launch", "editor", "Filmed Tue 8 Dec, marina view - with editor"],
 ["w14", "I Moved Company for Early Booking Access", "Launch", "editor", "Filmed Wed 9 Dec, studio - with editor"],
@@ -132,6 +134,11 @@ function cnt(d){var c=counts[d];return (c===0||c)?c:3;}
 (function(){var FLAG="launch-tracker-added-g1",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
 if(done)return;var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;}),plan=order.filter(function(o){return grp(o)===1&&o!=="g1";});
 plan.splice(Math.min(cnt(START),plan.length),0,"g1");order=g0.concat(plan,g2);counts[START]=Math.min(8,cnt(START)+1);
+try{localStorage.setItem(CK,JSON.stringify(counts));localStorage.setItem(KEY,JSON.stringify(order));localStorage.setItem(FLAG,"1");}catch(e){}})();
+/* one-time: add Marina to tomorrow (Fri 11 Dec) as an extra post, whatever order is saved on this device */
+(function(){var FLAG="launch-tracker-added-g2",done=false;try{done=localStorage.getItem(FLAG)==="1";}catch(e){}
+if(done)return;var g0=order.filter(function(o){return grp(o)===0;}),g2=order.filter(function(o){return grp(o)===2;}),plan=order.filter(function(o){return grp(o)===1&&o!=="g2";});
+var pos=0;for(var dd=START;dd<=START+1;dd++)pos+=cnt(dd);plan.splice(Math.min(pos,plan.length),0,"g2");order=g0.concat(plan,g2);counts[START+1]=Math.min(8,cnt(START+1)+1);
 try{localStorage.setItem(CK,JSON.stringify(counts));localStorage.setItem(KEY,JSON.stringify(order));localStorage.setItem(FLAG,"1");}catch(e){}})();
 function setCnt(d,c){counts[d]=Math.max(0,Math.min(8,c));try{localStorage.setItem(CK,JSON.stringify(counts));}catch(e){}render();}
 function dayName(d){var x=new Date(2026,11,9+d);return DN[x.getDay()]+" "+x.getDate()+" "+MN[x.getMonth()];}
