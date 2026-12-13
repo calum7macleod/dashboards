@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "account": "Mashreq Current",
+    "currency": "AED",
+    "period": "2026-11-24 to 2026-12-10",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6454",
+      "IMG_6448",
+      "IMG_6449",
+      "IMG_6450",
+      "IMG_6451",
+      "IMG_6452",
+      "IMG_6453"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "currentAccountBalance": 29399.09,
+      "twoAccountsAvailable": 29841.09,
+      "twoAccountsCurrent": 29841.09
+    },
+    "flags": [
+      "85,669.65 (2 Dec capture) -> 29,399.09 printed: every row 3-10 Dec ties exactly",
+      "two-account total 29,841.09 = Current 29,399.09 + Tara and Rent 442.00",
+      "to Binance (derived): IPP/local transfers 5 Dec 4,000 + 7 Dec 113,000 = 117,000; debit-card Visa purchases 10,000 (txn 6 Dec) + 15,000 (txn 8 Dec) = 25,000; total AED 142,000",
+      "card payments to ADIB *789: 26,000 + 10,000 (3 Dec) + 7,000 (8 Dec) = 43,000",
+      "Visa 15,000 BINANCE.COM txn 8 Dec here AND ADIB card Binance 15,000 on 8 Dec - two cards, may be two buys; check not a duplicate",
+      "new payee LEWIS PAGE 5,000 (3 Dec, ref FAMILY SUPPORT); ATM 1,800 (7 Dec)",
+      "IBANs, account and card numbers redacted; leading '259' on Visa rows replaced with [card ref]"
+    ],
+    "rowCount": 35,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6454",
+      "rows": []
+    },
+    {
+      "image": "IMG_6448",
+      "rows": [
+        {
+          "date": "2026-12-10",
+          "description": "Visa Purchase - [card ref] 08/DEC/2026 470675 BINANCE.COM AED WWW.BINANCE.C AED 15000 1208",
+          "amount": -15000.0,
+          "reference": "030POSB263441wn8",
+          "image": "IMG_6448",
+          "position": 1
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Visa Purchase - [card ref] 06/DEC/2026 899104 BINANCE*AED AED DUBAI AED 10000 1206",
+          "amount": -10000.0,
+          "reference": "030POSB2634309e9",
+          "image": "IMG_6448",
+          "position": 2
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Inward Remittance - FUND TRANSFER /P3489006 CALUM LACHLAN MACLEOD /REF/CALUM LACHLAN MACLEOD SRN:AE1RCXT2634305N0 //REC/1032612090201226000001 /OUR",
+          "amount": 19039.44,
+          "reference": "033IWRT263433791",
+          "note": "Wise 4,000 GBP sent 9 Dec",
+          "image": "IMG_6448",
+          "position": 3
+        },
+        {
+          "date": "2026-12-08",
+          "description": "IPP TRANSFER - [card *789] - CALUM MACLEOD - /REF/ CREDIT CARD PAYMENT - T_C44FD16628C3462BBA7CB8857245904D",
+          "amount": -7000.0,
+          "reference": "033IPPD263421M44",
+          "image": "IMG_6448",
+          "position": 4
+        },
+        {
+          "date": "2026-12-07",
+          "description": "(narrative cut at bottom)",
+          "amount": -1800.0,
+          "reference": "030VCAW2634107AR",
+          "image": "IMG_6448",
+          "position": 5
+        }
+      ]
+    },
+    {
+      "image": "IMG_6449",
+      "rows": [
+        {
+          "date": "2026-12-08",
+          "description": "(cut at top - tail of 7,000 card payment)",
+          "amount": null,
+          "reference": "033IPPD263421M44",
+          "image": "IMG_6449",
+          "position": 1
+        },
+        {
+          "date": "2026-12-07",
+          "description": "ATM Cash Withdrawal - E4011555 EMIRATES BANK INTL DUBAI DAE AED ATM CASH WITHDRAWAL 07-DEC-26 165136",
+          "amount": -1800.0,
+          "reference": "030VCAW2634107AR",
+          "image": "IMG_6449",
+          "position": 2
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Online Local Fund Transfer - TOC-MAE-[id redacted]-261207125440 FUND TRANSFER-MOBILE BANKING /[IBAN redacted] BINANCE FZE CMA ADCBAEAAXXX SRN: MLC0712261272223",
+          "amount": -10000.0,
+          "reference": "033DBLC263411916",
+          "image": "IMG_6449",
+          "position": 3
+        },
+        {
+          "date": "2026-12-07",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_1DA08D603E7E43FDA24EF25653FBBEAC",
+          "amount": -50000.0,
+          "reference": "033IPPD263410HPI",
+          "image": "IMG_6449",
+          "position": 4
+        },
+        {
+          "date": "2026-12-07",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_8B31CF35CBE9462996DF8C7C1EF8B07F",
+          "amount": -50000.0,
+          "reference": "033IPPD263410G8X",
+          "image": "IMG_6449",
+          "position": 5
+        },
+        {
+          "date": "2026-12-07",
+          "description": "IPP TRANSFER - [IBAN redacted] - TALLIA FLAHER - /REF/ FAMILY SUPPORT - T_EBCC00DE72D04DB3A95A69CCD173279E",
+          "amount": -10.0,
+          "reference": "033IPPD263410EWI",
+          "image": "IMG_6449",
+          "position": 6
+        },
+        {
+          "date": "2026-12-07",
+          "description": "IPP TRANSFER (narrative cut at bottom)",
+          "amount": -3000.0,
+          "reference": "033IPPD263410EUZ",
+          "image": "IMG_6449",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "image": "IMG_6450",
+      "rows": [
+        {
+          "date": "2026-12-07",
+          "description": "(cut at top - tail of Tallia Flaher 10.00)",
+          "amount": null,
+          "reference": "033IPPD263410EWI",
+          "image": "IMG_6450",
+          "position": 1
+        },
+        {
+          "date": "2026-12-07",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_81F68D50AC144FA1B3AC9E0BFA2BBCD5",
+          "amount": -3000.0,
+          "reference": "033IPPD263410EUZ",
+          "image": "IMG_6450",
+          "position": 2
+        },
+        {
+          "date": "2026-12-05",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_A6FC223B8CAA4C47B823AE8738B8A591",
+          "amount": -2000.0,
+          "reference": "033IPPD2633916QS",
+          "image": "IMG_6450",
+          "position": 3
+        },
+        {
+          "date": "2026-12-05",
+          "description": "Acct to Acct transfer - FUND TRANSFER - [acct redacted] - CALUM LACHLAN MACLEOD TOC-MAE-[id redacted]-261205150124 FUND TRANSFER-MOBILE BANKING /[IBAN redacted] CALUM LACHLAN MACLEOD /REF/ SRN: MAC0512261593347",
+          "amount": 116500.0,
+          "reference": "033AACT26339A1QU",
+          "note": "from own Tara and Rent",
+          "image": "IMG_6450",
+          "position": 4
+        },
+        {
+          "date": "2026-12-05",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_AC8275E1742A4823AA3373A449ACD43D",
+          "amount": -1000.0,
+          "reference": "033IPPD263390RO9",
+          "image": "IMG_6450",
+          "position": 5
+        },
+        {
+          "date": "2026-12-05",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_B7A008833BBF4BF18A216B4109CBF59F",
+          "amount": -1000.0,
+          "reference": "033IPPD263390OXO",
+          "image": "IMG_6450",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "image": "IMG_6451",
+      "rows": [
+        {
+          "date": "2026-12-05",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_AC8275E1742A4823AA3373A449ACD43D",
+          "amount": -1000.0,
+          "reference": "033IPPD263390RO9",
+          "image": "IMG_6451",
+          "position": 1
+        },
+        {
+          "date": "2026-12-05",
+          "description": "IPP TRANSFER - [IBAN redacted] - BINANCE FZE CMA - /REF/ PERSONAL INVESTMENTS - T_B7A008833BBF4BF18A216B4109CBF59F",
+          "amount": -1000.0,
+          "reference": "033IPPD263390OXO",
+          "image": "IMG_6451",
+          "position": 2
+        },
+        {
+          "date": "2026-12-03",
+          "description": "IPP TRANSFER - [card *789] - CALUM MACLEOD - /REF/ CREDIT CARD PAYMENT - T_6721D652BB1B4B74A4A230F6633834D2",
+          "amount": -10000.0,
+          "reference": "033IPPD2633730OX",
+          "image": "IMG_6451",
+          "position": 3
+        },
+        {
+          "date": "2026-12-03",
+          "description": "IPP TRANSFER - [card *789] - CALUM MACLEOD - /REF/ CREDIT CARD PAYMENT - T_DCCFA24D9C174E6F9B4DAFA7306056C9",
+          "amount": -26000.0,
+          "reference": "033IPPD2633703UG",
+          "image": "IMG_6451",
+          "position": 4
+        },
+        {
+          "date": "2026-12-03",
+          "description": "IPP TRANSFER - [IBAN redacted] - LEWIS PAGE - /REF/ FAMILY SUPPORT - T_29C792B914D845A8898AF2CC18364085",
+          "amount": -5000.0,
+          "reference": "033IPPD2633703ZQ",
+          "image": "IMG_6451",
+          "position": 5
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Acct to Acct transfer (narrative cut at bottom)",
+          "amount": -39500.0,
+          "reference": "033AACT26335C3JJ",
+          "alreadyStaged": true,
+          "image": "IMG_6451",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "image": "IMG_6452",
+      "rows": [
+        {
+          "date": "2026-12-03",
+          "description": "(cut at top - tail of 26,000 card payment)",
+          "amount": null,
+          "reference": "033IPPD2633703UG",
+          "image": "IMG_6452",
+          "position": 1
+        },
+        {
+          "date": "2026-12-03",
+          "description": "IPP TRANSFER - [IBAN redacted] - LEWIS PAGE - /REF/ FAMILY SUPPORT - T_29C792B914D845A8898AF2CC18364085",
+          "amount": -5000.0,
+          "reference": "033IPPD2633703ZQ",
+          "image": "IMG_6452",
+          "position": 2
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Acct to Acct transfer - to own Tara and Rent",
+          "amount": -39500.0,
+          "reference": "033AACT26335C3JJ",
+          "alreadyStaged": true,
+          "image": "IMG_6452",
+          "position": 3
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Online Local Fund Transfer - TALLIA FLAHER",
+          "amount": -48500.0,
+          "reference": "033DBLC26335A192",
+          "alreadyStaged": true,
+          "image": "IMG_6452",
+          "position": 4
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Funds Transfer - S CRS PEND APPROPRIATION CCRD ACCOU EOSB-261201113046E2:T-2612011132249F",
+          "amount": 162556.75,
+          "reference": "001MACT263351026",
+          "alreadyStaged": true,
+          "image": "IMG_6452",
+          "position": 5
+        },
+        {
+          "date": "2026-11-24",
+          "description": "IPP TRANSFER (cut at bottom)",
+          "amount": 4000.0,
+          "reference": "033IPPC263280B04",
+          "alreadyStaged": true,
+          "image": "IMG_6452",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "image": "IMG_6453",
+      "rows": [
+        {
+          "date": "2026-12-03",
+          "description": "(cut at top - tail of Lewis Page 5,000)",
+          "amount": null,
+          "reference": "033IPPD2633703ZQ",
+          "image": "IMG_6453",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Acct to Acct transfer - to own Tara and Rent",
+          "amount": -39500.0,
+          "reference": "033AACT26335C3JJ",
+          "alreadyStaged": true,
+          "image": "IMG_6453",
+          "position": 2
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Online Local Fund Transfer - TALLIA FLAHER",
+          "amount": -48500.0,
+          "reference": "033DBLC26335A192",
+          "alreadyStaged": true,
+          "image": "IMG_6453",
+          "position": 3
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Funds Transfer - S CRS PEND APPROPRIATION CCRD ACCOU",
+          "amount": 162556.75,
+          "reference": "001MACT263351026",
+          "alreadyStaged": true,
+          "image": "IMG_6453",
+          "position": 4
+        },
+        {
+          "date": "2026-11-24",
+          "description": "IPP TRANSFER - [IBAN redacted] - RONNIE WEBB - MP_2_P - 202611240006B98111031959242",
+          "amount": 4000.0,
+          "reference": "033IPPC263280B04",
+          "alreadyStaged": true,
+          "image": "IMG_6453",
+          "position": 5
+        }
+      ]
+    }
+  ]
+}
