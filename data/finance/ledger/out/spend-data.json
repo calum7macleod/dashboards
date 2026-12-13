@@ -1,5 +1,5 @@
 {
- "asOf": "2026-10-01",
+ "asOf": "2026-12-13",
  "months": [
   "Jan 26",
   "Feb 26",
@@ -13,9 +13,9 @@
  ],
  "cashAdvanceCost": {
   "totalGBP": 15017,
-  "explicitFeesGBP": 649,
-  "estInterestGBP": 1177,
-  "costSoFarGBP": 1826,
+  "explicitFeesGBP": 696,
+  "estInterestGBP": 1939,
+  "costSoFarGBP": 2635,
   "stillOutstandingGBP": 13803,
   "runningPerMonthGBP": 317,
   "perCard": [
@@ -23,103 +23,92 @@
     "card": "Aqua",
     "advancedGBP": 2936,
     "feesGBP": 147,
-    "estInterestGBP": 91
+    "estInterestGBP": 186
    },
    {
     "card": "Virgin Money",
     "advancedGBP": 2886,
     "feesGBP": 56,
-    "estInterestGBP": 327
+    "estInterestGBP": 486
    },
    {
     "card": "Barclaycard Plat",
     "advancedGBP": 2035,
-    "feesGBP": 175,
-    "estInterestGBP": 182
+    "feesGBP": 222,
+    "estInterestGBP": 294
    },
    {
     "card": "M&S",
     "advancedGBP": 1964,
     "feesGBP": 59,
-    "estInterestGBP": 171
+    "estInterestGBP": 279
    },
    {
     "card": "MBNA 1",
     "advancedGBP": 1863,
     "feesGBP": 93,
-    "estInterestGBP": 161
+    "estInterestGBP": 264
    },
    {
     "card": "Santander Everyday",
     "advancedGBP": 1110,
     "feesGBP": 2,
-    "estInterestGBP": 85
+    "estInterestGBP": 146
    },
    {
     "card": "Tesco Clubcard",
     "advancedGBP": 937,
     "feesGBP": 62,
-    "estInterestGBP": 67
+    "estInterestGBP": 118
    },
    {
     "card": "MBNA 2",
     "advancedGBP": 724,
     "feesGBP": 36,
-    "estInterestGBP": 54
+    "estInterestGBP": 94
    },
    {
     "card": "HSBC",
     "advancedGBP": 562,
     "feesGBP": 19,
-    "estInterestGBP": 40
+    "estInterestGBP": 71
    }
   ],
   "secondOrder": "June drain pushed Virgin, Barclaycard, Santander, Aqua over limit -> overlimit fees, then 9 bounced payments (Jun-Sep) with late fees. Estimate 2.3%/mo cash rate; Aqua advances counted repaid 31 Jul."
  },
  "byCategory": {
   "Business": [
-   17982,
-   13004,
-   13355,
-   17239,
-   20124,
-   24467,
-   7299,
-   25215,
-   19660
-  ],
-  "Tal share (50% of money sent)": [
-   13774,
-   0,
-   0,
-   14271,
-   27483,
-   4902,
-   24451,
-   27446,
-   29921
+   17759,
+   12780,
+   13136,
+   17018,
+   8406,
+   13480,
+   6971,
+   19265,
+   8670
   ],
   "Entertainment": [
-   1776,
+   276,
    1650,
    1470,
    3985,
    12239,
    27938,
-   10730,
+   10740,
    23177,
-   17977
+   17921
   ],
   "Life": [
-   6980,
-   3343,
-   2661,
-   14518,
-   18701,
-   9996,
-   8295,
-   14819,
-   6356
+   7176,
+   2848,
+   2853,
+   14030,
+   20437,
+   8939,
+   7476,
+   14380,
+   6290
   ],
   "Fees": [
    3252,
@@ -130,7 +119,7 @@
    8805,
    7347,
    4824,
-   7290
+   7497
   ],
   "Base Food": [
    3885,
@@ -144,15 +133,37 @@
    4325
   ],
   "Deliveries": [
-   2899,
+   4399,
    7838,
    1285,
    5573,
    5529,
    3400,
-   4065,
+   4055,
    4574,
-   3723
+   3779
+  ],
+  "Tal share (50% of money sent)": [
+   2474,
+   0,
+   0,
+   0,
+   1233,
+   4902,
+   2451,
+   22446,
+   4921
+  ],
+  "Ads": [
+   0,
+   0,
+   0,
+   0,
+   9640,
+   10580,
+   240,
+   5254,
+   10449
   ],
   "Health": [
    7683,
@@ -176,6 +187,17 @@
    15217,
    425
   ],
+  "Bills": [
+   0,
+   693,
+   0,
+   682,
+   315,
+   995,
+   0,
+   210,
+   607
+  ],
   "Gambling": [
    693,
    0,
@@ -185,6 +207,17 @@
    0,
    0,
    0,
+   0
+  ],
+  "Subscriptions": [
+   27,
+   27,
+   27,
+   27,
+   27,
+   468,
+   907,
+   925,
    0
   ],
   "Unaccounted": [
@@ -212,22 +245,6 @@
  },
  "bySub": [
   {
-   "category": "Tal share (50% of money sent)",
-   "sub": "other 50% = her/pot",
-   "months": [
-    13774,
-    0,
-    0,
-    14271,
-    27483,
-    4902,
-    24451,
-    27446,
-    29921
-   ],
-   "total": 142248
-  },
-  {
    "category": "Entertainment",
    "sub": "Travel",
    "months": [
@@ -247,21 +264,37 @@
    "category": "Base Food",
    "sub": "Groceries / meal prep",
    "months": [
-    3885,
+    3704,
     3836,
     4433,
     6593,
     8363,
     2950,
     5848,
-    4963,
+    4943,
     4325
    ],
-   "total": 45196
+   "total": 44994
   },
   {
-   "category": "Business",
-   "sub": "Ads (Meta/Google)",
+   "category": "Tal share (50% of money sent)",
+   "sub": "other 50% = her/pot",
+   "months": [
+    2474,
+    0,
+    0,
+    0,
+    1233,
+    4902,
+    2451,
+    22446,
+    4921
+   ],
+   "total": 38427
+  },
+  {
+   "category": "Ads",
+   "sub": "Meta - should be OFF; flag",
    "months": [
     0,
     0,
@@ -269,11 +302,11 @@
     0,
     9640,
     10580,
-    0,
+    240,
     5254,
     10449
    ],
-   "total": 35923
+   "total": 36163
   },
   {
    "category": "Business",
@@ -308,22 +341,6 @@
    "total": 26759
   },
   {
-   "category": "Life",
-   "sub": "Car / fuel / tolls / taxis",
-   "months": [
-    1979,
-    880,
-    249,
-    7493,
-    1533,
-    3702,
-    4412,
-    3488,
-    1494
-   ],
-   "total": 25229
-  },
-  {
    "category": "Business",
    "sub": "Life coach (Alexander Butler, GBP460/mo)",
    "months": [
@@ -351,25 +368,9 @@
     3487,
     4258,
     3765,
-    3138
+    3342
    ],
-   "total": 21812
-  },
-  {
-   "category": "Business",
-   "sub": "Software / AI",
-   "months": [
-    515,
-    721,
-    2191,
-    2167,
-    4582,
-    2485,
-    1525,
-    1866,
-    2904
-   ],
-   "total": 18956
+   "total": 22016
   },
   {
    "category": "Fees",
@@ -437,6 +438,22 @@
   },
   {
    "category": "Life",
+   "sub": "Car / fuel / tolls / taxis",
+   "months": [
+    1175,
+    759,
+    249,
+    5057,
+    1222,
+    1592,
+    1973,
+    1400,
+    1494
+   ],
+   "total": 14921
+  },
+  {
+   "category": "Life",
    "sub": "Clothes / home / shopping",
    "months": [
     3348,
@@ -455,17 +472,33 @@
    "category": "Deliveries",
    "sub": "Eating out / coffee",
    "months": [
-    532,
+    2032,
     1772,
     127,
     2184,
     2458,
     505,
-    1187,
-    2005,
-    1342
+    811,
+    1216,
+    1399
    ],
-   "total": 12112
+   "total": 12503
+  },
+  {
+   "category": "Business",
+   "sub": "Software / AI",
+   "months": [
+    268,
+    448,
+    1924,
+    1922,
+    2479,
+    1950,
+    551,
+    541,
+    1621
+   ],
+   "total": 11704
   },
   {
    "category": "Entertainment",
@@ -500,22 +533,6 @@
    "total": 11269
   },
   {
-   "category": "Life",
-   "sub": "Car / fuel / tolls",
-   "months": [
-    139,
-    30,
-    185,
-    739,
-    5580,
-    678,
-    1941,
-    1322,
-    148
-   ],
-   "total": 10761
-  },
-  {
    "category": "Business",
    "sub": "Videographer (cash, 27 Aug)",
    "months": [
@@ -530,22 +547,6 @@
     0
    ],
    "total": 10000
-  },
-  {
-   "category": "Entertainment",
-   "sub": "Eating out / activities / trips",
-   "months": [
-    2350,
-    0,
-    0,
-    0,
-    1952,
-    2766,
-    236,
-    2100,
-    593
-   ],
-   "total": 9996
   },
   {
    "category": "Family",
@@ -567,7 +568,7 @@
    "category": "Business",
    "sub": "Licences / admin",
    "months": [
-    4,
+    0,
     0,
     0,
     1108,
@@ -577,39 +578,39 @@
     0,
     0
    ],
-   "total": 8518
+   "total": 8514
+  },
+  {
+   "category": "Entertainment",
+   "sub": "Eating out / activities / trips",
+   "months": [
+    850,
+    0,
+    0,
+    0,
+    1952,
+    2766,
+    236,
+    2100,
+    593
+   ],
+   "total": 8496
   },
   {
    "category": "Life",
-   "sub": "Phone",
+   "sub": "Car / fuel / tolls",
    "months": [
-    0,
-    693,
-    0,
-    927,
-    896,
-    2043,
-    1073,
-    727,
-    1417
+    139,
+    30,
+    185,
+    739,
+    5580,
+    237,
+    821,
+    424,
+    148
    ],
-   "total": 7775
-  },
-  {
-   "category": "Life",
-   "sub": "Personal care",
-   "months": [
-    330,
-    600,
-    130,
-    1070,
-    1667,
-    1513,
-    220,
-    1848,
-    203
-   ],
-   "total": 7581
+   "total": 8302
   },
   {
    "category": "Entertainment",
@@ -623,9 +624,9 @@
     1408,
     3253,
     0,
-    2817
+    2760
    ],
-   "total": 7478
+   "total": 7421
   },
   {
    "category": "Fees",
@@ -638,26 +639,42 @@
     906,
     1369,
     521,
-    420,
+    396,
     572
    ],
-   "total": 6176
+   "total": 6152
   },
   {
-   "category": "Business",
-   "sub": "Marketing / outreach",
+   "category": "Life",
+   "sub": "Selfdrive: 1,467.90 = Tal's rental (refunded); 745.95 (14 Oct) = speeding fine, Calum misc",
    "months": [
-    4348,
     0,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    1476
+    1714,
+    2272,
+    1712,
+    0
    ],
-   "total": 5825
+   "total": 5698
+  },
+  {
+   "category": "Life",
+   "sub": "Personal care",
+   "months": [
+    330,
+    600,
+    130,
+    1070,
+    300,
+    985,
+    220,
+    1848,
+    203
+   ],
+   "total": 5686
   },
   {
    "category": "Fees",
@@ -670,10 +687,10 @@
     460,
     1695,
     259,
-    638,
-    1248
+    662,
+    1251
    ],
-   "total": 5538
+   "total": 5565
   },
   {
    "category": "Life",
@@ -692,20 +709,20 @@
    "total": 5093
   },
   {
-   "category": "Business",
-   "sub": "Licences / admin / RERA",
+   "category": "Life",
+   "sub": "Apple subscriptions (BA Amex) - which ones?",
    "months": [
-    600,
-    292,
-    0,
-    2040,
-    0,
-    762,
-    565,
-    800,
-    0
+    223,
+    225,
+    219,
+    221,
+    2079,
+    406,
+    328,
+    696,
+    541
    ],
-   "total": 5060
+   "total": 4938
   },
   {
    "category": "Life",
@@ -722,6 +739,38 @@
     0
    ],
    "total": 4864
+  },
+  {
+   "category": "Business",
+   "sub": "Licences / admin / RERA",
+   "months": [
+    604,
+    292,
+    0,
+    2040,
+    0,
+    762,
+    565,
+    300,
+    0
+   ],
+   "total": 4564
+  },
+  {
+   "category": "Business",
+   "sub": "Marketing / outreach",
+   "months": [
+    4348,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 4348
   },
   {
    "category": "Life",
@@ -741,6 +790,22 @@
   },
   {
    "category": "Life",
+   "sub": "Phone",
+   "months": [
+    0,
+    0,
+    0,
+    245,
+    581,
+    1047,
+    1073,
+    517,
+    810
+   ],
+   "total": 4272
+  },
+  {
+   "category": "Life",
    "sub": "Helpers / home services",
    "months": [
     200,
@@ -754,6 +819,22 @@
     0
    ],
    "total": 3790
+  },
+  {
+   "category": "Bills",
+   "sub": "Phone - Virgin Mobile (Calum's phone)",
+   "months": [
+    0,
+    693,
+    0,
+    682,
+    315,
+    995,
+    0,
+    210,
+    607
+   ],
+   "total": 3503
   },
   {
    "category": "Gambling",
@@ -770,6 +851,102 @@
     0
    ],
    "total": 3146
+  },
+  {
+   "category": "Business",
+   "sub": "CANCELLED 12 Oct - if this bills again, flag it",
+   "months": [
+    24,
+    48,
+    48,
+    24,
+    24,
+    128,
+    646,
+    1129,
+    742
+   ],
+   "total": 2813
+  },
+  {
+   "category": "Life",
+   "sub": "Car / fuel (Cafu)",
+   "months": [
+    803,
+    121,
+    0,
+    436,
+    312,
+    396,
+    167,
+    375,
+    0
+   ],
+   "total": 2610
+  },
+  {
+   "category": "Subscriptions",
+   "sub": "Anthropic on ADIB 775.01 (21 Nov, pending) - CANCELLED in Oct, rebilled: dispute/cancel",
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    441,
+    880,
+    898,
+    0
+   ],
+   "total": 2219
+  },
+  {
+   "category": "Life",
+   "sub": "Car repair (ENOC) - Calum misc",
+   "months": [
+    0,
+    0,
+    0,
+    2000,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 2000
+  },
+  {
+   "category": "Life",
+   "sub": "Barber / grooming",
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1367,
+    528,
+    0,
+    0,
+    0
+   ],
+   "total": 1895
+  },
+  {
+   "category": "Business",
+   "sub": "L G Price Instagram outreach - FINAL payment 12 Nov 2026",
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1476
+   ],
+   "total": 1476
   },
   {
    "category": "Entertainment",
@@ -820,6 +997,22 @@
    "total": 921
   },
   {
+   "category": "Deliveries",
+   "sub": "Eating out",
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    366,
+    510,
+    0
+   ],
+   "total": 877
+  },
+  {
    "category": "Family",
    "sub": "Tal / family",
    "months": [
@@ -834,22 +1027,6 @@
     0
    ],
    "total": 840
-  },
-  {
-   "category": "Life",
-   "sub": "Subscriptions",
-   "months": [
-    69,
-    106,
-    87,
-    69,
-    69,
-    69,
-    69,
-    69,
-    69
-   ],
-   "total": 674
   },
   {
    "category": "Life",
@@ -976,7 +1153,7 @@
    592,
    559,
    148,
-   11258
+   11261
   ],
   "MBNA": [
    185,
@@ -1031,7 +1208,7 @@
    1781,
    300,
    206,
-   473
+   677
   ],
   "Barclaycard": [
    0,
@@ -1068,15 +1245,15 @@
   ]
  },
  "total": [
-  58983,
+  47683,
   38825,
   31909,
-  70332,
-  112848,
+  56061,
+  86598,
   84043,
-  72455,
-  120567,
-  90020
+  50455,
+  115567,
+  65227
  ],
  "income": [
   63766,
@@ -1244,7 +1421,7 @@
    60437,
    26488,
    9001,
-   27233
+   27440
   ]
  },
  "fees": [
@@ -1256,7 +1433,7 @@
   8805,
   7347,
   4824,
-  7290
+  7497
  ],
  "eating": {
   "Deliveries": [
@@ -1277,7 +1454,7 @@
    2184,
    4410,
    4678,
-   4677,
+   4667,
    4105,
    4752
   ],
@@ -1351,8 +1528,8 @@
   },
   {
    "merchant": "interest",
-   "aed": 7779,
-   "n": 30
+   "aed": 7983,
+   "n": 32
   },
   {
    "merchant": "emirates plaisance ssr airport mus",
@@ -1447,18 +1624,18 @@
  ],
  "unaccounted": [],
  "notCounted": {
-  "Pass-through for co-investors / Pod Factory (net)": -447412,
+  "Pass-through for co-investors / Pod Factory (net)": -688178,
   "Investments (own): Modon, Binance, Vantage deposits": 109283,
-  "Other 50% of money sent to Tal (one pot)": 142248
+  "Other 50% of money sent to Tal (one pot)": 38427
  },
  "byDow": {
   "Thu": 88922,
   "Fri": 91593,
-  "Sat": 91863,
+  "Sat": 92067,
   "Sun": 88669,
   "Mon": 63414,
   "Tue": 61445,
-  "Wed": 57732
+  "Wed": 57735
  },
  "coverage": {
   "ADIB CC": [
