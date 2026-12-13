@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "account": "Amex Gold (charge)",
+    "currency": "GBP",
+    "period": "2026-11-20 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6442",
+      "IMG_6443"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "totalBalance": 460.0,
+      "balanceDue": 460.0,
+      "paymentDue": "2026-12-11",
+      "membershipRewards": 15035
+    },
+    "flags": [
+      "still shows 460.00 due 11 Dec at 08:10 13 Dec",
+      "BoS shows AMERICAN EXP 3773 -460.00 dated Mon 14 Dec - paid after the 11 Dec due date"
+    ],
+    "rowCount": 1,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6442",
+      "rows": []
+    },
+    {
+      "image": "IMG_6443",
+      "rows": [
+        {
+          "date": "2026-11-20",
+          "description": "SP SHOP PLYMOUTH",
+          "amount": 460.0,
+          "alreadyStaged": true,
+          "image": "IMG_6443",
+          "position": 1
+        }
+      ]
+    }
+  ]
+}
