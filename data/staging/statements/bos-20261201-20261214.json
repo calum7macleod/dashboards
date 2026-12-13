@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "account": "BoS Classic",
+    "currency": "GBP",
+    "period": "2026-12-01 to 2026-12-14",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6444",
+      "IMG_6445",
+      "IMG_6446",
+      "IMG_6447"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "balance": 2400.61,
+      "overdraftLimit": 3000.0,
+      "upcoming": [
+        {
+          "description": "MBNA LIMITED",
+          "amount": -47.54,
+          "when": "In 3 days",
+          "note": "Previously - MBNA 2 min now 44.57 due 17 Dec"
+        }
+      ]
+    },
+    "flags": [
+      "running balances chain 13,112.68 -> 2,400.61, every row ties",
+      "rows dated Mon 14 Dec are weekend payments the app posts to the next working day",
+      "C L MACLEOD 4,000.00 (8 Dec) = Wise 'To GBP' +4,000 -> sent as AED 19,039.44 to Mashreq 9 Dec",
+      "C MACLEOD 12DEC26 500.00 - destination account not in this batch",
+      "new payee ALEX CASH 250.00; FLAHER TV +100.00 in"
+    ],
+    "rowCount": 23,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6444",
+      "rows": [
+        {
+          "date": "2026-12-14",
+          "description": "AMERICAN EXP 3773",
+          "amount": -460.0,
+          "balance": 2400.61,
+          "dayLabel": "Mon 14 December",
+          "image": "IMG_6444",
+          "position": 1
+        },
+        {
+          "date": "2026-12-14",
+          "description": "TALLIA FLAHER",
+          "amount": -500.0,
+          "balance": 2860.61,
+          "image": "IMG_6444",
+          "position": 2
+        },
+        {
+          "date": "2026-12-14",
+          "description": "C MACLEOD 12DEC26",
+          "amount": -500.0,
+          "balance": 3360.61,
+          "image": "IMG_6444",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "image": "IMG_6445",
+      "rows": [
+        {
+          "date": "2026-12-14",
+          "description": "AMERICAN EXP 3773",
+          "amount": -460.0,
+          "balance": 2400.61,
+          "image": "IMG_6445",
+          "position": 1
+        },
+        {
+          "date": "2026-12-14",
+          "description": "TALLIA FLAHER",
+          "amount": -500.0,
+          "balance": 2860.61,
+          "image": "IMG_6445",
+          "position": 2
+        },
+        {
+          "date": "2026-12-14",
+          "description": "C MACLEOD 12DEC26",
+          "amount": -500.0,
+          "balance": 3360.61,
+          "image": "IMG_6445",
+          "position": 3
+        },
+        {
+          "date": "2026-12-10",
+          "description": "ALEX CASH",
+          "amount": -250.0,
+          "balance": 3860.61,
+          "image": "IMG_6445",
+          "position": 4
+        },
+        {
+          "date": "2026-12-08",
+          "description": "C L MACLEOD",
+          "amount": -4000.0,
+          "balance": 4110.61,
+          "image": "IMG_6445",
+          "position": 5
+        },
+        {
+          "date": "2026-12-08",
+          "description": "FLAHER TV",
+          "amount": 100.0,
+          "balance": 8110.61,
+          "image": "IMG_6445",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "image": "IMG_6446",
+      "rows": [
+        {
+          "date": "2026-12-07",
+          "description": "HSBC CREDIT CARD",
+          "amount": -33.85,
+          "balance": 8010.61,
+          "image": "IMG_6446",
+          "position": 1
+        },
+        {
+          "date": "2026-12-03",
+          "description": "MBNA LIMITED",
+          "amount": -268.22,
+          "balance": 8044.46,
+          "image": "IMG_6446",
+          "position": 2
+        },
+        {
+          "date": "2026-12-03",
+          "description": "MUM",
+          "amount": -300.0,
+          "balance": 8312.68,
+          "image": "IMG_6446",
+          "position": 3
+        },
+        {
+          "date": "2026-12-02",
+          "description": "TALLIA FLAHER",
+          "amount": -4500.0,
+          "balance": 8612.68,
+          "image": "IMG_6446",
+          "position": 4
+        },
+        {
+          "date": "2026-12-01",
+          "description": "POD FACTORY LTD",
+          "amount": 15000.0,
+          "balance": 13112.68,
+          "alreadyStaged": true,
+          "image": "IMG_6446",
+          "position": 5
+        },
+        {
+          "date": "2026-12-01",
+          "description": "(cut at bottom)",
+          "amount": null,
+          "note": "28.25 partly visible = PET HEALTH CLUB",
+          "image": "IMG_6446",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "image": "IMG_6447",
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "description": "POD FACTORY LTD",
+          "amount": 15000.0,
+          "balance": 13112.68,
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "PET HEALTH CLUB",
+          "amount": -28.25,
+          "balance": -1887.32,
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 2
+        },
+        {
+          "date": "2026-11-30",
+          "description": "DAILY OD INT",
+          "amount": -1.7,
+          "balance": -1859.07,
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 3
+        },
+        {
+          "date": "2026-11-30",
+          "description": "TALLIA FLAHER",
+          "amount": -500.0,
+          "balance": -1857.37,
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 4
+        },
+        {
+          "date": "2026-11-30",
+          "description": "TESCO BANK",
+          "amount": -253.0,
+          "balance": -1357.37,
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 5
+        },
+        {
+          "date": "2026-11-30",
+          "description": "DAILY OD INT 29/11",
+          "amount": -1.01,
+          "balance": -1104.37,
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 6
+        },
+        {
+          "date": "2026-11-30",
+          "description": "TALLIA FLAHER",
+          "amount": -150.0,
+          "balance": -1103.36,
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 7
+        },
+        {
+          "date": "2026-11-30",
+          "description": "DAILY OD INT 28/11",
+          "amount": -0.87,
+          "note": "cut at bottom",
+          "alreadyStaged": true,
+          "image": "IMG_6447",
+          "position": 8
+        }
+      ]
+    }
+  ]
+}
