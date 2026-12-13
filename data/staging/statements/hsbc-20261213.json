@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "account": "HSBC credit card",
+    "currency": "GBP",
+    "period": "2026-11-15 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6420",
+      "IMG_6421"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "currentBalanceExclPending": -1320.02,
+      "availableCredit": 679.98,
+      "pending": 0.0,
+      "creditLimit": 2000.0,
+      "statementBalance": 1320.02,
+      "minimumDue": 33.0,
+      "dueDate": "2027-01-04"
+    },
+    "flags": [
+      "1,353.87 - 33.85 = 1,320.02 ties; new statement balance equals current balance (no interest this cycle)",
+      "DD 33.85 matches BoS HSBC CREDIT CARD 7 Dec (BoS upcoming had shown 34.71 'Previously')",
+      "bottom row date cut - left null, not guessed"
+    ],
+    "rowCount": 4,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6420",
+      "rows": []
+    },
+    {
+      "image": "IMG_6421",
+      "rows": [
+        {
+          "date": "2026-12-07",
+          "description": "DIRECT DEBIT PAYMENT - THANK YOU",
+          "amount": 33.85,
+          "image": "IMG_6421",
+          "position": 1
+        },
+        {
+          "date": "2026-11-05",
+          "description": "DIRECT DEBIT PAYMENT - THANK YOU",
+          "amount": 34.71,
+          "alreadyStaged": true,
+          "image": "IMG_6421",
+          "position": 2
+        },
+        {
+          "date": "2026-10-10",
+          "description": "INTEREST",
+          "amount": -0.17,
+          "alreadyStaged": true,
+          "image": "IMG_6421",
+          "position": 3
+        },
+        {
+          "date": null,
+          "description": "DIRECT DEBIT PAYMENT - (cut at bottom, date unreadable)",
+          "amount": 35.6,
+          "image": "IMG_6421",
+          "position": 4
+        }
+      ]
+    }
+  ]
+}
