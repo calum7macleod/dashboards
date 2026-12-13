@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "account": "Mashreq Tara and Rent",
+    "currency": "AED",
+    "period": "2026-11-30 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6455",
+      "IMG_6456"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "totalAvailableBalance": 442.0,
+      "currentBalance": 442.0,
+      "lifetimeEarnings": 814.17,
+      "indicativeEarningsDec26": 34.92,
+      "currentInterestRate": "6.25%"
+    },
+    "flags": [
+      "116,942.00 - 116,500.00 = 442.00 ties to printed balance",
+      "lifetime earnings moved 442.00 -> 814.17 (+372.17) with no new interest row - same figure as the 30 Nov interest; app figure not reconciled",
+      "indicative Dec earnings 34.92 (was 40.60 on 2 Dec)"
+    ],
+    "rowCount": 4,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6455",
+      "rows": [
+        {
+          "date": "2026-12-05",
+          "description": "Acct to Acct transfer - FUND TRANSFER - [acct redacted] - CALUM LACHLAN MACLEOD TOC-MAE-[id redacted]-261205150124 FUND TRANSFER-MOBILE (cut)",
+          "amount": -116500.0,
+          "reference": "033AACT26339A1QU",
+          "note": "to own Mashreq Current",
+          "image": "IMG_6455",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "image": "IMG_6456",
+      "rows": [
+        {
+          "date": "2026-12-05",
+          "description": "Acct to Acct transfer - FUND TRANSFER - [acct redacted] - CALUM LACHLAN MACLEOD /[IBAN redacted] SRN: MAC0512261593347",
+          "amount": -116500.0,
+          "reference": "033AACT26339A1QU",
+          "image": "IMG_6456",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Acct to Acct transfer - from own Mashreq Current",
+          "amount": 39500.0,
+          "reference": "033AACT26335C3JJ",
+          "alreadyStaged": true,
+          "image": "IMG_6456",
+          "position": 2
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Interest",
+          "amount": 372.17,
+          "reference": "017MCITAED 00001",
+          "alreadyStaged": true,
+          "image": "IMG_6456",
+          "position": 3
+        }
+      ]
+    }
+  ]
+}
