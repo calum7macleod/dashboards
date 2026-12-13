@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "account": "Tesco Clubcard",
+    "currency": "GBP",
+    "period": "2026-12-02 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6413"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "balance": 5322.44,
+      "availableCredit": 427.56,
+      "latestStatement": "2026-12-04"
+    },
+    "flags": [
+      "04 Dec statement interest 117.63 (20.76 + 30.60 + 66.27): 5,204.81 + 117.63 = 5,322.44 ties",
+      "balance + available = 5,750.00 - implied limit unchanged (not printed)",
+      "no payment due date or minimum on screen"
+    ],
+    "rowCount": 8,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6413",
+      "rows": [
+        {
+          "date": "2026-12-04",
+          "description": "INTEREST - SEE SUMMARY",
+          "amount": 20.76,
+          "statement": "04 Dec 2026",
+          "image": "IMG_6413",
+          "position": 1
+        },
+        {
+          "date": "2026-12-04",
+          "description": "INTEREST - SEE SUMMARY",
+          "amount": 30.6,
+          "statement": "04 Dec 2026",
+          "image": "IMG_6413",
+          "position": 2
+        },
+        {
+          "date": "2026-12-04",
+          "description": "INTEREST - SEE SUMMARY",
+          "amount": 66.27,
+          "statement": "04 Dec 2026",
+          "image": "IMG_6413",
+          "position": 3
+        },
+        {
+          "date": "2026-11-29",
+          "description": "DIRECT DEBIT PAYMENT - THANK...",
+          "amount": -253.0,
+          "statement": "04 Dec 2026",
+          "alreadyStaged": true,
+          "image": "IMG_6413",
+          "position": 4
+        },
+        {
+          "date": "2026-11-04",
+          "description": "INTEREST - SEE SUMMARY",
+          "amount": 21.43,
+          "statement": "04 Nov 2026",
+          "alreadyStaged": true,
+          "image": "IMG_6413",
+          "position": 5
+        },
+        {
+          "date": "2026-11-04",
+          "description": "INTEREST - SEE SUMMARY",
+          "amount": 31.59,
+          "statement": "04 Nov 2026",
+          "alreadyStaged": true,
+          "image": "IMG_6413",
+          "position": 6
+        },
+        {
+          "date": "2026-11-04",
+          "description": "INTEREST - SEE SUMMARY",
+          "amount": 71.25,
+          "statement": "04 Nov 2026",
+          "alreadyStaged": true,
+          "image": "IMG_6413",
+          "position": 7
+        },
+        {
+          "date": "2026-10-29",
+          "description": "DIRECT DEBIT PAYMENT - THANK Y...",
+          "amount": -251.0,
+          "statement": "04 Nov 2026",
+          "alreadyStaged": true,
+          "image": "IMG_6413",
+          "position": 8
+        }
+      ]
+    }
+  ]
+}
