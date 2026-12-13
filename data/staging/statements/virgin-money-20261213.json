@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "account": "Virgin Money",
+    "currency": "GBP",
+    "period": "2026-11-23 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6414",
+      "IMG_6415"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "amountOwedInclPending": 8725.42,
+      "availableToSpend": 1274.58,
+      "creditLimit": 10000.0,
+      "dayTotal_2026-12-03": 171.43,
+      "nextPayment": {
+        "amount": 342.86,
+        "date": "2026-12-23",
+        "text": "We'll take your payment of £342.86 on 23 Dec 2026"
+      }
+    },
+    "flags": [
+      "interest 171.43 on 3 Dec: 8,553.99 + 171.43 = 8,725.42 ties",
+      "owed + available = 10,000.00 ties to limit",
+      "row below 23 Nov cut at bottom of IMG_6414, not keyed"
+    ],
+    "rowCount": 3,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6414",
+      "rows": [
+        {
+          "date": "2026-12-03",
+          "description": "INTEREST CHARGED",
+          "amount": 137.67,
+          "image": "IMG_6414",
+          "position": 1
+        },
+        {
+          "date": "2026-12-03",
+          "description": "INTEREST CHARGED",
+          "amount": 33.76,
+          "image": "IMG_6414",
+          "position": 2
+        },
+        {
+          "date": "2026-11-23",
+          "description": "PAYMENT DD - THANK YOU",
+          "amount": -352.46,
+          "alreadyStaged": true,
+          "image": "IMG_6414",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "image": "IMG_6415",
+      "rows": []
+    }
+  ]
+}
