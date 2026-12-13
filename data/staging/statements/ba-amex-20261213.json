@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "account": "BA Amex",
+    "currency": "GBP",
+    "period": "2026-11-12 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6440",
+      "IMG_6441"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "totalBalance": 36.98,
+      "balanceDue": 36.98,
+      "directDebit": {
+        "amount": 36.98,
+        "date": "2026-12-17"
+      },
+      "minimumPayment": 25.24,
+      "minimumDueDate": "2026-12-30",
+      "availableCredit": 751.0,
+      "avios": 8164
+    },
+    "flags": [
+      "total 36.98 excludes the 11.99 pending Apple charge; available fell 763.00 -> 751.00 (app shows whole pounds)",
+      "statement now issued: 36.98 due, DD 17 Dec"
+    ],
+    "rowCount": 4,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6440",
+      "rows": [
+        {
+          "date": "2026-12-11",
+          "description": "APPLE.COM/BILL",
+          "amount": 11.99,
+          "status": "Pending",
+          "image": "IMG_6440",
+          "position": 1
+        },
+        {
+          "date": "2026-11-20",
+          "description": "APPLE.COM/BILL HOLLYHILL",
+          "amount": 24.99,
+          "alreadyStaged": true,
+          "image": "IMG_6440",
+          "position": 2
+        },
+        {
+          "date": "2026-11-12",
+          "description": "APPLE.COM/BILL HOLLYHILL",
+          "amount": 11.99,
+          "alreadyStaged": true,
+          "image": "IMG_6440",
+          "position": 3
+        },
+        {
+          "date": "2026-11-12",
+          "description": "PAYMENT RECEIVED - THANK YOU",
+          "amount": -13.98,
+          "alreadyStaged": true,
+          "image": "IMG_6440",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "image": "IMG_6441",
+      "rows": []
+    }
+  ]
+}
