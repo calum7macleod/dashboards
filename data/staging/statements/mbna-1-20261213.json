@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "account": "MBNA 1",
+    "currency": "GBP",
+    "period": "2026-12-03 to 2026-12-06",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6417"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "headerBalance": 7543.74,
+      "statementBalance": 7543.74,
+      "minimumPayment": 248.47,
+      "dueDate": "2026-12-31",
+      "statementDate": "2026-12-06"
+    },
+    "flags": [
+      "7,752.08 (8 Nov capture) - 268.22 + 59.88 = 7,543.74 ties",
+      "DD 268.22 matches BoS MBNA LIMITED 3 Dec",
+      "available and limit not on screen (limit 8,800 at 8 Nov - derived available 1,256.26, not printed)"
+    ],
+    "rowCount": 2,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6417",
+      "rows": [
+        {
+          "date": "2026-12-06",
+          "description": "INTEREST",
+          "amount": 59.88,
+          "image": "IMG_6417",
+          "position": 1
+        },
+        {
+          "date": "2026-12-03",
+          "description": "DIRECT DEBIT PAYMENT -",
+          "amount": 268.22,
+          "cr": true,
+          "note": "printed '£268.22 cr'",
+          "image": "IMG_6417",
+          "position": 2
+        }
+      ]
+    }
+  ]
+}
