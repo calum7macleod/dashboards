@@ -1,0 +1,1077 @@
+{
+  "meta": {
+    "account": "ADIB CC (*789)",
+    "currency": "AED",
+    "period": "2026-11-30 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6423",
+      "IMG_6424",
+      "IMG_6425",
+      "IMG_6426",
+      "IMG_6427",
+      "IMG_6428",
+      "IMG_6429",
+      "IMG_6430",
+      "IMG_6431",
+      "IMG_6432",
+      "IMG_6433",
+      "IMG_6434",
+      "IMG_6435",
+      "IMG_6436",
+      "IMG_6437",
+      "IMG_6438",
+      "IMG_6439"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "balances": "none shown"
+    },
+    "flags": [
+      "new since 2 Dec capture (overlaps removed for these figures only, derived): card spend AED 9410.12; Binance AED 50,700 (8 Dec 2,200 + 3 x 10,000 + 15,000; 10 Dec 3,500); Cash Withdrawal Fee 1,554.00 + VAT 77.70 = AED 1,631.70; intl fee 1.32 + VAT 0.07; credits AED 43,000 card payments + 79.00 Amazon refund; USD 6.99 Oura",
+      "Cash Withdrawal Fees = 3% of each Binance charge (450 on 15,000; 300 on 10,000 x3; 105 on 3,500) except 99 against 2,200 (4.5% - possibly a minimum fee). Derived mapping, not printed",
+      "card payments 26,000 + 10,000 + 7,000 tie by reference to Mashreq IPP 'CREDIT CARD PAYMENT' rows",
+      "2 Dec fee rows and 1 Dec / 30 Nov rows were staged 2 Dec (then Pending) - now posted, some merchant names cleaned up",
+      "IMG_6430-6432 were sent twice - staged once",
+      "no balance on screen - outstanding not updated"
+    ],
+    "rowCount": 130,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6423",
+      "rows": [
+        {
+          "date": "2026-12-13",
+          "description": "DELIVEROO",
+          "amount": -134.95,
+          "status": "Pending",
+          "dayLabel": "Today",
+          "image": "IMG_6423",
+          "position": 1
+        },
+        {
+          "date": "2026-12-12",
+          "description": "DELIVEROO",
+          "amount": -93.45,
+          "status": "Pending",
+          "dayLabel": "Yesterday",
+          "image": "IMG_6423",
+          "position": 2
+        },
+        {
+          "date": "2026-12-12",
+          "description": "DELIVEROO",
+          "amount": -77.7,
+          "status": "Pending",
+          "image": "IMG_6423",
+          "position": 3
+        },
+        {
+          "date": "2026-12-12",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -5.25,
+          "image": "IMG_6423",
+          "position": 4
+        },
+        {
+          "date": "2026-12-12",
+          "description": "Cash Withdrawal Fee",
+          "amount": -105.0,
+          "image": "IMG_6423",
+          "position": 5
+        },
+        {
+          "date": "2026-12-11",
+          "description": "DELIVEROO",
+          "amount": -37.8,
+          "status": "Pending",
+          "dayLabel": "Friday",
+          "image": "IMG_6423",
+          "position": 6
+        },
+        {
+          "date": "2026-12-11",
+          "description": "www.instashop.com",
+          "amount": -29.0,
+          "image": "IMG_6423",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "image": "IMG_6424",
+      "rows": [
+        {
+          "date": "2026-12-11",
+          "description": "DELIVEROO",
+          "amount": -37.8,
+          "status": "Pending",
+          "image": "IMG_6424",
+          "position": 1
+        },
+        {
+          "date": "2026-12-11",
+          "description": "www.instashop.com",
+          "amount": -29.0,
+          "image": "IMG_6424",
+          "position": 2
+        },
+        {
+          "date": "2026-12-11",
+          "description": "www.instashop.com",
+          "amount": -65.7,
+          "image": "IMG_6424",
+          "position": 3
+        },
+        {
+          "date": "2026-12-11",
+          "description": "MYF*CRAZYWAKE",
+          "amount": -800.0,
+          "image": "IMG_6424",
+          "position": 4
+        },
+        {
+          "date": "2026-12-11",
+          "description": "DELIVEROO",
+          "amount": -129.9,
+          "image": "IMG_6424",
+          "position": 5
+        },
+        {
+          "date": "2026-12-11",
+          "description": "DELIVEROO",
+          "amount": -60.9,
+          "image": "IMG_6424",
+          "position": 6
+        },
+        {
+          "date": "2026-12-11",
+          "description": "DELIVEROO",
+          "amount": -55.5,
+          "image": "IMG_6424",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "image": "IMG_6425",
+      "rows": [
+        {
+          "date": "2026-12-10",
+          "description": "Binance*AED",
+          "amount": -3500.0,
+          "dayLabel": "Thursday",
+          "image": "IMG_6425",
+          "position": 1
+        },
+        {
+          "date": "2026-12-10",
+          "description": "SELFDRIVE AE",
+          "amount": -1467.9,
+          "image": "IMG_6425",
+          "position": 2
+        },
+        {
+          "date": "2026-12-10",
+          "description": "InstaShop",
+          "amount": -29.95,
+          "image": "IMG_6425",
+          "position": 3
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Careem",
+          "amount": -63.32,
+          "image": "IMG_6425",
+          "position": 4
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Zofeur",
+          "amount": -85.45,
+          "image": "IMG_6425",
+          "position": 5
+        },
+        {
+          "date": "2026-12-10",
+          "description": "du Telecom",
+          "amount": -145.65,
+          "image": "IMG_6425",
+          "position": 6
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Deliveroo",
+          "amount": -130.95,
+          "image": "IMG_6425",
+          "position": 7
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Deliveroo",
+          "amount": -43.35,
+          "image": "IMG_6425",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6426",
+      "rows": [
+        {
+          "date": "2026-12-10",
+          "description": "Deliveroo",
+          "amount": -130.95,
+          "image": "IMG_6426",
+          "position": 1
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Deliveroo",
+          "amount": -43.35,
+          "image": "IMG_6426",
+          "position": 2
+        },
+        {
+          "date": "2026-12-10",
+          "description": "BOXICA",
+          "amount": -18.0,
+          "image": "IMG_6426",
+          "position": 3
+        },
+        {
+          "date": "2026-12-10",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -15.0,
+          "image": "IMG_6426",
+          "position": 4
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Cash Withdrawal Fee",
+          "amount": -300.0,
+          "image": "IMG_6426",
+          "position": 5
+        },
+        {
+          "date": "2026-12-10",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -15.0,
+          "image": "IMG_6426",
+          "position": 6
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Cash Withdrawal Fee",
+          "amount": -300.0,
+          "image": "IMG_6426",
+          "position": 7
+        },
+        {
+          "date": "2026-12-10",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -4.95,
+          "image": "IMG_6426",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6427",
+      "rows": [
+        {
+          "date": "2026-12-10",
+          "description": "Cash Withdrawal Fee (cut at top)",
+          "amount": -300.0,
+          "image": "IMG_6427",
+          "position": 1
+        },
+        {
+          "date": "2026-12-10",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -4.95,
+          "image": "IMG_6427",
+          "position": 2
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Cash Withdrawal Fee",
+          "amount": -99.0,
+          "image": "IMG_6427",
+          "position": 3
+        },
+        {
+          "date": "2026-12-10",
+          "description": "International Trxn Fee VAT Charges",
+          "amount": -0.07,
+          "image": "IMG_6427",
+          "position": 4
+        },
+        {
+          "date": "2026-12-10",
+          "description": "International Transaction Fee",
+          "amount": -1.32,
+          "image": "IMG_6427",
+          "position": 5
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Q Mobility",
+          "amount": -6.0,
+          "dayLabel": "Wednesday",
+          "image": "IMG_6427",
+          "position": 6
+        },
+        {
+          "date": "2026-12-09",
+          "description": "K S P LADIES SPA CLUB LLC",
+          "amount": -650.0,
+          "image": "IMG_6427",
+          "position": 7
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Waitrose",
+          "amount": -14.75,
+          "image": "IMG_6427",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6428",
+      "rows": [
+        {
+          "date": "2026-12-09",
+          "description": "Waitrose",
+          "amount": -14.75,
+          "image": "IMG_6428",
+          "position": 1
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Dialogue Restaurant and Speciality Coffee",
+          "amount": -28.0,
+          "image": "IMG_6428",
+          "position": 2
+        },
+        {
+          "date": "2026-12-09",
+          "description": "PAUL",
+          "amount": -26.0,
+          "image": "IMG_6428",
+          "position": 3
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Joe & The Juice",
+          "amount": -40.0,
+          "image": "IMG_6428",
+          "position": 4
+        },
+        {
+          "date": "2026-12-09",
+          "description": "ADNOC",
+          "amount": -8.0,
+          "image": "IMG_6428",
+          "position": 5
+        },
+        {
+          "date": "2026-12-09",
+          "description": "ADNOC",
+          "amount": -39.0,
+          "image": "IMG_6428",
+          "position": 6
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Deliveroo",
+          "amount": -61.2,
+          "image": "IMG_6428",
+          "position": 7
+        },
+        {
+          "date": "2026-12-09",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -22.5,
+          "image": "IMG_6428",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6429",
+      "rows": [
+        {
+          "date": "2026-12-09",
+          "description": "ADNOC (cut at top)",
+          "amount": -8.0,
+          "image": "IMG_6429",
+          "position": 1
+        },
+        {
+          "date": "2026-12-09",
+          "description": "ADNOC",
+          "amount": -39.0,
+          "image": "IMG_6429",
+          "position": 2
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Deliveroo",
+          "amount": -61.2,
+          "image": "IMG_6429",
+          "position": 3
+        },
+        {
+          "date": "2026-12-09",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -22.5,
+          "image": "IMG_6429",
+          "position": 4
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Cash Withdrawal Fee",
+          "amount": -450.0,
+          "image": "IMG_6429",
+          "position": 5
+        },
+        {
+          "date": "2026-12-09",
+          "description": "CashWithdrawal Fee VAT Charges",
+          "amount": -15.0,
+          "image": "IMG_6429",
+          "position": 6
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Cash Withdrawal Fee",
+          "amount": -300.0,
+          "image": "IMG_6429",
+          "position": 7
+        },
+        {
+          "date": "2026-12-09",
+          "description": "T_c44fd16628c3462bba7cb8857245904d...",
+          "amount": 7000.0,
+          "note": "payment in - matches Mashreq 8 Dec CREDIT CARD PAYMENT ref T_C44FD166...",
+          "image": "IMG_6429",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6430",
+      "rows": [
+        {
+          "date": "2026-12-08",
+          "description": "Selfdrive.ae",
+          "amount": -10.5,
+          "dayLabel": "Tuesday",
+          "image": "IMG_6430",
+          "position": 1
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Selfdrive.ae",
+          "amount": -745.95,
+          "image": "IMG_6430",
+          "position": 2
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Binance",
+          "amount": -2200.0,
+          "image": "IMG_6430",
+          "position": 3
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Binance",
+          "amount": -10000.0,
+          "image": "IMG_6430",
+          "position": 4
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Binance",
+          "amount": -10000.0,
+          "image": "IMG_6430",
+          "position": 5
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Binance",
+          "amount": -10000.0,
+          "image": "IMG_6430",
+          "position": 6
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Binance",
+          "amount": -15000.0,
+          "image": "IMG_6430",
+          "position": 7
+        },
+        {
+          "date": "2026-12-08",
+          "description": "BOXICA",
+          "amount": -18.0,
+          "image": "IMG_6430",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6431",
+      "rows": [
+        {
+          "date": "2026-12-08",
+          "description": "Binance",
+          "amount": -15000.0,
+          "image": "IMG_6431",
+          "position": 1
+        },
+        {
+          "date": "2026-12-08",
+          "description": "BOXICA",
+          "amount": -18.0,
+          "image": "IMG_6431",
+          "position": 2
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Canva",
+          "amount": -48.0,
+          "dayLabel": "Monday",
+          "image": "IMG_6431",
+          "position": 3
+        },
+        {
+          "date": "2026-12-07",
+          "description": "ENOC",
+          "amount": -150.79,
+          "image": "IMG_6431",
+          "position": 4
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Amazon",
+          "amount": 79.0,
+          "image": "IMG_6431",
+          "position": 5
+        },
+        {
+          "date": "2026-12-07",
+          "description": "RUHEE BEAUTY SALON",
+          "amount": -374.0,
+          "image": "IMG_6431",
+          "position": 6
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Oura Ring",
+          "amount": -6.99,
+          "currency": "USD",
+          "image": "IMG_6431",
+          "position": 7
+        },
+        {
+          "date": "2026-12-07",
+          "description": "InstaShop",
+          "amount": -99.69,
+          "image": "IMG_6431",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6432",
+      "rows": [
+        {
+          "date": "2026-12-07",
+          "description": "RUHEE BEAUTY SALON",
+          "amount": -374.0,
+          "image": "IMG_6432",
+          "position": 1
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Oura Ring",
+          "amount": -6.99,
+          "currency": "USD",
+          "image": "IMG_6432",
+          "position": 2
+        },
+        {
+          "date": "2026-12-07",
+          "description": "InstaShop",
+          "amount": -99.69,
+          "image": "IMG_6432",
+          "position": 3
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Carrefour",
+          "amount": -65.6,
+          "image": "IMG_6432",
+          "position": 4
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Parka Coffe Shop",
+          "amount": -70.0,
+          "image": "IMG_6432",
+          "position": 5
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Barakat Quality Plus",
+          "amount": -86.84,
+          "image": "IMG_6432",
+          "position": 6
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Flipkart delivery service",
+          "amount": -220.0,
+          "image": "IMG_6432",
+          "position": 7
+        },
+        {
+          "date": "2026-12-06",
+          "description": "InstaShop (cut at bottom)",
+          "amount": null,
+          "note": "amount in IMG_6433",
+          "image": "IMG_6432",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6433",
+      "rows": [
+        {
+          "date": "2026-12-06",
+          "description": "Barakat Quality Plus",
+          "amount": -86.84,
+          "image": "IMG_6433",
+          "position": 1
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Flipkart delivery service",
+          "amount": -220.0,
+          "image": "IMG_6433",
+          "position": 2
+        },
+        {
+          "date": "2026-12-06",
+          "description": "InstaShop",
+          "amount": -112.3,
+          "image": "IMG_6433",
+          "position": 3
+        },
+        {
+          "date": "2026-12-06",
+          "description": "InstaShop",
+          "amount": -269.44,
+          "image": "IMG_6433",
+          "position": 4
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Deliveroo",
+          "amount": -79.8,
+          "image": "IMG_6433",
+          "position": 5
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Deliveroo",
+          "amount": -157.95,
+          "image": "IMG_6433",
+          "position": 6
+        },
+        {
+          "date": "2026-12-05",
+          "description": "Maylaa International Trading",
+          "amount": -16.57,
+          "image": "IMG_6433",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "image": "IMG_6434",
+      "rows": [
+        {
+          "date": "2026-12-05",
+          "description": "Maylaa International Trading",
+          "amount": -16.57,
+          "image": "IMG_6434",
+          "position": 1
+        },
+        {
+          "date": "2026-12-05",
+          "description": "InstaShop",
+          "amount": -33.69,
+          "image": "IMG_6434",
+          "position": 2
+        },
+        {
+          "date": "2026-12-05",
+          "description": "Deliveroo",
+          "amount": -55.65,
+          "image": "IMG_6434",
+          "position": 3
+        },
+        {
+          "date": "2026-12-05",
+          "description": "Deliveroo",
+          "amount": -182.95,
+          "image": "IMG_6434",
+          "position": 4
+        },
+        {
+          "date": "2026-12-04",
+          "description": "Amazon",
+          "amount": -206.47,
+          "image": "IMG_6434",
+          "position": 5
+        },
+        {
+          "date": "2026-12-04",
+          "description": "Digital Dubai",
+          "amount": -177.75,
+          "image": "IMG_6434",
+          "position": 6
+        },
+        {
+          "date": "2026-12-04",
+          "description": "InstaShop",
+          "amount": -196.17,
+          "image": "IMG_6434",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "image": "IMG_6435",
+      "rows": [
+        {
+          "date": "2026-12-04",
+          "description": "Amazon",
+          "amount": -206.47,
+          "image": "IMG_6435",
+          "position": 1
+        },
+        {
+          "date": "2026-12-04",
+          "description": "Digital Dubai",
+          "amount": -177.75,
+          "image": "IMG_6435",
+          "position": 2
+        },
+        {
+          "date": "2026-12-04",
+          "description": "InstaShop",
+          "amount": -196.17,
+          "image": "IMG_6435",
+          "position": 3
+        },
+        {
+          "date": "2026-12-04",
+          "description": "BOXICA",
+          "amount": -18.0,
+          "image": "IMG_6435",
+          "position": 4
+        },
+        {
+          "date": "2026-12-04",
+          "description": "T_6721d652bb1b4b74a4a230f6633834...",
+          "amount": 10000.0,
+          "note": "payment in - matches Mashreq 3 Dec CREDIT CARD PAYMENT ref T_6721D652...",
+          "image": "IMG_6435",
+          "position": 5
+        },
+        {
+          "date": "2026-12-03",
+          "description": "Spinneys",
+          "amount": -86.0,
+          "image": "IMG_6435",
+          "position": 6
+        },
+        {
+          "date": "2026-12-03",
+          "description": "InstaShop",
+          "amount": -102.47,
+          "image": "IMG_6435",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "image": "IMG_6436",
+      "rows": [
+        {
+          "date": "2026-12-03",
+          "description": "Spinneys",
+          "amount": -86.0,
+          "image": "IMG_6436",
+          "position": 1
+        },
+        {
+          "date": "2026-12-03",
+          "description": "InstaShop",
+          "amount": -102.47,
+          "image": "IMG_6436",
+          "position": 2
+        },
+        {
+          "date": "2026-12-03",
+          "description": "InstaShop",
+          "amount": -88.28,
+          "image": "IMG_6436",
+          "position": 3
+        },
+        {
+          "date": "2026-12-03",
+          "description": "King's College Hospital",
+          "amount": -50.0,
+          "image": "IMG_6436",
+          "position": 4
+        },
+        {
+          "date": "2026-12-03",
+          "description": "Deliveroo",
+          "amount": -96.6,
+          "image": "IMG_6436",
+          "position": 5
+        },
+        {
+          "date": "2026-12-03",
+          "description": "Starbucks",
+          "amount": -23.0,
+          "image": "IMG_6436",
+          "position": 6
+        },
+        {
+          "date": "2026-12-03",
+          "description": "Bota",
+          "amount": -255.0,
+          "image": "IMG_6436",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "image": "IMG_6437",
+      "rows": [
+        {
+          "date": "2026-12-02",
+          "description": "InstaShop",
+          "amount": -252.28,
+          "image": "IMG_6437",
+          "position": 1
+        },
+        {
+          "date": "2026-12-02",
+          "description": "du Telecom",
+          "amount": -367.61,
+          "image": "IMG_6437",
+          "position": 2
+        },
+        {
+          "date": "2026-12-02",
+          "description": "ENOC",
+          "amount": -136.85,
+          "image": "IMG_6437",
+          "position": 3
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Deliveroo",
+          "amount": -65.55,
+          "image": "IMG_6437",
+          "position": 4
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Deliveroo",
+          "amount": -147.95,
+          "image": "IMG_6437",
+          "position": 5
+        },
+        {
+          "date": "2026-12-02",
+          "description": "T_dccfa24d9c174e6f9b4dafa7306056c...",
+          "amount": 26000.0,
+          "note": "payment in - matches Mashreq 3 Dec CREDIT CARD PAYMENT ref T_DCCFA24D... (dated a day earlier here)",
+          "image": "IMG_6437",
+          "position": 6
+        },
+        {
+          "date": "2026-12-02",
+          "description": "International Trxn Fee VAT Charges",
+          "amount": -0.25,
+          "alreadyStaged": true,
+          "image": "IMG_6437",
+          "position": 7
+        },
+        {
+          "date": "2026-12-02",
+          "description": "International Transaction Fee",
+          "amount": -5.05,
+          "alreadyStaged": true,
+          "image": "IMG_6437",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6438",
+      "rows": [
+        {
+          "date": "2026-12-02",
+          "description": "International Trxn Fee VAT Charges",
+          "amount": -0.25,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 1
+        },
+        {
+          "date": "2026-12-02",
+          "description": "International Transaction Fee",
+          "amount": -5.05,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 2
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Selfdrive.ae",
+          "amount": -23.0,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 3
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Spinneys",
+          "amount": -90.0,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 4
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Barakat Quality Plus",
+          "amount": -12.5,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 5
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Carrefour",
+          "amount": -52.87,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 6
+        },
+        {
+          "date": "2026-12-01",
+          "description": "InstaShop",
+          "amount": -98.07,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 7
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Amazon",
+          "amount": -48.7,
+          "alreadyStaged": true,
+          "image": "IMG_6438",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "image": "IMG_6439",
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "description": "Barakat Quality Plus",
+          "amount": -12.5,
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Carrefour",
+          "amount": -52.87,
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 2
+        },
+        {
+          "date": "2026-12-01",
+          "description": "InstaShop",
+          "amount": -98.07,
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 3
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Amazon",
+          "amount": -48.7,
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 4
+        },
+        {
+          "date": "2026-12-01",
+          "description": "THE MUM CLUB",
+          "amount": -183.75,
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 5
+        },
+        {
+          "date": "2026-12-01",
+          "description": "DigitalOcean",
+          "amount": -18.9,
+          "currency": "USD",
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 6
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Amazon",
+          "amount": -57.9,
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 7
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Deliveroo",
+          "amount": -29.0,
+          "alreadyStaged": true,
+          "image": "IMG_6439",
+          "position": 8
+        }
+      ]
+    }
+  ]
+}
