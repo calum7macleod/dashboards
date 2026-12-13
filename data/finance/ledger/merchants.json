@@ -2,6 +2,65 @@
  "note": "first match wins. type override optional. Grows with every statement.",
  "merchants": [
   {
+   "rx": "acct to acct transfer",
+   "category": "Other",
+   "sub": "Own accounts (pot <-> current)",
+   "type": "transfer"
+  },
+  {
+   "rx": "^direct debit payment",
+   "category": "Other",
+   "sub": "Card DD received",
+   "type": "card_repayment"
+  },
+  {
+   "rx": "joe & the juice|barakat",
+   "category": "Deliveries",
+   "sub": "Eating out / coffee"
+  },
+  {
+   "rx": "cashwithdrawal fee",
+   "category": "Fees",
+   "sub": "Card fees (late / cash advance / FX)",
+   "type": "debt_cost"
+  },
+  {
+   "rx": "binance fze|toc-mae.*binance",
+   "category": "Investing",
+   "sub": "Crypto (Binance) - BTC buy Dec, funded from Tara pot",
+   "type": "investment"
+  },
+  {
+   "rx": "crazywake",
+   "category": "Entertainment",
+   "sub": "Whatever we want"
+  },
+  {
+   "rx": "k s p ladies spa|ruhee beauty",
+   "category": "Life",
+   "sub": "Personal care"
+  },
+  {
+   "rx": "dialogue restaurant|\\bpaul\\b|\\bbota\\b",
+   "category": "Deliveries",
+   "sub": "Eating out / coffee"
+  },
+  {
+   "rx": "flipkart|maylaa",
+   "category": "Life",
+   "sub": "Shopping - confirm"
+  },
+  {
+   "rx": "digital dubai",
+   "category": "Life",
+   "sub": "Government / admin"
+  },
+  {
+   "rx": "q mobility",
+   "category": "Life",
+   "sub": "Car / fuel / tolls / taxis"
+  },
+  {
    "rx": "dr joy dental",
    "category": "Life",
    "sub": "Dental - Dr Joy (29 Nov, 980 + 840) - who/what? ask"
