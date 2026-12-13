@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "account": "Wise",
+    "currency": "GBP total",
+    "period": "2026-11-24 to 2026-12-12",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6459",
+      "IMG_6460"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "currentAccountTotalGBP": 317.47
+    },
+    "flags": [
+      "total 317.47 GBP (358.70 on 2 Dec); per-currency balances not shown, so no exact bridge - USD pot moves with FX",
+      "4,000 GBP in and out same week: BoS -> Wise -> Mashreq AED 19,039.44 (rate ~4.7599, derived)",
+      "GiffGaff 20 split across USD and GBP pots - split not shown"
+    ],
+    "rowCount": 12,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6459",
+      "rows": [
+        {
+          "date": "2026-12-12",
+          "description": "GiffGaff",
+          "amount": -20.0,
+          "currency": "GBP",
+          "note": "paid from USD, GBP",
+          "image": "IMG_6459",
+          "position": 1
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Calum Lachlan MacL... - Sent",
+          "amount": -4000.0,
+          "currency": "GBP",
+          "note": "19,039.44 AED received - Mashreq 9 Dec",
+          "image": "IMG_6459",
+          "position": 2
+        },
+        {
+          "date": "2026-12-08",
+          "description": "To GBP - Added",
+          "amount": 4000.0,
+          "currency": "GBP",
+          "note": "BoS C L MACLEOD 8 Dec",
+          "image": "IMG_6459",
+          "position": 3
+        },
+        {
+          "date": "2026-12-04",
+          "description": "ADNOC",
+          "amount": -55.0,
+          "currency": "AED",
+          "note": "15.02 USD",
+          "image": "IMG_6459",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "image": "IMG_6460",
+      "rows": [
+        {
+          "date": "2026-12-08",
+          "description": "To GBP - Added",
+          "amount": 4000.0,
+          "currency": "GBP",
+          "image": "IMG_6460",
+          "position": 1
+        },
+        {
+          "date": "2026-12-04",
+          "description": "ADNOC",
+          "amount": -55.0,
+          "currency": "AED",
+          "note": "15.02 USD",
+          "image": "IMG_6460",
+          "position": 2
+        },
+        {
+          "date": "2026-12-04",
+          "description": "Apple",
+          "amount": -11.99,
+          "currency": "GBP",
+          "image": "IMG_6460",
+          "position": 3
+        },
+        {
+          "date": "2026-12-03",
+          "description": "Apple - Refunded",
+          "amount": 0.03,
+          "currency": "GBP",
+          "image": "IMG_6460",
+          "position": 4
+        },
+        {
+          "date": "2026-11-28",
+          "description": "Apple",
+          "amount": -11.99,
+          "currency": "GBP",
+          "alreadyStaged": true,
+          "image": "IMG_6460",
+          "position": 5
+        },
+        {
+          "date": "2026-11-24",
+          "description": "Fmd Analytics",
+          "amount": -11.39,
+          "currency": "USD",
+          "alreadyStaged": true,
+          "image": "IMG_6460",
+          "position": 6
+        },
+        {
+          "date": "2026-11-24",
+          "description": "Canva",
+          "amount": -48.0,
+          "currency": "AED",
+          "note": "13.11 USD",
+          "alreadyStaged": true,
+          "image": "IMG_6460",
+          "position": 7
+        },
+        {
+          "date": "2026-11-24",
+          "description": "Apple",
+          "amount": -8.99,
+          "currency": "GBP",
+          "alreadyStaged": true,
+          "image": "IMG_6460",
+          "position": 8
+        }
+      ]
+    }
+  ]
+}
