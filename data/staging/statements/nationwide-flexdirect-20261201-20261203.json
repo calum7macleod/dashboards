@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "account": "Nationwide FlexDirect",
+    "currency": "GBP",
+    "period": "2026-11-20 to 2026-12-13",
+    "source": "UK/UAE app screenshots Sun 13 Dec 26 07:58-08:14 Dubai",
+    "images": [
+      "IMG_6457",
+      "IMG_6458"
+    ],
+    "method": "raw per image, on-screen order (newest first), overlaps left in, signs as printed; alreadyStaged = same date+amount found in an earlier staging file for this account",
+    "sign": "as printed",
+    "printed": {
+      "balanceShown": 565.19,
+      "balanceLabel": "Available",
+      "overdraftLimit": 2250.0
+    },
+    "flags": [
+      "64.44 + 500.75 = 565.19 ties",
+      "Your-Move credit 500.75 (was 392.75 on 4 Nov, +108.00)",
+      "sort code and account number on screen not recorded"
+    ],
+    "rowCount": 6,
+    "enteredBy": "Uploader",
+    "enteredOn": "2026-12-13"
+  },
+  "images": [
+    {
+      "image": "IMG_6457",
+      "rows": [
+        {
+          "date": "2026-12-03",
+          "description": "Bank credit YM CLIENT ACCOUNT YOUR-MOVE.CO.UK LI",
+          "amount": 500.75,
+          "dayBalance": 565.19,
+          "image": "IMG_6457",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "PRECISE MORTGAGES",
+          "amount": -287.8,
+          "dayBalance": 64.44,
+          "alreadyStaged": true,
+          "image": "IMG_6457",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "image": "IMG_6458",
+      "rows": [
+        {
+          "date": "2026-12-03",
+          "description": "Bank credit YM CLIENT ACCOUNT YOUR-MOVE.CO.UK LI",
+          "amount": 500.75,
+          "dayBalance": 565.19,
+          "image": "IMG_6458",
+          "position": 1
+        },
+        {
+          "date": "2026-12-01",
+          "description": "PRECISE MORTGAGES",
+          "amount": -287.8,
+          "dayBalance": 64.44,
+          "alreadyStaged": true,
+          "image": "IMG_6458",
+          "position": 2
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Interest added",
+          "amount": 0.28,
+          "dayBalance": 352.24,
+          "alreadyStaged": true,
+          "image": "IMG_6458",
+          "position": 3
+        },
+        {
+          "date": "2026-11-20",
+          "description": "Arranged Overdraft Interest",
+          "amount": -41.53,
+          "dayBalance": 351.96,
+          "alreadyStaged": true,
+          "image": "IMG_6458",
+          "position": 4
+        }
+      ]
+    }
+  ]
+}
