@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02",
+ "asOf": "2026-12-13",
  "fx": {
   "GBP": {
    "Jan 26": 4.949,
@@ -106,25 +106,28 @@
    "net": 266623.30999999994
   },
   "Oct 26": {
-   "spend": 37336.159999999996,
-   "card_repay_unmatched": 4836.9,
+   "spend": 38973.19,
    "debt_cost": 5903.769999999999,
    "income": 133188.29,
+   "card_repay_unmatched": 3199.87,
    "transfer_cost": 218.88,
-   "net": 95852.13
+   "net": 94215.1
   },
   "Nov 26": {
-   "spend": 37353.91000000001,
+   "spend": 38919.85000000002,
    "income": 156454.81,
-   "card_repay_unmatched": 2810.7,
    "debt_cost": 7965.079999999999,
-   "net": 119100.9
+   "card_repay_unmatched": 1244.76,
+   "net": 117534.95999999998
   },
   "Dec 26": {
-   "spend": 2140.58,
-   "income": 162556.75,
-   "debt_cost": 5.3,
-   "net": 160416.17
+   "spend": 19960.210000000006,
+   "income": 165020.44,
+   "debt_cost": 3355.1800000000003,
+   "invested": 192700.0,
+   "card_repay_unmatched": 2263.2,
+   "transfer_cost": 640.56,
+   "net": 145060.22999999998
   }
  },
  "by_category": {
@@ -242,13 +245,13 @@
   "Sep 26": {
    "Ads": 10448.509999999998,
    "Base Food": 4324.920000000001,
-   "Deliveries": 3722.6799999999994,
+   "Deliveries": 3779.4799999999996,
    "Fees": 8362.4,
    "Life": 6290.23,
    "Business": 8670.5,
    "Health": 283.0,
    "Family": 425.47,
-   "Entertainment": 17977.42,
+   "Entertainment": 17920.62,
    "Bills": 607.0,
    "Unaccounted": 59.0
   },
@@ -259,8 +262,8 @@
    "Health": 2719.13,
    "Base Food": 8276.359999999999,
    "Fees": 4937.849999999999,
-   "Unaccounted": 227.53000000000003,
    "Entertainment": 4132.05,
+   "Unaccounted": 1864.5600000000002,
    "Bills": 315.0,
    "Subscriptions": 29.99,
    "Family": 3419.0,
@@ -274,47 +277,51 @@
    "Life": 9253.749999999998,
    "Entertainment": 1565.92,
    "Deliveries": 5083.54,
-   "Unaccounted": -1357.24,
    "Fees": 4085.249999999999,
    "Subscriptions": 805.0,
    "Bills": 561.75,
-   "Other": 1575.0
+   "Other": 1575.0,
+   "Unaccounted": 208.7
   },
   "Dec 26": {
-   "Life": 345.74,
-   "Base Food": 302.14,
-   "Business": 1487.4,
-   "Fees": 5.3
+   "Life": 5317.78,
+   "Base Food": 1747.46,
+   "Business": 1535.4,
+   "Fees": 3995.7400000000002,
+   "Deliveries": 2140.9900000000002,
+   "Health": 104.0,
+   "Unaccounted": 2518.84,
+   "Entertainment": 2600.0
   }
  },
  "by_dow": {
-  "Tue": 75676.81,
-  "Wed": 62349.29000000001,
-  "Thu": 98983.70000000008,
-  "Fri": 103020.39000000003,
-  "Sat": 100986.78999999995,
-  "Sun": 106485.77999999996,
-  "Mon": 67795.46999999997
+  "Tue": 76451.26,
+  "Wed": 64979.98,
+  "Thu": 104640.9500000001,
+  "Fri": 105734.80000000003,
+  "Sat": 101655.44999999994,
+  "Sun": 107977.26999999996,
+  "Mon": 74240.55999999995
  },
  "by_account": {
-  "ADIB CC": 307492.20000000036,
-  "Wise GBP": 106040.02999999998,
-  "BoS": 18151.58000000001,
+  "ADIB CC": 318482.0800000005,
+  "Wise GBP": 106197.26999999999,
+  "BoS": 20611.58000000001,
   "Property Account": 22392.28,
-  "Tesco Clubcard": 8353.84,
+  "Tesco Clubcard": 8932.579999999998,
   "Amex Gold": 45663.990000000005,
-  "MBNA 1": 6524.23,
-  "Mashreq": 55043.5,
+  "MBNA 1": 9543.58,
+  "Mashreq": 56843.5,
   "ADIB": 11054.869999999994,
   "Aqua": 14675.909999999998,
-  "Virgin Money": 5992.59,
+  "Virgin Money": 6836.030000000001,
   "Barclaycard Plat": 1094.66,
   "Santander Everyday": 7340.929999999999,
   "M&S": 4128.37,
   "Wise AED": -1.4210854715202004e-14,
-  "MBNA 2": -195.5,
+  "MBNA 2": 282.73,
   "HSBC": 168.86,
-  "Wise USD": 36.54,
+  "Wise USD": 91.69999999999999,
   "BA Amex": 1711.5200000000007,
   "Mashreq Pot": -372.17
  },
