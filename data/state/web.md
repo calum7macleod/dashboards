@@ -10,6 +10,8 @@ Updated: 15 Dec 2026 · Repo: calum7macleod/site (private) · Spec: CLAUDE.md in
   - /directions/a/ The Property Desk - Pagella + Montserrat, cream / dark green / gold rules
   - /directions/b/ The Register - Newsreader + IBM Plex Sans, charts lead
   - /directions/c/ Skin in the Game - Montserrat 800 caps + Source Serif 4, his position first, sources in the margin
+- Round two (15 Dec, after Calum's feedback: header rule, small gold caps, name and menu treatment and colours all read as AI-made; start again, any colours): Home only at /directions/d/ The Meter (register total hero; Big Shoulders + Instrument Sans; navy, orange, teal), /directions/e/ The Statement (bold claim hero, name as masthead; Bodoni Moda + Hanken Grotesk; oxblood, blush), /directions/f/ The Chart (island bubble-map hero, side rail menu; Bricolage Grotesque; petrol, sand, coral).
+- Copy: Calum does not want any wording that reads as Claude-written. Plan: he sends voice notes answering five questions; copy is rebuilt from his phrasing.
 - Waiting for Calum's pick. Web's recommendation: B's structure with C's position-first disclosure block (or B as-is).
 - Checks on last push: build, astro check 0 errors, link check 106 links 0 broken, Lighthouse mobile (local) perf 97-100, a11y 91-100 before contrast/tap fixes, best practices 100, LCP 0.8-0.9s, CLS 0. SEO scores 66 on preview only because of the deliberate noindex.
 
