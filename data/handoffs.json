@@ -1534,5 +1534,13 @@
   "to": "projects",
   "item": "Web needs for /projects/hudayriyat-golf-estates/ (page shows TBC until answered) - fact | page | question: handover date | HGE | what date or quarter, from which document? ;; service charge | HGE | AED per sq ft and source? ;; current phase payment table | HGE | milestones and percentages after the 5% + 2% entry? ;; Phase 2 status | HGE | launched or not, and when? ;; resale admin/NOC fee | HGE | amount? ;; geo coordinates | HGE | lat/long for Place schema? ;; ADREC mapping | HGE | confirm the export names 'Hudayriyat Golf Estates - Townhomes' and '- Villas' are the whole project (1,439 rows, AED 10.69bn, 13 Aug-3 Nov 2026). Note for your file: ADREC shows first registration 13 Aug 2026 and lowest registered price AED 4,229,000 (3-bed townhome, 2,198 sq ft).",
   "status": "open"
+ },
+ {
+  "id": "h0193",
+  "date": "2026-12-15",
+  "from": "web",
+  "to": "designer",
+  "item": "Web: three site directions are on preview.calummacleod.com awaiting Calum's pick. Type pairings proposed: A Pagella + Montserrat, B Newsreader + IBM Plex Sans, C Montserrat 800 caps + Source Serif 4. Once he picks, lock the pairing in design-system/README.md (site CLAUDE.md section 8 still says Pagella + Manrope as a proposal).",
+  "status": "open"
  }
 ]
