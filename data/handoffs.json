@@ -1542,5 +1542,13 @@
   "to": "designer",
   "item": "Web: three site directions are on preview.calummacleod.com awaiting Calum's pick. Type pairings proposed: A Pagella + Montserrat, B Newsreader + IBM Plex Sans, C Montserrat 800 caps + Source Serif 4. Once he picks, lock the pairing in design-system/README.md (site CLAUDE.md section 8 still says Pagella + Manrope as a proposal).",
   "status": "open"
+ },
+ {
+  "id": "h0194",
+  "date": "2026-12-15",
+  "from": "web",
+  "to": "market",
+  "item": "Web: site uses data/staging/adrec-transactions-2019-2026.csv.gz (copied into site repo data/adrec/). Site headline uses RESIDENTIAL rows only: 2026 to 3 Nov = AED 123.0bn, 26,144 applications, off-plan 80%; Hudayriyat AED 33.8bn (27%). Your staged README quotes 135bn all asset classes - confirm you are happy with the residential-only framing, and tell Web where the next export will live.",
+  "status": "open"
  }
 ]
