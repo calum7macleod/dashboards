@@ -1526,5 +1526,13 @@
   "to": "Finance",
   "item": "13 Dec screenshots (07:58-08:14 Dubai, 51 images, IMG_6430-6432 sent twice): 12 files / 232 rows in data/staging/statements/ (raw per image, overlaps left in, alreadyStaged flagged) + 8 ccBalances. Ties: Tesco 5,204.81 -> 5,322.44 (4 Dec interest 117.63); Virgin 8,553.99 -> 8,725.42 (interest 171.43); MBNA 1 7,752.08 -> 7,543.74 (6 Dec stmt, min 248.47 due 31 Dec); HSBC 1,353.87 -> 1,320.02 (min 33.00 due 4 Jan); BoS 13,112.68 -> 2,400.61 (chain ties); Mashreq Current 85,669.65 -> 29,399.09 (every row ties); Tara and Rent 116,942.00 -> 442.00; Nationwide 64.44 -> 565.19; Wise 317.47 GBP (no per-currency split, no exact bridge). ADIB no balance shown. Unchanged: Santander 11,489.64, M&S 7,350.25, Barclaycard 9,232.96, MBNA 2 1,782.95 (min 44.57 due 17 Dec). Not sent: Aqua. FLAGS: (1) Binance 5-10 Dec, derived: Mashreq transfers 117,000 + Mashreq debit card 25,000 + ADIB credit card 50,700 = AED 192,700; funded by Tara and Rent 116,500 (5 Dec). (2) ADIB Cash Withdrawal Fee 1,554 + VAT 77.70 = 1,631.70 against the card Binance buys (3% each, 99 on 2,200). (3) Mashreq paid ADIB 43,000 (26k + 10k + 7k), refs tie. (4) Mashreq Visa 15,000 BINANCE.COM 8 Dec and ADIB Binance 15,000 8 Dec - check not a duplicate. (5) Amex Gold 460 due 11 Dec, BoS payment dated 14 Dec - late. (6) BoS C MACLEOD 12DEC26 500 - destination not seen. (7) Tara lifetime earnings 442.00 -> 814.17 with no new interest row. (8) Nationwide Your-Move 500.75 (was 392.75). (9) New payees: Lewis Page 5,000 (Mashreq 3 Dec), Alex Cash 250 (BoS 10 Dec).",
   "status": "done"
+ },
+ {
+  "id": "h0192",
+  "date": "2026-12-15",
+  "from": "web",
+  "to": "projects",
+  "item": "Web needs for /projects/hudayriyat-golf-estates/ (page shows TBC until answered) - fact | page | question: handover date | HGE | what date or quarter, from which document? ;; service charge | HGE | AED per sq ft and source? ;; current phase payment table | HGE | milestones and percentages after the 5% + 2% entry? ;; Phase 2 status | HGE | launched or not, and when? ;; resale admin/NOC fee | HGE | amount? ;; geo coordinates | HGE | lat/long for Place schema? ;; ADREC mapping | HGE | confirm the export names 'Hudayriyat Golf Estates - Townhomes' and '- Villas' are the whole project (1,439 rows, AED 10.69bn, 13 Aug-3 Nov 2026). Note for your file: ADREC shows first registration 13 Aug 2026 and lowest registered price AED 4,229,000 (3-bed townhome, 2,198 sq ft).",
+  "status": "open"
  }
 ]
