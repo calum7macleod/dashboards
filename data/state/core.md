@@ -8,6 +8,7 @@ Updated: 2026-09-21 by Max (old account). First lean version - the old data/cont
 
 ## Money (board counts at signing)
 - Sep board Đ93,611: K303 Anshuman 37,950 · K217 Zaid 41,021 · Tara Park A2-209 Ronnie x Lewis 14,640 (Lewis's deal, Calum assist). Target: 250K happy / 200K good / 150K floor. Record month Đ413K (April).
+- Dec board Đ696,313 (5 deals, all company leads at 60%): Wadeem V-5-813 Andrew 428,800 · Equinox D15-1-403 Andrew 124,480 · Chelsea Res 2bd Doyle 63,683 · Chelsea Res 2 1bd Doyle 39,350 · Albero DCH Doyle 40,000. Take-home Đ417,788. New record month. Pay months TBC (Finance to chase).
 - Owed take-home ~Đ546K: Sep payday ~314K (30 Sep) · Oct ~167K (Syed, Jayde, Zaid, Anshuman, Tara - all transfer after exit, written confirmation still open) · Jan/Feb stuck ~65K (Jose, Majid x2 - chase or write off in the exit conversation).
 - K217 Zaid: transfer must complete before his pre-approval expires 30 Sep.. | Valuation done 22 Sep. Calum: no more reminders on K217 - he has it.
 
